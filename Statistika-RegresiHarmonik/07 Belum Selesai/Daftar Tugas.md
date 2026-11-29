@@ -44,12 +44,12 @@ Lingkup: laporan Bab I–V, Daftar Pustaka, Lampiran A dan B (Bab IV dan V sejak
 - [x] Gambar 2.1 (sumber adaptasi Kusdarwati dan Astuti), Alur Regresi Harmonik, Data BPS 72 Bulan bagian 4, Tabel 2.1 (dasar penelitian), Peta, START, kanvas, catatan konsul K02, K04, K08, K10.
 - [x] Panduan 00–04 dan Konsep (Data Latih dan Data Uji, RMSE, Baseline, R², Uji F, OLS, Deret Waktu, Penelitian Terdahulu).
 - [x] Teks `build/buat_docx.py` disamakan dengan vault (tidak dijalankan).
-- [ ] Docx: belum diubah. Bagian yang perlu disamakan sama dengan daftar vault di atas; tunggu perintah.
+- [x] Docx disamakan (30 Nov 2026, docx v3; lihat bagian 6).
 - [x] Judul (25 Nov 2026): "Analisis Curah Hujan Bulanan Kota Mataram Tahun 2020–2025 dan Peramalan Tahun 2026 dengan Model Regresi Harmonik" (vault dan `buat_docx.py`; docx belum).
 
 ## 6. Bab IV dan V (30 Nov 2026)
 - [x] Model dihitung (`build/hitung_bab4.py`, `Berkas/bab4/`); Bab IV dan Bab V ditulis; Abstrak paragraf 4 dan Kata Pengantar disesuaikan.
-- [ ] Docx: tambah Bab IV, Bab V, tiga gambar, dan entri daftar isi/tabel/gambar. Tunggu docx diunggah ke serverarm.
+- [x] Docx v3 (30 Nov 2026): `Curah_Hujan_Regresi_Harmonik_v3.docx`, 33 halaman; disamakan dengan vault dan ditambah Bab IV–V. Tidak disimpan di repo (memuat NIM).
 - [ ] Konfirmasi ke dosen bahwa laporan boleh sampai Bab V.
 
 Kembali: [[00 Peta Proyek]]

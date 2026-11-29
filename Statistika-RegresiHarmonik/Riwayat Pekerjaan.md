@@ -241,7 +241,13 @@ Permintaan kelompok: lanjut ke Bab IV mengikuti bentuk laporan kelompok lain ([[
 4. **Catatan:** Keputusan Batas Sampai Bab III ditandai tidak berlaku; K02, Keputusan Metode, Peta, START, kanvas, Panduan 00–01, empat Konsep (A dan φ, uji F, R², RMSE) memuat hasil; Daftar Tugas bagian 6; Aturan Kerja butir 1 (pengecualian `hitung_bab4.py`); `build/README.md`.
 5. **Belum:** docx (Bab IV, V, gambar, daftar isi) dan `buat_docx.py` belum memuat Bab IV dan V. Konfirmasi ke dosen bahwa laporan boleh sampai Bab V.
 
-## Keadaan saat ini (diperbarui 1 Nov 2026)
+## Tahap 29: Docx v3 (30 Nov 2026, Claude Code)
+Docx kelompok (`Curah_Hujan_Regresi_Harmonik.docx`, 25 halaman) diedit langsung di folder sementara sesi cloud dengan python-docx, tanpa build ulang dan tanpa disimpan lewat LibreOffice, supaya format Word tetap. Hasil: `Curah_Hujan_Regresi_Harmonik_v3.docx`, 33 halaman. Docx tidak di-commit (memuat NIM).
+1. Disamakan dengan vault: judul sampul dan Kata Pengantar ("Peramalan Tahun 2026"), Abstrak par. 2–4 (par. 4 kini hasil), Kata Pengantar (lima bab, November 2026), Bab I par. 6 (sitasi) dan par. 7, 1.2–1.5, Bab II 2.4 (alasan orde satu; teks LaTeX mentah "$b_1$, $b_2$" yang terbawa dibetulkan), 2.5 (Ukuran Kecocokan Model, dua persamaan), 2.6, 2.7, Gambar 2.1 dibuat ulang (5 kotak baru) dan sumbernya, Bab III 3.2, 3.5 (pencilan), 3.9.
+2. Ditambah Bab IV (4.1–4.7, Tabel 4.1–4.7, Gambar 4.1–4.3) dan Bab V, dengan gaya yang dikloning dari elemen docx yang sudah ada. Angka tabel diambil dari `hasil_bab4.json`; skrip hitung dijalankan ulang di folder sementara dengan CSV dan skrip yang hash-nya sama, hasil identik.
+3. Daftar Isi (+11 entri), Daftar Tabel (+7), Daftar Gambar (+3) berupa hyperlink ke bookmark baru; nomor halaman diisi dari render LibreOffice, yang untuk docx asli menghasilkan nomor sama persis dengan Word. Gaya `toc 1`/`toc 2` dijadikan spasi tunggal supaya Daftar Isi tetap satu halaman.
+4. Sisa untuk pengguna: buka di Word, Ctrl+A lalu F9 ("Update entire table"), periksa sekilas, Save As PDF.
+
 - **Pembaruan 2 Nov 2026 (tahap 25):** docx siap kumpul ada di `Desktop/Claude/Statistika-RH/Build_RegresiHarmonik/`. Isinya sudah sama dengan vault, Lampiran B sudah diisi tangkapan xlsx terbaru, dan Daftar Lampiran sudah ada. Butir "Masih terbuka" 1 dan 2 di bawah selesai. Catatan di bawah ini keadaan 1 Nov.
 
 - Naskah Bab I–III, Daftar Pustaka (22 entri), dan Panduan sudah mengikuti keputusan terbaru: uji F saja, rujukan hanya penelitian Indonesia, tanpa ADF, Ljung-Box, uji t, Wei, dan Wilks.
