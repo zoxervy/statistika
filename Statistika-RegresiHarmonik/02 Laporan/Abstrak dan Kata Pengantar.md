@@ -31,7 +31,7 @@ Uji F menunjukkan pola musiman tahunan yang nyata (F = 30,54; nilai-p < 0,05). M
 
 Puji syukur kami panjatkan ke hadirat Tuhan Yang Maha Esa sehingga laporan tugas mata kuliah Statistika berjudul "Analisis Curah Hujan Bulanan Kota Mataram Tahun 2020–2025 dan Peramalan Tahun 2026 dengan Model Regresi Harmonik" dapat diselesaikan. Laporan ini disusun untuk tugas Program Studi S1 Ilmu Komputer, Fakultas Teknik, Universitas Bumigora.
 
-Laporan memuat Bab I Pendahuluan, Bab II Kajian Pustaka, Bab III Metode Penelitian, Bab IV Hasil dan Pembahasan, serta Bab V Kesimpulan dan Saran. Seluruh data curah hujan bersumber dari BMKG dan dimuat dalam publikasi resmi BPS Kota Mataram; tidak ada angka yang diisi atau diperkirakan sendiri. Hal yang tidak lazim pada sumber data dicatat pada Bab III.
+Laporan memuat Bab I Pendahuluan, Bab II Kajian Pustaka, Bab III Metode Penelitian, dan Bab IV Hasil dan Pembahasan. Seluruh data curah hujan bersumber dari BMKG dan dimuat dalam publikasi resmi BPS Kota Mataram; tidak ada angka yang diisi atau diperkirakan sendiri. Hal yang tidak lazim pada sumber data dicatat pada Bab III.
 
 Penulis berterima kasih kepada Ibu Siti Soraya, M.Si selaku dosen pengampu atas arahan dan koreksi selama konsultasi, serta terbuka terhadap masukan untuk perbaikan laporan ini.
 

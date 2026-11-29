@@ -5,7 +5,7 @@ tags: [statistika, regresi-harmonik, tugas]
 
 # Daftar Tugas dan Status Proyek
 
-Lingkup: laporan Bab I–V, Daftar Pustaka, Lampiran A dan B (Bab IV dan V sejak 30 Nov 2026, [[Keputusan Lanjut ke Bab IV dan V]]).
+Lingkup: laporan Bab I–IV, Daftar Pustaka, Lampiran A dan B (Bab IV sejak 30 Nov 2026, [[Keputusan Lanjut ke Bab IV]]).
 
 ## 1. Data
 - [x] Ekstraksi 72 data observasi bulanan BPS Kota Mataram (2020–2025) tanpa data kosong.
@@ -47,10 +47,10 @@ Lingkup: laporan Bab I–V, Daftar Pustaka, Lampiran A dan B (Bab IV dan V sejak
 - [x] Docx disamakan (30 Nov 2026, docx v3; lihat bagian 6).
 - [x] Judul (25 Nov 2026): "Analisis Curah Hujan Bulanan Kota Mataram Tahun 2020–2025 dan Peramalan Tahun 2026 dengan Model Regresi Harmonik" (vault dan `buat_docx.py`; docx belum).
 
-## 6. Bab IV dan V (30 Nov 2026)
-- [x] Model dihitung (`build/hitung_bab4.py`, `Berkas/bab4/`); Bab IV dan Bab V ditulis; Abstrak paragraf 4 dan Kata Pengantar disesuaikan.
+## 6. Bab IV (30 Nov 2026)
+- [x] Model dihitung (`build/hitung_bab4.py`, `Berkas/bab4/`); Bab IV ditulis (Bab V sempat ditulis lalu dihapus atas keputusan kelompok); Abstrak paragraf 4 dan Kata Pengantar disesuaikan.
 - [x] Docx v3 (30 Nov 2026): `Curah_Hujan_Regresi_Harmonik_v3.docx`, 33 halaman; disamakan dengan vault dan ditambah Bab IV–V. Tidak disimpan di repo (memuat NIM).
-- [ ] Konfirmasi ke dosen bahwa laporan boleh sampai Bab V.
+- [ ] Konfirmasi ke dosen bahwa laporan boleh sampai Bab IV.
 
 Kembali: [[00 Peta Proyek]]
 - [x] OCR Susilokarti (1 Nov 2026): abstrak cocok dengan isi, kecuali angka MSE 14,92 yang hanya ada di abstrak; dibuang dari Tabel 2.1.

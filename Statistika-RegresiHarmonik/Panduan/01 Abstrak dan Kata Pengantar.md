@@ -41,7 +41,7 @@ Abstrak adalah ringkasan satu halaman supaya pembaca tahu isi laporan tanpa memb
 **Kata kunci:** curah hujan, Kota Mataram, deret waktu, regresi harmonik, deret Fourier, RMSE. Fungsinya untuk pencarian dokumen.
 
 ## Kata Pengantar
-- **Isi:** Syukur, nama laporan, kampus; isi lima bab; seluruh data dari BMKG lewat BPS dan tidak ada angka yang diisi atau diperkirakan sendiri; keanehan data dicatat di Bab III; terima kasih ke dosen.
+- **Isi:** Syukur, nama laporan, kampus; isi empat bab; seluruh data dari BMKG lewat BPS dan tidak ada angka yang diisi atau diperkirakan sendiri; keanehan data dicatat di Bab III; terima kasih ke dosen.
 - **Alasan:** Kalimat "tidak ada angka diisi sendiri" adalah janji yang harus benar. Sudah dicek: 72 nilai dicocokkan satu per satu dengan halaman PDF BPS.
 
 ## Kalau ditanya dosen

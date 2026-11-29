@@ -10,7 +10,7 @@ tags: [statistika, regresi-harmonik, konsul]
 
 **Keputusan:** Naskah laporan formal berhenti pada Bab III. Tidak ada Bab IV dan Bab V.
 
-**Status:** Tidak berlaku sejak 30 Nov 2026; laporan dilanjutkan ke Bab IV dan V ([[Keputusan Lanjut ke Bab IV dan V]]). Sebelumnya: Final
+**Status:** Tidak berlaku sejak 30 Nov 2026; laporan dilanjutkan ke Bab IV ([[Keputusan Lanjut ke Bab IV]]). Sebelumnya: Final
 
 **Keterangan:** Laporan utama Bab I-III.
 
