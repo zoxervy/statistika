@@ -54,3 +54,5 @@ Curah hujan bulanan adalah jumlah curah hujan satu bulan kalender yang dicatat B
 4. Menilai kecocokan model dengan $R^2$, RMSE, dan plot data terhadap nilai duga, menghitung amplitudo dan fase, lalu meramal 12 bulan tahun 2026 ($t = 72$ sampai $83$).
 
 Bentuk hipotesis pada langkah 3 mengikuti Darmawan dkk. (2017) dan Purnama (2021), dan uji F dari keluaran regresi mengikuti Azmi dkk. (2020). Urutan langkah 3 dan 4 mengikuti Kusdarwati (2023), dan $R^2$ serta RMSE sebagai ukuran kecocokan mengikuti Kotarumalos dkk. (2025).
+
+Berikutnya: [[Bab IV Hasil dan Pembahasan]]

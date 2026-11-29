@@ -233,6 +233,14 @@ Arahan dosen (dilaporkan kelompok): langsung meramal 2026, bukan memakai 2025 se
 7. **Docx belum diubah.** Menunggu perintah ([[Aturan Kerja]]).
 8. Vault kini di git (repo publik): PDF artikel dan BPS, plugin `.obsidian`, dan NIM tidak di-commit.
 
+## Tahap 28: Bab IV dan Bab V (30 Nov 2026, Claude Code di serverarm)
+Permintaan kelompok: lanjut ke Bab IV mengikuti bentuk laporan kelompok lain ([[Keputusan Lanjut ke Bab IV dan V]]). Batas Bab III dicabut.
+1. **Hitung:** venv `.venv` di root proyek (numpy, pandas, SciPy, statsmodels, matplotlib). Skrip baru `build/hitung_bab4.py` membaca CSV 72 bulan dan menulis `Berkas/bab4/hasil_bab4.json` serta tiga gambar (deret waktu, data dan nilai duga, ramalan 2026).
+2. **Hasil:** Ŷ = 174,80 + 7,03 sin(2πt/12) + 130,06 cos(2πt/12); F = 30,54 (db 2 dan 69, F tabel 3,13, nilai-p 3,16 × 10⁻¹⁰), H₀ ditolak; R² 0,4696, R² disesuaikan 0,4542, RMSE 97,89 mm; A = 130,25 mm, puncak awal Januari (305,05 mm), lembah awal Juli (44,55 mm). Ramalan 2026: 44,74 mm (Juli) sampai 304,86 mm (Januari), jumlah 2.097,55 mm. Galat terbesar Desember 2024 (388,59 mm).
+3. **Naskah:** `02 Laporan/Bab IV Hasil dan Pembahasan.md` (4.1–4.7, Tabel 4.1–4.7, Gambar 4.1–4.3) dan `Bab V Kesimpulan dan Saran.md`. Abstrak paragraf 4 kini berisi hasil dan kesimpulan; Kata Pengantar menyebut lima bab; kalimat "Laporan ini memuat Bab I sampai Bab III" di Bab I dibuang. Angka Bab IV dicek otomatis terhadap JSON.
+4. **Catatan:** Keputusan Batas Sampai Bab III ditandai tidak berlaku; K02, Keputusan Metode, Peta, START, kanvas, Panduan 00–01, empat Konsep (A dan φ, uji F, R², RMSE) memuat hasil; Daftar Tugas bagian 6; Aturan Kerja butir 1 (pengecualian `hitung_bab4.py`); `build/README.md`.
+5. **Belum:** docx (Bab IV, V, gambar, daftar isi) dan `buat_docx.py` belum memuat Bab IV dan V. Konfirmasi ke dosen bahwa laporan boleh sampai Bab V.
+
 ## Keadaan saat ini (diperbarui 1 Nov 2026)
 - **Pembaruan 2 Nov 2026 (tahap 25):** docx siap kumpul ada di `Desktop/Claude/Statistika-RH/Build_RegresiHarmonik/`. Isinya sudah sama dengan vault, Lampiran B sudah diisi tangkapan xlsx terbaru, dan Daftar Lampiran sudah ada. Butir "Masih terbuka" 1 dan 2 di bawah selesai. Catatan di bawah ini keadaan 1 Nov.
 

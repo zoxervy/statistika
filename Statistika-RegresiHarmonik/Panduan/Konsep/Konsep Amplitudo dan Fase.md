@@ -33,6 +33,6 @@ Cek rumusnya: dengan b₁ = 3 dan b₂ = 4, kurva 3·sin + 4·cos memang menjadi
 Dua angka ini mengubah tiga koefisien yang abstrak menjadi kalimat yang bisa dipahami orang awam: "puncak hujan jatuh sekitar bulan X, dengan ayunan sebesar Y mm". Itu yang disebut di Bab I par. 6: model "dapat ditafsirkan melalui amplitudo dan fase".
 
 ## Perhatian
-Nilai A dan φ baru ada setelah analisis dijalankan. Laporan berhenti di Bab III, jadi angkanya tidak dimuat. Jangan menuliskan nilai A atau φ di naskah.
+Hasil penelitian ([[Bab IV Hasil dan Pembahasan]] 4.4): A = 130,25 mm dan φ = 0,0540 radian, puncak pada t = 0,10 (awal Januari, 305,05 mm) dan lembah pada t = 6,10 (awal Juli, 44,55 mm).
 
 Rujukan: Zega dan Mardiningsih (2025) untuk istilah amplitudo pada analisis harmonik. Rumus A dan φ adalah identitas trigonometri, bukan kutipan. Dipakai di: [[Bab II Kajian Pustaka]] (2.4). Terkait: [[Konsep Regresi Harmonik dan Gelombang Sinus Kosinus]]. Kembali: [[00 Mulai Di Sini]].

@@ -34,6 +34,6 @@ RMSE ini mengukur kecocokan pada data 2020–2025. Akurasi ramalan 2026 belum bi
 MAE (rata-rata selisih tanpa tanda) dulu dipakai bersama RMSE untuk menilai ramalan 2025. Setelah data uji ditiadakan, satu ukuran meleset (RMSE) cukup, sesuai Kotarumalos dkk. (2025) dan Permata dkk. (2024).
 
 ## Perhatian
-Nilai RMSE model kita baru ada setelah analisis dijalankan dan tidak dimuat di laporan.
+Hasil penelitian ([[Bab IV Hasil dan Pembahasan]] 4.4): RMSE = 97,89 mm. Galat terbesar Desember 2024 (388,59 mm).
 
 Rujukan: Kotarumalos dkk. (2025); Permata dkk. (2024). Dipakai di: [[Bab II Kajian Pustaka]] (2.5), [[Bab III Metode Penelitian]] (3.9 langkah 4). Kembali: [[00 Mulai Di Sini]].

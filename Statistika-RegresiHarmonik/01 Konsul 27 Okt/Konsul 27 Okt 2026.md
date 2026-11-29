@@ -20,7 +20,8 @@ Catatan arahan dosen pengampu (Siti Soraya, M.Si) serta keputusan penyesuaian me
 | [[K09 Lampiran tangkapan BPS dan Excel]] | lampiran berisi ss dari table bps atau excel | Lampiran A memuat tangkapan layar Tabel 1.2.1 dari 6 edisi publikasi BPS; Lampiran B memuat bukti kerja Excel (fitur sin/cos, regresi LINEST, galat). | Selesai (A.1–A.6, B.1–B.7) |
 | [[K10 Bab II wajib bersitasi]] | yang bab 2 dikoreksi habis'an karna gada referensi nya | Seluruh definisi, rumus mean, median, modus, simpangan baku sampel, persamaan regresi harmonik, uji F, serta R² dan RMSE diberi sitasi buku/jurnal. | Selesai |
 | [[K11 Variabel x dan y tidak wajib]] | y dan x itu ga wajib, itu tergantung metode yang dipake | Penelitian tetap univariat: variabel tunggal adalah curah hujan bulanan. Waktu t bertindak sebagai indeks transformasi sinus-kosinus. | Tidak perlu ubah |
-| [[Keputusan Batas Sampai Bab III]] | (diskusi setelah konsul) | Naskah laporan formal berhenti pada Bab III. Tidak ada Bab IV dan Bab V. | Final |
+| [[Keputusan Batas Sampai Bab III]] | (diskusi setelah konsul) | Naskah laporan formal berhenti pada Bab III. Tidak ada Bab IV dan Bab V. | Tidak berlaku (30 Nov 2026) |
+| [[Keputusan Lanjut ke Bab IV dan V]] | permintaan kelompok (30 Nov 2026) | Laporan memuat Bab I–V; Bab IV berisi hasil model dan ramalan 2026. | Final |
 | [[Keputusan Metode Regresi Harmonik]] | (keputusan pengembangan alternatif unggulan) | Metode regresi harmonik deret Fourier diadopsi karena merepresentasikan pola monsun tahunan secara langsung dengan 3 parameter dan didukung 15 artikel. | Final |
 | [[Keputusan Ramal 2026 dan Dasar Penelitian]] | arahan dosen setelah konsul (25 Nov 2026): langsung ramal 2026, bukan data uji 2025; pilih 1–2 penelitian terdahulu sebagai dasar | Seluruh 72 bulan dipakai menyusun model, ramalan Januari–Desember 2026; dasar Kusdarwati (2023) dan Astuti dkk. (2018); kecocokan dinilai dengan R² dan RMSE. | Final |
 

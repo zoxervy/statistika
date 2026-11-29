@@ -44,6 +44,6 @@ Pertanyaannya cuma satu: ada pola musiman atau tidak. Sinus dan kosinus bekerja 
 Uji F mengandaikan galat antarbulan saling bebas. Pada deret waktu, galat bulan berdekatan bisa berkaitan. Pemeriksaan itu (uji Ljung-Box) dibuang demi sederhana, jadi kalau dosen bertanya, akui sebagai keterbatasan, jangan diklaim sudah diperiksa.
 
 ## Perhatian
-Nilai F dan nilai-p baru ada setelah analisis dijalankan. Laporan berhenti di Bab III dan tidak memuat angkanya.
+Hasil penelitian ([[Bab IV Hasil dan Pembahasan]] 4.3): F = 30,54 dengan derajat bebas (2, 69), lebih besar dari 3,13; nilai-p 3,16 × 10⁻¹⁰. H₀ ditolak: ada pola musiman.
 
 Rujukan: Darmawan dkk. (2017) (statistik F berderajat bebas (2, n − 3) untuk pasangan koefisien kosinus dan sinus) dan Azmi dkk. (2020) (membaca Significance F dari keluaran regresi). Dipakai di: [[Bab II Kajian Pustaka]] (2.4), [[Bab III Metode Penelitian]] (3.9 langkah 3). Kembali: [[00 Mulai Di Sini]].

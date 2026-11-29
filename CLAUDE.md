@@ -11,7 +11,7 @@ Tugas Statistika Kelompok 3, S1 Ilmu Komputer, Universitas Bumigora: curah hujan
 2. Jangan jalankan skrip lama `analisis/*.py`.
 3. Isi artikel hanya dari abstrak resmi atau PDF artikelnya. Jangan mengarang.
 4. Rujukan: penelitian Indonesia, terbit 2016 ke atas, yang memuat sesuatu yang bisa dirujuk. Buku luar negeri tidak dipakai.
-5. Laporan berhenti di Bab III. Tidak ada angka hasil model (koefisien, F, R², RMSE, ramalan) di naskah.
+5. Laporan memuat Bab I–V (sejak 30 Nov 2026). Angka hasil model di Bab IV dan Abstrak harus berasal dari `Berkas/bab4/hasil_bab4.json`, hasil `build/hitung_bab4.py` (jalankan dengan `.venv/bin/python`). Kalau data atau metode berubah, jalankan ulang skrip lalu samakan teksnya.
 6. Docx laporan diedit pengguna di Windows. Jangan ubah docx tanpa perintah.
 
 ## Keputusan metode yang berlaku (25 Nov 2026)

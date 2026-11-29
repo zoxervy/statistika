@@ -33,19 +33,19 @@ Abstrak adalah ringkasan satu halaman supaya pembaca tahu isi laporan tanpa memb
 - **Artinya:** Urutan kerja dalam satu kalimat panjang. Detail tiap langkah ada di Bab III.
 - **Alasan:** Tidak menyebut uji lain (ADF, Ljung-Box, uji t) karena sudah dibuang demi sederhana ([[Konsep Estimasi OLS]], [[Konsep Hipotesis dan Uji F]]).
 
-### Paragraf 4: rencana hasil
-- **Isi:** Laporan ini memuat Bab I–III. Hasil yang akan diperoleh: persamaan, amplitudo, fase, R², RMSE, dan ramalan 2026.
-- **Artinya:** Jujur bahwa angka hasil belum ada di laporan ini.
-- **Alasan:** Laporan berhenti di Bab III, jadi paragraf ini berbentuk rencana, bukan hasil. Jangan diubah menjadi kalimat berisi angka hasil.
+### Paragraf 4: hasil dan kesimpulan
+- **Isi:** Uji F nyata (F = 30,54), R² 0,4696, RMSE 97,89 mm, puncak awal Januari dan lembah awal Juli, ramalan 2026 dari 44,74 mm (Juli) sampai 304,86 mm (Januari), dan catatan bahwa puncak hujan tinggi belum terjangkau.
+- **Artinya:** Gelombang tahunan memang ada dan menjelaskan hampir separuh naik-turun hujan. Sisanya perbedaan antartahun yang tidak ditangkap satu gelombang.
+- **Alasan:** Dosen minta abstrak memuat hasil dan kesimpulan ([[K02 Abstrak empat paragraf]]). Semua angka sama dengan Bab IV; jangan diketik ulang dengan pembulatan lain.
 
 **Kata kunci:** curah hujan, Kota Mataram, deret waktu, regresi harmonik, deret Fourier, RMSE. Fungsinya untuk pencarian dokumen.
 
 ## Kata Pengantar
-- **Isi:** Syukur, nama laporan, kampus; isi tiga bab; seluruh data dari BMKG lewat BPS dan tidak ada angka yang diisi atau diperkirakan sendiri; keanehan data dicatat di Bab III; terima kasih ke dosen.
+- **Isi:** Syukur, nama laporan, kampus; isi lima bab; seluruh data dari BMKG lewat BPS dan tidak ada angka yang diisi atau diperkirakan sendiri; keanehan data dicatat di Bab III; terima kasih ke dosen.
 - **Alasan:** Kalimat "tidak ada angka diisi sendiri" adalah janji yang harus benar. Sudah dicek: 72 nilai dicocokkan satu per satu dengan halaman PDF BPS.
 
 ## Kalau ditanya dosen
-- *Kenapa abstrak tidak ada angka hasil?* Karena laporan baru sampai Bab III; hasil akan dilaporkan setelah analisis dijalankan.
+- *Kenapa R² hanya 0,47?* Model sengaja sederhana (tiga parameter). Gelombang menangkap pola musim, tetapi perbedaan antartahun, misalnya Desember 2024 yang sangat basah, tidak bisa ditangkap satu gelombang.
 - *Data dari mana?* Buku BPS Kota Mataram dalam Angka 2021–2026, yang datanya berasal dari BMKG.
 
 Berikutnya: [[02 Bab I Pendahuluan]]

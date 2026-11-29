@@ -5,7 +5,7 @@ tags: [statistika, regresi-harmonik, tugas]
 
 # Pertanyaan Terbuka dan Jawaban
 
-Hanya pertanyaan yang berkaitan dengan data dan isi Bab I–III. Pertanyaan tentang hasil model diarsipkan di `arsip_di_luar_bab3/`.
+Pertanyaan tentang data dan isi laporan. Hasil model ada di [[Bab IV Hasil dan Pembahasan]] (sejak 30 Nov 2026).
 
 1. **Tabel BPS menulis "Stasiun BMKG Lombok Barat". Apakah mewakili Kota Mataram?**
    Angka diambil dari publikasi resmi BPS Kota Mataram dan dipakai apa adanya. Lokasi alat tidak dapat dipastikan, sehingga ini dicatat sebagai keterbatasan di Subbab 3.5.

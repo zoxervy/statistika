@@ -10,6 +10,7 @@ Dua skrip mandiri. **Jangan dijalankan jika tidak disuruh** ([[Aturan Kerja]]).
 | Berkas | Fungsi | Keluaran |
 |---|---|---|
 | `buat_xlsx.py` | Excel sampai Bab III: sheet Data (matriks 6×12, rata-rata hitungan vs BPS, 2 grafik) dan Ringkasan (mean, median, modus, simpangan baku, min, maks, n, musim, grafik). Tanpa regresi | `hasil/Data_Curah_Hujan_Mataram_Bab3.xlsx` |
+| `hitung_bab4.py` | Bab IV: OLS harmonik 72 bulan, uji F, R², RMSE, amplitudo, fase, ramalan 2026, tiga grafik. Boleh dijalankan ulang ([[Aturan Kerja]]) | `Berkas/bab4/hasil_bab4.json`, `Berkas/bab4/gambar_4_*.png` |
 | `buat_docx.py` | Laporan Bab I–III, Daftar Pustaka, Lampiran A dan B; PDF dibuat LibreOffice agar nomor halaman daftar isi benar | `hasil/Laporan_RegresiHarmonik_Bab1-3.docx` dan `.pdf` |
 
 Perintah (dari folder `kuliah/statistika`):

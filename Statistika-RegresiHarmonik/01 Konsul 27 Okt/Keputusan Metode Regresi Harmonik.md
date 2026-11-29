@@ -15,7 +15,7 @@ tags: [statistika, regresi-harmonik, konsul]
 - Hanya 3 parameter; mudah ditafsirkan melalui amplitudo dan fase.
 - Didukung 15 artikel Indonesia, termasuk deret Fourier pada curah hujan Kota Mataram (Astuti dkk., 2018).
 
-**Batas lingkup:** laporan berhenti pada Bab III. SARIMA tidak diuji.
+**Batas lingkup:** SARIMA tidak diuji. Batas Bab III dicabut 30 Nov 2026 ([[Keputusan Lanjut ke Bab IV dan V]]).
 
 **Status:** Final. Berkas ARMA lama tetap disimpan (`hasil/kirim/*arma*`).
 

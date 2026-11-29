@@ -25,7 +25,7 @@ Bayangkan jam dinding yang jarumnya berputar satu putaran penuh tiap 12 bulan. P
 4. Ukur seberapa cocok kurva dengan 72 data (R² dan RMSE), lihat grafik data di samping kurva, lalu tebak 12 bulan tahun 2026.
 
 ## Batas laporan
-Laporan berhenti di **Bab III**. Tidak ada Bab IV dan V, jadi tidak ada angka hasil model di laporan. Yang ada: latar belakang, teori, dan rencana cara kerja.
+Laporan memuat **Bab I sampai Bab V**. Bab I–III berisi latar belakang, teori, dan cara kerja; angka hasil model dan ramalan 2026 ada di [[Bab IV Hasil dan Pembahasan]]; kesimpulan di [[Bab V Kesimpulan dan Saran]].
 
 ## Urutan baca
 1. [[01 Abstrak dan Kata Pengantar]]

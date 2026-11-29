@@ -12,7 +12,7 @@ tags: [statistika, regresi-harmonik, konsul]
 
 **Status:** Selesai
 
-**Keterangan:** Paragraf 4 menyajikan rencana hasil karena laporan berhenti di Bab III.
+**Keterangan:** Sejak 30 Nov 2026 paragraf 4 memuat hasil dan kesimpulan dari Bab IV ([[Keputusan Lanjut ke Bab IV dan V]]). Sebelumnya paragraf ini berupa rencana hasil karena laporan berhenti di Bab III.
 
 **Terkait:** [[Abstrak dan Kata Pengantar]]
 
