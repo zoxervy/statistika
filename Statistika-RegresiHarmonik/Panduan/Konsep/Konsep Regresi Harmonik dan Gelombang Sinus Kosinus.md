@@ -34,6 +34,21 @@ Sinus saja selalu mulai dari nol, kosinus saja mulai dari puncak. Dengan b₁ da
 ## Apa arti k = 1
 k = banyaknya "harmonik" (gelombang) yang dipakai. k = 1 satu gelombang yang selesai tiap 12 bulan. k = 2 menambah gelombang kedua yang selesai tiap 6 bulan untuk membentuk lekukan lebih rumit. Kita memakai **k = 1** supaya sederhana (hanya 3 angka yang dicari), dan Kusdarwati (2023) memakai orde 1 untuk Malang dan Banyuwangi, dan orde 2 untuk Surabaya.
 
+## Apakah ini deret Fourier?
+Iya. Regresi harmonik adalah deret Fourier yang dipotong pada harmonik ke-k. Bentuk lengkapnya untuk data bulanan:
+
+$$Y_t = b_0 + \sum_{k=1}^{K} \left[ a_k \sin\left(\frac{2\pi k t}{12}\right) + c_k \cos\left(\frac{2\pi k t}{12}\right) \right]$$
+
+Penelitian ini hanya memakai suku k = 1, sehingga tinggal $Y_t = b_0 + b_1 \sin(2\pi t/12) + b_2 \cos(2\pi t/12)$: satu gelombang setahun, tiga parameter, ditaksir dengan OLS. Di naskah namanya "regresi harmonik orde pertama"; Bab II 2.4 menyebutnya sebagai fungsi sinus dan kosinus (deret Fourier).
+
+| | Penelitian ini | Astuti dkk. (2018) | Kusdarwati (2023) |
+|---|---|---|---|
+| Jenis | Deret Fourier parametrik, k = 1 | Regresi nonparametrik deret Fourier | Harmonik (Fourier) + ARMA + pencilan |
+| Jumlah suku | 1 harmonik (3 parameter) | K = 101–106 | Orde 1 atau 2 |
+| Kecocokan | R² 0,4696 ([[Bab IV Hasil dan Pembahasan]]) | R² 0,959–0,988 | Dinilai dengan AIC dan plot nilai duga |
+
+**Kalau ditanya dosen:** "Iya, deret Fourier, tetapi hanya harmonik pertama, karena curah hujan Mataram punya satu periode ulang tahunan. Kusdarwati (2023) menulis bahwa kondisi itu dapat dimodelkan dengan harmonik orde satu."
+
 ## Mengapa ini masih disebut "regresi linear"
 Rumusnya bukan garis lurus terhadap waktu, tetapi **linear terhadap b₀, b₁, b₂**. Sinus dan kosinus sudah dihitung dulu menjadi dua kolom angka biasa, lalu dipakai seperti variabel X biasa. Karena itu cara mencari angkanya bisa memakai OLS ([[Konsep Estimasi OLS]]).
 

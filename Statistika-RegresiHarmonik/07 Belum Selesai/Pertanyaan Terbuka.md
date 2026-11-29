@@ -28,4 +28,7 @@ Pertanyaan tentang data dan isi laporan. Hasil model ada di [[Bab IV Hasil dan P
 7. **(Persiapan jawaban lisan) Desember 2024 = 672,5 mm. Apakah merusak model?**
    Nilai itu di atas batas pencilan 590,0 mm dan tetap dipakai (Bab III 3.5). Satu pencilan menarik koefisien dan menaikkan RMSE. Kusdarwati (2023) menangani pencilan dengan model hibrid ARMA dan outlier; itu di luar lingkup Bab III.
 
+8. **(Persiapan jawaban lisan) Apakah penelitian ini memakai deret Fourier?**
+   Iya. Regresi harmonik orde pertama adalah deret Fourier yang hanya memakai harmonik pertama (k = 1): satu pasang sinus dan kosinus berperiode 12 bulan, tiga parameter, ditaksir dengan OLS. Alasannya, curah hujan Mataram punya satu periode ulang tahunan, dan Kusdarwati (2023) menyatakan kondisi itu dapat dimodelkan dengan harmonik orde satu. Bedanya dengan Astuti dkk. (2018): mereka memakai regresi nonparametrik deret Fourier dengan K = 101–106. Rincian: [[Konsep Regresi Harmonik dan Gelombang Sinus Kosinus]].
+
 Kembali: [[00 Peta Proyek]]
