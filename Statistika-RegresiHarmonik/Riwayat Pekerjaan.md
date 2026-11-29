@@ -248,6 +248,10 @@ Docx kelompok (`Curah_Hujan_Regresi_Harmonik.docx`, 25 halaman) diedit langsung 
 3. Daftar Isi (+11 entri), Daftar Tabel (+7), Daftar Gambar (+3) berupa hyperlink ke bookmark baru; nomor halaman diisi dari render LibreOffice, yang untuk docx asli menghasilkan nomor sama persis dengan Word. Gaya `toc 1`/`toc 2` dijadikan spasi tunggal supaya Daftar Isi tetap satu halaman.
 4. Sisa untuk pengguna: buka di Word, Ctrl+A lalu F9 ("Update entire table"), periksa sekilas, Save As PDF.
 
+## Tahap 30: Laporan sampai Bab IV saja (30 Nov 2026)
+Keputusan kelompok: tanpa Bab V. `02 Laporan/Bab V Kesimpulan dan Saran.md` dihapus (isinya di commit 3da8fa2); catatan keputusan diganti nama menjadi [[Keputusan Lanjut ke Bab IV]]. Kata Pengantar kini menyebut empat bab. Kesimpulan tetap ada di Abstrak paragraf 4 dan Bab IV 4.7.1. Docx v4 dibuat tanpa Bab V.
+
+## Keadaan saat ini (diperbarui 1 Nov 2026)
 - **Pembaruan 2 Nov 2026 (tahap 25):** docx siap kumpul ada di `Desktop/Claude/Statistika-RH/Build_RegresiHarmonik/`. Isinya sudah sama dengan vault, Lampiran B sudah diisi tangkapan xlsx terbaru, dan Daftar Lampiran sudah ada. Butir "Masih terbuka" 1 dan 2 di bawah selesai. Catatan di bawah ini keadaan 1 Nov.
 
 - Naskah Bab I–III, Daftar Pustaka (22 entri), dan Panduan sudah mengikuti keputusan terbaru: uji F saja, rujukan hanya penelitian Indonesia, tanpa ADF, Ljung-Box, uji t, Wei, dan Wilks.
