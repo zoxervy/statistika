@@ -16,7 +16,7 @@ Tugas Statistika Kelompok 3, S1 Ilmu Komputer, Universitas Bumigora: curah hujan
 
 ## Keputusan metode yang berlaku (25 Nov 2026)
 - Arahan dosen: seluruh 72 bulan (Jan 2020 – Des 2025) dipakai menyusun model, lalu langsung meramal 12 bulan tahun 2026. Tidak ada pembagian data latih dan data uji.
-- Dasar penelitian: Kusdarwati (2023) untuk alur metode harmonik dan penilaian kecocokan model; Astuti dkk. (2018) sebagai penelitian di Kota Mataram yang dilanjutkan dengan data lebih baru.
+- Dasar penelitian: Kusdarwati dkk. (2023) untuk alur metode harmonik dan penilaian kecocokan model; Astuti dkk. (2018) sebagai penelitian di Kota Mataram yang dilanjutkan dengan data lebih baru.
 - Model: regresi harmonik orde k = 1, periode 12 bulan, estimasi OLS, uji F ($H_0: b_1 = b_2 = 0$, α = 0,05).
 - Penilaian model: R² dan RMSE pada 72 bulan data sendiri, serta plot data terhadap nilai duga. Tidak ada RMSE/MAE data uji dan tidak ada ramalan pembanding.
 - Pencilan Desember 2024 (672,5 mm) dicatat sebagai keterbatasan, tidak dimodelkan.

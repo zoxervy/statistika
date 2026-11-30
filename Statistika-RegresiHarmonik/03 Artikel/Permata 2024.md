@@ -5,8 +5,9 @@ tags: [statistika, regresi-harmonik, artikel]
 
 # Permata 2024
 
-**Rujukan (APA 7):** Permata, R. P., Ni'mah, R., & Dani, A. T. R. (2024). Daily rainfall forecasting with ARIMA exogenous variables and support vector regression. *Jurnal Varian*, *7*(2), 177–188. https://doi.org/10.30812/varian.v7i2.3202
+**Rujukan (APA 7):** Permata, R. P., Ni'mah, R., & Dani, A. T. R. (2024). Daily rainfall forecasting with ARIMA exogenous variables and support vector regression. *Jurnal Varian*, *7*(2), 171–182. https://doi.org/10.30812/varian.v7i2.3202
 **Berkas PDF:** [[Permata 2024.pdf]] (di `Berkas/Artikel/`)
+**Halaman:** 171–182 sesuai PDF resmi *Jurnal Varian* (header tiap halaman dan *How to Cite* hlm. 171); Crossref mencatat 177–188.
 
 | Data | Metode | Hasil |
 |---|---|---|

@@ -94,20 +94,20 @@ Hipotesis yang diuji adalah $H_0: b_1 = b_2 = 0$ (tidak ada pola musiman) melawa
 
 *Sumber: Hasil pengolahan data (2026).*
 
-Nilai $R^2$ 0,4696 berarti gelombang tahunan menjelaskan sekitar 47% keragaman curah hujan bulanan 2020–2025. Sisanya, sekitar 53%, adalah perbedaan antartahun dan faktor lain yang tidak dimodelkan. RMSE 97,89 mm berarti nilai duga model rata-rata meleset sekitar 98 mm dari data bulanan.
+Nilai $R^2$ 0,4696 berarti gelombang tahunan menjelaskan sekitar 47% keragaman curah hujan bulanan 2020–2025, dengan $R^2$ disesuaikan sebesar 0,4542 setelah memperhitungkan jumlah parameter model. Sisanya, sekitar 53%, adalah perbedaan antartahun dan faktor lain yang tidak dimodelkan. RMSE 97,89 mm berarti nilai duga model rata-rata meleset sekitar 98 mm dari data bulanan.
 
 ![[gambar_4_2_data_dan_nilai_duga.png]]
 
 **Gambar 4.2 Data curah hujan dan nilai duga regresi harmonik**  
 *Sumber: Hasil pengolahan data (2026).*
 
-Gambar 4.2 menunjukkan bahwa kurva model mengikuti pola musiman, tetapi tidak menjangkau puncak hujan yang tinggi. Lima galat terbesar adalah Desember 2024 (data 672,5 mm, nilai duga 283,91 mm, galat 388,59 mm), Juni 2021 (323,0 dan 65,68 mm), Oktober 2022 (395,0 dan 167,76 mm), November 2022 (431,0 dan 233,73 mm), serta Januari 2024 (134,8 dan 304,86 mm). RMSE per tahun paling besar pada 2024 (146,75 mm) dan paling kecil pada 2020 (67,82 mm). Pola ini sama dengan temuan Kusdarwati (2023) pada data Kota Surabaya: model harmonik sudah menjangkau curah hujan rendah tetapi belum menjangkau curah hujan yang tinggi.
+Gambar 4.2 menunjukkan bahwa kurva model mengikuti pola musiman, tetapi tidak menjangkau puncak hujan yang tinggi. Lima galat terbesar adalah Desember 2024 (data 672,5 mm, nilai duga 283,91 mm, galat 388,59 mm), Juni 2021 (323,0 dan 65,68 mm), Oktober 2022 (395,0 dan 167,76 mm), November 2022 (431,0 dan 233,73 mm), serta Januari 2024 (134,8 dan 304,86 mm). RMSE per tahun paling besar pada 2024 (146,75 mm) dan paling kecil pada 2020 (67,82 mm). Pola ini sama dengan temuan Kusdarwati dkk. (2023) pada data Kota Surabaya: model harmonik sudah menjangkau curah hujan rendah tetapi belum menjangkau curah hujan yang tinggi.
 
 Bentuk gelombang dibaca dari amplitudo dan fase:
 
 $$A = \sqrt{7{,}03^2 + 130{,}06^2} = 130{,}25 \qquad \phi = \operatorname{atan2}(7{,}03;\ 130{,}06) = 0{,}0540 \text{ rad}$$
 
-Puncak gelombang terjadi pada $t = \phi/\omega = 0{,}10$, yaitu awal Januari, dengan nilai 174,80 + 130,25 = 305,05 mm. Lembah terjadi enam bulan kemudian, awal Juli, dengan nilai 174,80 − 130,25 = 44,55 mm. Lembah model cocok dengan bulan terkering pada data (Juli, rata-rata 43,2 mm). Puncak model sekitar satu bulan lebih lambat dari bulan terbasah pada data (Desember, rata-rata 350,9 mm).
+Puncak kurva kontinu terjadi pada $t = \phi/\omega = 0{,}10$, yaitu awal Januari, dengan nilai 174,80 + 130,25 = 305,05 mm, sedangkan lembah terjadi enam bulan kemudian ($t = 6{,}10$, awal Juli) dengan nilai 174,80 − 130,25 = 44,55 mm (pada titik bulan bulat Januari dan Juli, nilainya 304,86 mm dan 44,74 mm). Lembah model cocok dengan bulan terkering pada data (Juli, rata-rata 43,2 mm). Puncak model sekitar satu bulan lebih lambat dari bulan terbasah pada data (Desember, rata-rata 350,9 mm).
 
 ## 4.5 Ramalan Curah Hujan Bulanan Tahun 2026
 
@@ -129,7 +129,7 @@ Ramalan diperoleh dengan memasukkan $t = 72$ sampai $83$ ke persamaan pada subba
 | Oktober | 81 | 167,76 | 179,27 |
 | November | 82 | 233,73 | 269,42 |
 | Desember | 83 | 283,91 | 350,87 |
-| **Jumlah setahun** | | **2.097,55** | |
+| **Jumlah setahun** | | **2.097,55** | **2.097,55** |
 
 *Sumber: Hasil pengolahan data (2026). Kolom rata-rata dihitung dari Tabel 4.1 sebagai pembanding baca, bukan ukuran akurasi.*
 
@@ -164,7 +164,7 @@ Model tidak memuat tren, jadi ramalan untuk tahun mana pun sama dengan kurva mus
 
 ### 4.7.2 Perbandingan dengan penelitian dasar
 
-Hasil ini sejalan dengan Kusdarwati (2023), yang memodelkan curah hujan Malang dan Banyuwangi dengan harmonik orde pertama karena hanya ada satu periode ulang tahunan. Penelitian itu juga mendapati model harmonik belum menjangkau curah hujan yang tinggi, sama dengan Gambar 4.2. Kusdarwati (2023) menambahkan ARMA dan pencilan pada sisaan model harmonik; langkah itu tidak dilakukan di sini.
+Hasil ini sejalan dengan Kusdarwati dkk. (2023), yang memodelkan curah hujan Malang dan Banyuwangi dengan harmonik orde pertama karena hanya ada satu periode ulang tahunan. Penelitian itu juga mendapati model harmonik belum menjangkau curah hujan yang tinggi, sama dengan Gambar 4.2. Kusdarwati dkk. (2023) menambahkan ARMA dan pencilan pada sisaan model harmonik; langkah itu tidak dilakukan di sini.
 
 Astuti dkk. (2018) memodelkan curah hujan Kota Mataram dengan regresi nonparametrik deret Fourier dan memperoleh $R^2$ 0,959 sampai 0,988 dengan 101 sampai 106 knot. Penelitian ini hanya memakai tiga parameter, sehingga $R^2$ 0,4696 lebih rendah. Angka itu dekat dengan regresi deret Fourier curah hujan bulanan Kota Ambon dengan $R^2$ 0,5719 (Kotarumalos dkk., 2025) dan Kota Bengkulu dengan $R^2$ 61,2% (Syendra Wanti dkk., 2026). Nilai $R^2$ antarpenelitian tidak dapat dibandingkan langsung karena data dan jumlah parameternya berbeda.
 

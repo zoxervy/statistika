@@ -46,7 +46,7 @@ Kota Mataram, NTB; data Januari 2020–Desember 2025; pengolahan Oktober sampai 
   2. Juli 2021 dan Agustus 2023 tercatat 0,00 mm, padahal ada hari hujan (6 dan 1). Dugaan: hujan di bawah batas ukur dicatat nol, tetapi salah cetak belum bisa dikesampingkan. Angka tidak diubah.
   3. Rata-rata 2024: edisi 2025 menulis 150,73 mm, edisi 2026 menulis 166,82 mm. Data bulanan 2024 tetap dari edisi 2025 karena edisi 2026 tidak memuat rincian bulanan.
   4. Presisi angka berbeda antar edisi dan tidak dicocokkan ke portal BMKG.
-  5. Desember 2024 tercatat 672,5 mm, di atas batas pencilan 590,0 mm, dan tetap dipakai. Satu bulan seekstrem ini bisa menarik kurva; Kusdarwati (2023) mencatat pencilan yang sangat besar dapat membuat koefisien sinus dan kosinus tidak nyata.
+  5. Desember 2024 tercatat 672,5 mm, di atas batas pencilan 590,0 mm, dan tetap dipakai. Satu bulan seekstrem ini bisa menarik kurva; Kusdarwati dkk. (2023) mencatat pencilan yang sangat besar dapat membuat koefisien sinus dan kosinus tidak nyata.
 - **Selisih 0,01 mm pada 2024** di teks: hitungan 150,725 vs tabel 150,73. Itu hanya pembulatan.
 - Konsep: [[Konsep Keanehan Data]]; rincian: [[Catatan Kualitas Data]], [[Revisi BPS 2024]].
 
@@ -84,7 +84,7 @@ Hitung mean, median, modus, simpangan baku per tahun dan seluruh data. Contoh me
 - Hitung amplitudo dan fase: seberapa besar ayunan dan bulan berapa puncaknya. Konsep: [[Konsep Amplitudo dan Fase]].
 - Masukkan t = 72 sampai 83 (Januari sampai Desember 2026) ke rumus, hasilnya 12 ramalan.
 - Ramalan 2026 belum bisa dinilai karena data hujan 2026 belum terbit. Konsep: [[Konsep Data Latih dan Data Uji]].
-- Sumber: urutan langkah mengikuti Kusdarwati (2023); R² dan RMSE mengikuti Kotarumalos dkk. (2025).
+- Sumber: urutan langkah mengikuti Kusdarwati dkk. (2023); R² dan RMSE mengikuti Kotarumalos dkk. (2025).
 
 ## Yang sudah dibuang (jangan muncul lagi)
 Sejak 25 Nov 2026 juga dibuang: data uji 2025, MAE, dan dua tebakan pembanding, karena dosen meminta langsung meramal 2026 ([[Keputusan Ramal 2026 dan Dasar Penelitian]]).
@@ -95,7 +95,7 @@ Uji stasioneritas ADF, uji Ljung-Box, uji t, dan model SARIMA sebagai pembanding
 - *Kenapa data dari BPS, bukan BMKG?* Portal BMKG membatasi unduhan dua tahun per permintaan dan perlu akun; buku BPS terbuka dan datanya memang asal BMKG.
 - *Kenapa angka 0,00 mm dibiarkan?* Karena kami tidak berhak mengubah angka sumber; keanehannya dicatat di 3.5.
 - *Kenapa tidak ada data uji?* Arahan dosen: langsung meramal 2026 dari semua data. Akibatnya R² dan RMSE hanya menilai kecocokan, dan itu ditulis terus terang di Bab II 2.5.
-- *Penelitian dasarnya apa?* Kusdarwati (2023) untuk cara kerja harmonik, Astuti dkk. (2018) untuk Kota Mataram yang kami lanjutkan dengan data baru.
+- *Penelitian dasarnya apa?* Kusdarwati dkk. (2023) untuk cara kerja harmonik, Astuti dkk. (2018) untuk Kota Mataram yang kami lanjutkan dengan data baru.
 - *Kenapa hanya uji F?* Yang ditanya cuma satu: ada pola musiman atau tidak. Dua koefisien dinilai sekaligus oleh uji F.
 - *Statistik yang dipakai apa?* Mean, median, modus, simpangan baku sampel (n−1), OLS, uji F, R², RMSE.
 

@@ -9,7 +9,7 @@
 		{"type":"file","id":"n0_0","file":"Panduan/00 Mulai Di Sini.md","x":20,"y":310,"width":480,"height":360},
 		{"type":"file","id":"n0_1","file":"08 Presentasi/Anggota Kelompok.md","x":20,"y":710,"width":480,"height":260},
 		{"type":"text","id":"step_1","text":"## 1. Arahan Dosen\nKonsultasi 27 Okt 2026 (Ibu Siti Soraya, M.Si).\n14 Keputusan: K01–K11, adopsi Regresi Harmonik, batas Bab III.","x":660,"y":40,"width":480,"height":230,"color":"1"},
-		{"type":"text","id":"step_2","text":"## 2. Penelitian Terdahulu\n15 Artikel (2016–2026) di Tabel 2.1.\nAstuti (2018): Fourier Mataram, dasar yang dilanjutkan.\nKusdarwati (2023): alur model harmonik, dasar.\nAzmi (2020): Dosen Siti Soraya.","x":1300,"y":40,"width":480,"height":230,"color":"2"},
+		{"type":"text","id":"step_2","text":"## 2. Penelitian Terdahulu\n15 Artikel (2016–2026) di Tabel 2.1.\nAstuti dkk. (2018): Fourier Mataram, dasar yang dilanjutkan.\nKusdarwati dkk. (2023): alur model harmonik, dasar.\nAzmi dkk. (2020): Dosen Siti Soraya.","x":1300,"y":40,"width":480,"height":230,"color":"2"},
 		{"type":"file","id":"n2_0","file":"03 Artikel/Tabel 2.1 Penelitian Terdahulu.md","x":1300,"y":310,"width":480,"height":360},
 		{"type":"file","id":"n2_1","file":"03 Artikel/Astuti 2018.md","x":1300,"y":710,"width":480,"height":260},
 		{"type":"file","id":"n2_2","file":"03 Artikel/Kusdarwati 2023.md","x":1300,"y":1010,"width":480,"height":260},

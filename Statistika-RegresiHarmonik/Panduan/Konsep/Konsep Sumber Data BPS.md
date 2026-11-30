@@ -28,7 +28,7 @@ Salah paham umum: mengira "buku 2021 = data 2021". Salah; itu data 2020.
 ## Mengapa bukan portal BMKG
 1. Portal BMKG daring membatasi unduhan dua tahun per permintaan dan perlu akun. Kita butuh enam tahun.
 2. Buku BPS terbuka, bisa diperiksa siapa saja.
-3. Peneliti lain juga memakai hujan dari buku BPS (Kusdarwati, 2023; Purnama, 2021).
+3. Peneliti lain juga memakai hujan dari buku BPS (Kusdarwati dkk., 2023; Purnama, 2021).
 
 ## Cara data dipindahkan dan diperiksa
 1. PDF diubah ke teks dengan *pdftotext*.

@@ -75,4 +75,14 @@ Bab IV, Bab V, hasil model, dan bahan presentasi dipindah ke `arsip_di_luar_bab3
 | Wilks (2019) dilepas | Buku luar negeri. Pengganti dicek ke teks artikel: Kusdarwati (persamaan harmonik dengan cos dan sin), Zega (persamaan Fourier, 'frekuensi dan amplitudo'), Astuti dan Kotarumalos (OLS), Darmawan (F berderajat bebas (2, n−3)), Azmi (Significance F) | teks artikel (scratch/art15) |
 Rekap uji pada 12 artikel yang terbaca: [[Catatan Progres 31 Okt 2026]].
 
-Catatan skrip: nama `buat_pdf_harmonik.py` pada baris di atas adalah nama lama; sejak 31 Okt malam skrip itu digabung ke `build/buat_docx.py` ([[Riwayat Pekerjaan]], tahap 7). Hitungan 27 entri berlaku sebelum Wei dilepas; sekarang 26.
+Catatan skrip: nama `buat_pdf_harmonik.py` pada baris di atas adalah nama lama; sejak 31 Okt malam skrip itu digabung ke `build/buat_docx.py` ([[Riwayat Pekerjaan]], tahap 7). Hitungan 27 entri berlaku sebelum Wei dilepas; sekarang 22 entri.
+
+## Audit langsung 15 PDF artikel dan Bab I–IV (30 Nov 2026)
+| Unsur | Hasil | Cara cek |
+|---|---|---|
+| Seluruh angka Bab I–IV vs CSV 72 bulan & `hasil_bab4.json` | 100% cocok (0 selisih) | Dihitung ulang skrip Python (mean, median, modus, SD, IQR 590,0 mm, OLS, ANOVA uji F, R², R² adj, RMSE, A, φ, ramalan 2026) |
+| Kusdarwati dkk. (2023) | Diperbaiki jadi 3 penulis (`Kusdarwati, H., Efendi, A., & Amaliana, L.`) dan sitasi `Kusdarwati dkk. (2023)` | Dicek ke `Berkas/Artikel/Kusdarwati 2023.pdf` hlm. 14 (Crossref hanya mencatat penulis pertama) |
+| Azmi, Hadi, & Soraya (2020) di Tabel 2.1 & Daftar Pustaka | Hasil prediksi 2011 diperbaiki dari `226` menjadi `246,539 hari hujan (dibulatkan 247 hari)`; judul disamakan dengan PDF hlm. 73 | Dicek ke `Berkas/Artikel/Azmi 2020.pdf` hlm. 73, 79, 80 |
+| Tulak dkk. (2022) di Tabel 2.1 & Daftar Pustaka | Hasil ekstrem diperbaiki jadi `1–5 kali per tahun pada awal dan akhir tahun` (bukan hampir setiap bulan); judul disamakan dengan PDF hlm. 47 | Dicek ke `Berkas/Artikel/Tulak 2022.pdf` hlm. 47, 50, 52 |
+| Permata dkk. (2024) di Daftar Pustaka | Halaman diperbaiki `177–188` → `171–182` | Dicek ke `Berkas/Artikel/Permata 2024.pdf` hlm. 171–182 |
+| Bab II 2.5 & Bab IV 4.4–4.5 | `R² disesuaikan` diberi rujukan (Azmi dkk., 2020; Kotarumalos dkk., 2025) dan penjelasan singkat; beda puncak kontinu (305,05 mm) vs bulan bulat (304,86 mm) diperjelas; jumlah setahun kolom kanan Tabel 4.6 dilengkapi (`2.097,55`) | Dicek ke PDF Azmi hlm. 78, Kotarumalos hlm. 4528, dan `hasil_bab4.json` |

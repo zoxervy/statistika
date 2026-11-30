@@ -14,7 +14,7 @@ Dosen minta tabel minimal 15 artikel dengan rujukan tahun 2016 ke atas. Fungsiny
 
 **1. Regresi deret Fourier atau harmonik (5)**
 - Astuti dkk. (2018): Kota Mataram, tiga stasiun, regresi nonparametrik Fourier.
-- Kusdarwati (2023): tiga kota Jawa Timur, harmonik plus ARMA.
+- Kusdarwati dkk. (2023): tiga kota Jawa Timur, harmonik plus ARMA.
 - Anandari dkk. (2022): Jawa Barat, Fourier dengan prediktor cuaca.
 - Syendra Wanti dkk. (2026): Kota Bengkulu, Fourier.
 - Kotarumalos dkk. (2025): Kota Ambon, Fourier dan Spline.
@@ -36,7 +36,7 @@ Permata dkk. (2024): enam pos di Surabaya; model dipilih lewat RMSE terkecil.
 - Sebagian besar studi peramalan memakai SARIMA atau pembelajaran mesin.
 
 ## Perbedaan penelitian kita
-Data bulanan resmi BPS Kota Mataram enam tahun; regresi harmonik k = 1 dengan tiga parameter yang ditafsirkan lewat amplitudo dan fase; ramalan 12 bulan 2026 dari model yang memakai semua data. Dasar: Kusdarwati (2023) dan Astuti dkk. (2018) ([[Keputusan Ramal 2026 dan Dasar Penelitian]]). Kalimat aman: "model harmonik parametrik univariat pada data bulanan BPS Kota Mataram belum kami temukan". Jangan menulis "belum pernah ada".
+Data bulanan resmi BPS Kota Mataram enam tahun; regresi harmonik k = 1 dengan tiga parameter yang ditafsirkan lewat amplitudo dan fase; ramalan 12 bulan 2026 dari model yang memakai semua data. Dasar: Kusdarwati dkk. (2023) dan Astuti dkk. (2018) ([[Keputusan Ramal 2026 dan Dasar Penelitian]]). Kalimat aman: "model harmonik parametrik univariat pada data bulanan BPS Kota Mataram belum kami temukan". Jangan menulis "belum pernah ada".
 
 ## Hati-hati
 - Baris Zega dan Aulia Putri menyebut ADF atau stasioneritas. Itu isi artikel mereka, bukan metode kita.

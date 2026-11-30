@@ -23,6 +23,6 @@ Catatan arahan dosen pengampu (Siti Soraya, M.Si) serta keputusan penyesuaian me
 | [[Keputusan Batas Sampai Bab III]] | (diskusi setelah konsul) | Naskah laporan formal berhenti pada Bab III. Tidak ada Bab IV dan Bab V. | Tidak berlaku (30 Nov 2026) |
 | [[Keputusan Lanjut ke Bab IV]] | permintaan kelompok (30 Nov 2026) | Laporan memuat Bab I–IV (tanpa Bab V); Bab IV berisi hasil model dan ramalan 2026. | Final |
 | [[Keputusan Metode Regresi Harmonik]] | (keputusan pengembangan alternatif unggulan) | Metode regresi harmonik deret Fourier diadopsi karena merepresentasikan pola monsun tahunan secara langsung dengan 3 parameter dan didukung 15 artikel. | Final |
-| [[Keputusan Ramal 2026 dan Dasar Penelitian]] | arahan dosen setelah konsul (25 Nov 2026): langsung ramal 2026, bukan data uji 2025; pilih 1–2 penelitian terdahulu sebagai dasar | Seluruh 72 bulan dipakai menyusun model, ramalan Januari–Desember 2026; dasar Kusdarwati (2023) dan Astuti dkk. (2018); kecocokan dinilai dengan R² dan RMSE. | Final |
+| [[Keputusan Ramal 2026 dan Dasar Penelitian]] | arahan dosen setelah konsul (25 Nov 2026): langsung ramal 2026, bukan data uji 2025; pilih 1–2 penelitian terdahulu sebagai dasar | Seluruh 72 bulan dipakai menyusun model, ramalan Januari–Desember 2026; dasar Kusdarwati dkk. (2023) dan Astuti dkk. (2018); kecocokan dinilai dengan R² dan RMSE. | Final |
 
 Kembali: [[00 Peta Proyek]]

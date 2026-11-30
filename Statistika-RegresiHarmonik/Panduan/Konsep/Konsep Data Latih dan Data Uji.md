@@ -19,7 +19,7 @@ Latihan soal = data latih. Ujian dengan soal baru = data uji. Rencana lama menyi
 ## Akibatnya
 - R² dan RMSE dihitung dari 72 bulan yang sama dengan yang dipakai membuat rumus. Angka itu mengukur **kecocokan**, bukan akurasi ramalan ([[Konsep R-Squared dan Goodness of Fit]], [[Konsep RMSE dan MAE]]).
 - Akurasi ramalan 2026 baru bisa dicek setelah BPS menerbitkan *Kota Mataram dalam Angka 2027*, yang memuat data 2026.
-- Cara ini sama dengan penelitian dasar Kusdarwati (2023), yang menilai model dari plot data terhadap nilai duga dan AIC, tanpa data uji.
+- Cara ini sama dengan penelitian dasar Kusdarwati dkk. (2023), yang menilai model dari plot data terhadap nilai duga dan AIC, tanpa data uji.
 
 ## Kalau ditanya dosen atau teman
 *Kenapa tidak disisakan data uji?* Arahan dosen: langsung meramal 2026. Keterbatasannya ditulis terus terang di Bab II 2.5.

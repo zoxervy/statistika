@@ -23,7 +23,7 @@ Bab I menjawab satu pertanyaan: **kenapa penelitian ini perlu dilakukan?** Dosen
 - **Alasan:** Kalimat tentang pola dipasangkan dengan angka sendiri, jadi pembaca melihat teori dan data selaras. Klaim khusus NTB sudah dihapus karena sumbernya tidak mendukung. Lihat [[Konsep Monsun dan El Nino]].
 
 ### Paragraf 3: Mataram dan sumber data
-- **Isi:** Mataram adalah pusat sosial-ekonomi NTB. Datanya terbuka di buku BPS (asal BMKG). Peneliti lain juga memakai data hujan dari buku BPS (Kusdarwati, 2023; Purnama, 2021).
+- **Isi:** Mataram adalah pusat sosial-ekonomi NTB. Datanya terbuka di buku BPS (asal BMKG). Peneliti lain juga memakai data hujan dari buku BPS (Kusdarwati dkk., 2023; Purnama, 2021).
 - **Artinya:** Data kami sah, mudah diperiksa siapa saja, dan ada contoh peneliti lain yang memakai sumber serupa.
 - **Alasan:** Dosen bisa menanyakan "datanya dari mana". Jawaban disiapkan di sini dan dirinci di Bab III. Lihat [[Konsep Sumber Data BPS]].
 
@@ -33,18 +33,18 @@ Bab I menjawab satu pertanyaan: **kenapa penelitian ini perlu dilakukan?** Dosen
 - **Alasan:** Paragraf ini menjembatani "ada pola 12 bulan" menuju "pakai gelombang". Sumber: Susilokarti dkk. (2016), Darmawan dkk. (2017). Lihat [[Konsep Deret Waktu dan Pola Musiman]].
 
 ### Paragraf 5: regresi harmonik
-- **Isi:** Regresi harmonik memodelkan pola periodik dengan sinus dan kosinus, sudah dipakai pada data curah hujan Indonesia (Kusdarwati, 2023; Zega dan Mardiningsih, 2025). Puncak musim hujan dan lembah kemarau digambar sebagai satu gelombang. Periode sekitar 12 bulan juga ditemukan di Bandung, Jayapura, dan tiga kota Jawa Timur.
+- **Isi:** Regresi harmonik memodelkan pola periodik dengan sinus dan kosinus, sudah dipakai pada data curah hujan Indonesia (Kusdarwati dkk., 2023; Zega dan Mardiningsih, 2025). Puncak musim hujan dan lembah kemarau digambar sebagai satu gelombang. Periode sekitar 12 bulan juga ditemukan di Bandung, Jayapura, dan tiga kota Jawa Timur.
 - **Artinya:** Gelombang sinus-kosinus adalah alat bawaan untuk menggambar ombak. Peneliti lain di kota lain sudah menemukan periode yang sama.
 - **Alasan:** Memperkuat bahwa metode ini wajar dipakai, bukan ide asal-asalan. Lihat [[Konsep Regresi Harmonik dan Gelombang Sinus Kosinus]].
 
 ### Paragraf 6: kenapa tidak SARIMA
-- **Isi:** SARIMA banyak dipakai untuk meramal hujan, antara lain oleh Purnama (2021) dan Aulia Putri dkk. (2026). Kusdarwati (2023) memodelkan pola musiman dulu dengan fungsi harmonik, baru memeriksa sisanya. Dibandingkan model SARIMA, regresi harmonik orde pertama hanya butuh tiga parameter, bisa ditafsirkan lewat amplitudo dan fase, dan kurvanya tetap mengikuti siklus tahunan (Kusdarwati, 2023; Zega & Mardiningsih, 2025).
+- **Isi:** SARIMA banyak dipakai untuk meramal hujan, antara lain oleh Purnama (2021) dan Aulia Putri dkk. (2026). Kusdarwati dkk. (2023) memodelkan pola musiman dulu dengan fungsi harmonik, baru memeriksa sisanya. Dibandingkan model SARIMA, regresi harmonik orde pertama hanya butuh tiga parameter, bisa ditafsirkan lewat amplitudo dan fase, dan kurvanya tetap mengikuti siklus tahunan (Kusdarwati dkk., 2023; Zega & Mardiningsih, 2025).
 - **Artinya:** SARIMA adalah model peramalan yang menebak bulan ini dari bulan-bulan sebelumnya, dengan banyak angka pengatur. Model rumit tidak otomatis lebih baik. Untuk data musiman, tiga angka sudah cukup untuk menggambar siklus.
 - **Alasan:** Menjelaskan pilihan metode. Kata "banyak dipakai" dan nama Purnama (2021), Aulia Putri dkk. (2026) dipakai agar tidak mengklaim "paling sering". Kusdarwati dan Zega menjadi sumber bahwa model harmonik memang dipakai dengan cara ini.
 - **Hati-hati:** jangan bilang SARIMA "lebih buruk". Yang tertulis hanya bahwa model kita lebih sederhana (tiga parameter). Klaim "ramalan SARIMA cenderung konstan" dibuang karena sumbernya (Aulia dkk., 2019) dilepas.
 
 ### Paragraf 7: celah penelitian
-- **Isi:** Penelitian hujan di Mataram sebelumnya memakai LSTM data harian (Hadinata dkk., 2026) dan regresi nonparametrik deret Fourier tiga stasiun (Astuti dkk., 2018). Kami melanjutkan Astuti dkk. (2018) dengan data BPS yang lebih baru dan mengikuti cara kerja Kusdarwati (2023): regresi harmonik orde satu, OLS dari 72 data bulanan, dinilai dengan R² dan RMSE (Kotarumalos dkk., 2025), lalu meramal 2026.
+- **Isi:** Penelitian hujan di Mataram sebelumnya memakai LSTM data harian (Hadinata dkk., 2026) dan regresi nonparametrik deret Fourier tiga stasiun (Astuti dkk., 2018). Kami melanjutkan Astuti dkk. (2018) dengan data BPS yang lebih baru dan mengikuti cara kerja Kusdarwati dkk. (2023): regresi harmonik orde satu, OLS dari 72 data bulanan, dinilai dengan R² dan RMSE (Kotarumalos dkk., 2025), lalu meramal 2026.
 - **Artinya:** Orang sudah meneliti hujan Mataram, tetapi dengan cara lain. Kami mengerjakan versi sederhana dengan data resmi bulanan.
 - **Alasan:** Bab I wajib menunjukkan "apa bedanya penelitian ini". *Parametrik* = bentuk rumus ditentukan dulu (sinus-kosinus), tinggal cari angkanya. *Nonparametrik* = bentuk rumus dibiarkan mengikuti data. *Univariat* = hanya satu variabel (curah hujan).
 - **Kenapa dua artikel itu:** dosen meminta satu atau dua penelitian terdahulu sebagai dasar, lalu diikuti dengan data berbeda ([[Keputusan Ramal 2026 dan Dasar Penelitian]]). Kusdarwati menulis bahwa daerah dengan satu periode ulang tahunan dapat dimodelkan dengan harmonik orde satu. Astuti meneliti kota yang sama dan memprediksi tahun 2017.
@@ -63,7 +63,7 @@ Dua manfaat: contoh penerapan regresi harmonik dari data mentah sampai ramalan 2
 
 ## Kalau ditanya dosen
 - *Kenapa regresi harmonik?* Hujan berpola 12 bulan; sinus-kosinus adalah alat paling sederhana untuk pola berulang; hanya tiga parameter.
-- *Apa bedanya dengan penelitian sebelumnya?* Data bulanan resmi BPS Kota Mataram enam tahun, model parametrik k = 1 yang bisa ditafsirkan, dan ramalan 2026. Dasarnya Kusdarwati (2023) dan Astuti dkk. (2018).
+- *Apa bedanya dengan penelitian sebelumnya?* Data bulanan resmi BPS Kota Mataram enam tahun, model parametrik k = 1 yang bisa ditafsirkan, dan ramalan 2026. Dasarnya Kusdarwati dkk. (2023) dan Astuti dkk. (2018).
 - *Apa batasannya?* Satu variabel saja; faktor seperti El Niño tidak dimasukkan.
 
 Berikutnya: [[03 Bab II Kajian Pustaka]]

@@ -15,7 +15,7 @@ Arah angin besar berganti dua kali setahun.
 Tulak dkk. (2022) menjelaskan hujan cenderung naik saat monsun barat dan turun saat monsun timur; Permata dkk. (2024) menyebut musim hujan November–April dan kemarau Mei–Oktober. Karena pergantian ini terjadi tiap tahun, pola hujan berulang tiap 12 bulan. Itu alasan model memakai gelombang berperiode 12 bulan ([[Konsep Regresi Harmonik dan Gelombang Sinus Kosinus]]).
 
 ## El Niño
-Gangguan suhu laut di Samudra Pasifik (ENSO) yang dapat menggeser sebaran hujan antartahun (Aulia Putri dkk., 2026). Ini memengaruhi **perbedaan antartahun**, bukan pola musiman rata-rata. Kusdarwati (2023) mencatat periode satu tahun akibat monsun terlihat pada periodogram curah hujan bulanan tiga kota di Jawa Timur, sedangkan periode akibat ENSO tidak terlihat.
+Gangguan suhu laut di Samudra Pasifik (ENSO) yang dapat menggeser sebaran hujan antartahun (Aulia Putri dkk., 2026). Ini memengaruhi **perbedaan antartahun**, bukan pola musiman rata-rata. Kusdarwati dkk. (2023) mencatat periode satu tahun akibat monsun terlihat pada periodogram curah hujan bulanan tiga kota di Jawa Timur, sedangkan periode akibat ENSO tidak terlihat.
 
 ## Di penelitian kita
 - El Niño disebut sebagai latar, tetapi **tidak dimasukkan ke model**, karena hanya satu variabel yang dipakai (univariat).

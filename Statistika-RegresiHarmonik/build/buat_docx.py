@@ -92,7 +92,7 @@ c1 = lambda x: f"{x:.1f}".replace(".", ",")
 
 c2 = lambda x: f"{x:.2f}".replace(".", ",")
 
-CITE = {"Astuti 2018": "Astuti dkk. (2018)", "Kusdarwati 2023": "Kusdarwati (2023)", "Anandari 2022": "Anandari dkk. (2022)",
+CITE = {"Astuti 2018": "Astuti dkk. (2018)", "Kusdarwati 2023": "Kusdarwati dkk. (2023)", "Anandari 2022": "Anandari dkk. (2022)",
         "Syendra Wanti 2026": "Syendra Wanti dkk. (2026)", "Susilokarti 2016": "Susilokarti dkk. (2016)", "Darmawan 2017": "Darmawan dkk. (2017)",
         "Tulak 2022": "Tulak dkk. (2022)", "Zega 2025": "Zega & Mardiningsih (2025)", "Habinuddin 2019": "Habinuddin dkk. (2019)",
         "Purnama 2021": "Purnama (2021)", "Kotarumalos 2025": "Kotarumalos dkk. (2025)", "Hadinata 2026": "Hadinata dkk. (2026)",
@@ -465,21 +465,21 @@ class Harmonik(Revisi):
             "Curah hujan adalah unsur iklim yang berpengaruh pada pertanian (Hadinata dkk., 2026), pengelolaan sumber daya air, dan risiko bencana hidrometeorologi (Aulia Putri dkk., 2026). "
             "Curah hujan tinggi dalam waktu lama dapat memicu banjir dan tanah longsor (Aulia Putri dkk., 2026), sedangkan musim kemarau yang panjang membuat wilayah rentan kekeringan (Aulia Putri dkk., 2026). "
             "Karena itu, gambaran dan perkiraan curah hujan bulanan diperlukan untuk perencanaan, mitigasi bencana, dan pengelolaan sumber daya air (Aulia Putri dkk., 2026).",
-            "Iklim Indonesia didominasi pola hujan monsunal (Kusdarwati, 2023; Tulak dkk., 2022), dengan musim hujan sekitar November sampai April dan kemarau sekitar Mei sampai Oktober (Permata dkk., 2024). "
+            "Iklim Indonesia didominasi pola hujan monsunal (Kusdarwati dkk., 2023; Tulak dkk., 2022), dengan musim hujan sekitar November sampai April dan kemarau sekitar Mei sampai Oktober (Permata dkk., 2024). "
             f"Data Kota Mataram 2020-2025 menunjukkan pola yang sama: rata-rata November sampai April {c1(_wet)} mm, sedangkan Mei sampai Oktober {c1(_dry)} mm. Pola naik-turun ini berulang setiap tahun.",
             "Kota Mataram adalah pusat kegiatan sosial dan ekonomi Provinsi Nusa Tenggara Barat, sehingga informasi curah hujan dibutuhkan untuk perencanaan wilayah (Hadinata dkk., 2026). "
             "Data curah hujan bulanan Kota Mataram tersedia secara terbuka pada publikasi tahunan <i>Kota Mataram dalam Angka</i> yang diterbitkan BPS dengan data asal BMKG. "
-            "Data curah hujan bulanan dari BPS juga dipakai sebagai sumber data penelitian peramalan curah hujan di daerah lain (Kusdarwati, 2023; Purnama, 2021).",
+            "Data curah hujan bulanan dari BPS juga dipakai sebagai sumber data penelitian peramalan curah hujan di daerah lain (Kusdarwati dkk., 2023; Purnama, 2021).",
             "Data curah hujan bulanan adalah deret waktu, yaitu pengamatan yang berurutan menurut waktu. Analisis spektral pada curah hujan bulanan di Subang dan di satu kota di Jawa Barat menunjukkan pola yang berulang dengan periode sekitar 12 bulan, "
             "meskipun bentuk pola musimannya dapat berubah antarperiode (Susilokarti dkk., 2016; Darmawan dkk., 2017). Pola berulang seperti ini lebih tepat digambarkan dengan fungsi periodik daripada garis lurus terhadap waktu.",
-            "Regresi harmonik memodelkan pola periodik dengan fungsi sinus dan kosinus dari waktu, dan sudah dipakai pada data curah hujan Indonesia (Kusdarwati, 2023; Zega & Mardiningsih, 2025). "
-            "Model ini menggambarkan puncak musim hujan dan lembah musim kemarau sebagai satu gelombang (Kusdarwati, 2023; Syendra Wanti dkk., 2026). "
-            "Analisis spektral pada curah hujan Kota Bandung dan Kota Jayapura juga menemukan periode dominan sekitar 12 bulan (Habinuddin dkk., 2019; Tulak dkk., 2022), dan periodogram curah hujan bulanan tiga kota di Jawa Timur menunjukkan periode musiman satu tahun (Kusdarwati, 2023).",
+            "Regresi harmonik memodelkan pola periodik dengan fungsi sinus dan kosinus dari waktu, dan sudah dipakai pada data curah hujan Indonesia (Kusdarwati dkk., 2023; Zega & Mardiningsih, 2025). "
+            "Model ini menggambarkan puncak musim hujan dan lembah musim kemarau sebagai satu gelombang (Kusdarwati dkk., 2023; Syendra Wanti dkk., 2026). "
+            "Analisis spektral pada curah hujan Kota Bandung dan Kota Jayapura juga menemukan periode dominan sekitar 12 bulan (Habinuddin dkk., 2019; Tulak dkk., 2022), dan periodogram curah hujan bulanan tiga kota di Jawa Timur menunjukkan periode musiman satu tahun (Kusdarwati dkk., 2023).",
             "Model ARIMA musiman (SARIMA) banyak dipakai dalam peramalan curah hujan, antara lain oleh Purnama (2021) dan Aulia Putri dkk. (2026). "
-            "Kusdarwati (2023) memodelkan komponen musiman lebih dulu dengan fungsi harmonik, baru kemudian memeriksa autokorelasi residualnya. "
-            "Dibandingkan model SARIMA, regresi harmonik orde pertama (k = 1) hanya memerlukan tiga parameter, dapat ditafsirkan melalui amplitudo dan fase, serta menghasilkan kurva ramalan yang tetap mengikuti siklus tahunan (Kusdarwati, 2023; Zega & Mardiningsih, 2025).",
+            "Kusdarwati dkk. (2023) memodelkan komponen musiman lebih dulu dengan fungsi harmonik. "
+            "Dibandingkan model SARIMA, regresi harmonik orde pertama (k = 1) hanya memerlukan tiga parameter, dapat ditafsirkan melalui amplitudo dan fase, serta menghasilkan kurva ramalan yang tetap mengikuti siklus tahunan (Kusdarwati dkk., 2023; Zega & Mardiningsih, 2025).",
             "Penelitian curah hujan di Kota Mataram sebelumnya memakai LSTM dengan data harian BMKG (Hadinata dkk., 2026) dan regresi nonparametrik deret Fourier pada tiga stasiun untuk prediksi tahun 2017 (Astuti dkk., 2018). "
-            "Penelitian ini melanjutkan Astuti dkk. (2018) dengan data Kota Mataram yang lebih baru, yaitu 72 data bulanan resmi BPS (2020-2025), dan mengikuti alur Kusdarwati (2023): daerah dengan satu periode ulang tahunan dapat dimodelkan dengan regresi harmonik orde pertama. "
+            "Penelitian ini melanjutkan Astuti dkk. (2018) dengan data Kota Mataram yang lebih baru, yaitu 72 data bulanan resmi BPS (2020-2025), dan mengikuti alur Kusdarwati dkk. (2023): daerah dengan satu periode ulang tahunan dapat dimodelkan dengan regresi harmonik orde pertama. "
             "Koefisien ditaksir dengan <i>Ordinary Least Squares</i> (OLS) dari seluruh data, kecocokan model dinilai dengan R^{2} dan RMSE seperti pada Kotarumalos dkk. (2025), lalu model dipakai meramal curah hujan bulanan tahun 2026. Laporan ini memuat Bab I sampai Bab III.",
         ]: self.para(t)
         self.h2("1.2", "Rumusan Masalah")
@@ -508,19 +508,19 @@ class Harmonik(Revisi):
                   "Simpangan baku sampel mengukur sebaran data terhadap mean, dengan pembagi n − 1 karena data merupakan sampel (Sudaryono, 2021):")
         self.eq("x̄ = Σx_{i} / n        s = √[ Σ(x_{i} − x̄)^{2} / (n − 1) ]")
         self.h2("2.4", "Regresi Harmonik")
-        self.para("Regresi harmonik memakai fungsi sinus dan kosinus (deret Fourier) untuk memodelkan pola periodik (Kusdarwati, 2023; Zega & Mardiningsih, 2025). Untuk data bulanan dengan periode T = 12 bulan, frekuensi sudutnya ω = 2π/12, dan model orde pertama (k = 1) adalah:")
+        self.para("Regresi harmonik memakai fungsi sinus dan kosinus (deret Fourier) untuk memodelkan pola periodik (Kusdarwati dkk., 2023; Zega & Mardiningsih, 2025). Untuk data bulanan dengan periode T = 12 bulan, frekuensi sudutnya ω = 2π/12, dan model orde pertama (k = 1) adalah:")
         self.eq("Y_{t} = b_{0} + b_{1} sin(2πt/12) + b_{2} cos(2πt/12) + ε_{t}")
-        self.para("dengan Y_{t} curah hujan bulan ke-t, b_{0} intersep, b_{1} dan b_{2} koefisien sinus dan kosinus, serta ε_{t} galat acak dengan rata-rata nol. Orde pertama dipakai karena curah hujan di daerah yang hanya memiliki satu periode ulang, misalnya satu tahun, dapat dimodelkan dengan harmonik orde satu (Kusdarwati, 2023). "
+        self.para("dengan Y_{t} curah hujan bulan ke-t, b_{0} intersep, b_{1} dan b_{2} koefisien sinus dan kosinus, serta ε_{t} galat acak dengan rata-rata nol. Orde pertama dipakai karena curah hujan di daerah yang hanya memiliki satu periode ulang, misalnya satu tahun, dapat dimodelkan dengan harmonik orde satu (Kusdarwati dkk., 2023). "
                   "Koefisien ditaksir dengan <i>Ordinary Least Squares</i> (OLS), yaitu meminimalkan jumlah kuadrat galat (Astuti dkk., 2018; Kotarumalos dkk., 2025). Analisis harmonik memberikan informasi frekuensi dan amplitudo siklus (Zega & Mardiningsih, 2025). Bentuk gelombangnya ditafsirkan melalui amplitudo A (setengah jarak puncak ke lembah) dan fase φ (letak puncak dalam setahun); rumusnya diturunkan dari identitas trigonometri:")
         self.eq("A = √(b_{1}^{2} + b_{2}^{2})        φ = atan2(b_{1}, b_{2})        puncak pada t = φ/ω")
-        self.para("Pengaruh gelombang tahunan diuji dengan uji F. Hipotesis nolnya H_{0}: b_{1} = b_{2} = 0 (tidak ada pola musiman) dan hipotesis alternatifnya H_{1}: paling sedikit satu dari $b_1$, $b_2$ tidak nol (ada pola musiman), pada taraf α = 0,05. Bentuk hipotesis yang sama dipakai untuk menguji ada atau tidaknya pola musiman pada curah hujan oleh Darmawan dkk. (2017) dan Purnama (2021), dan uji F dibaca dari keluaran regresi pada Excel oleh Azmi dkk. (2020). Darmawan dkk. (2017) memakai statistik F berderajat bebas (2, n − 3) untuk pasangan koefisien kosinus dan sinus.")
+        self.para("Pengaruh gelombang tahunan diuji dengan uji F. Hipotesis nolnya H_{0}: b_{1} = b_{2} = 0 (tidak ada pola musiman) dan hipotesis alternatifnya H_{1}: paling sedikit satu dari b_{1}, b_{2} tidak nol (ada pola musiman), pada taraf α = 0,05. Bentuk hipotesis yang sama dipakai untuk menguji ada atau tidaknya pola musiman pada curah hujan oleh Darmawan dkk. (2017) dan Purnama (2021), dan uji F dibaca dari keluaran regresi pada Excel oleh Azmi dkk. (2020). Darmawan dkk. (2017) memakai statistik F berderajat bebas (2, n − 3) untuk pasangan koefisien kosinus dan sinus.")
         self.h2("2.5", "Ukuran Kecocokan Model")
-        self.para("Kecocokan model dinilai pada data yang dipakai menaksir koefisien, dengan koefisien determinasi (R^{2}) dan <i>Root Mean Square Error</i> (RMSE). "
+        self.para("Kecocokan model dinilai pada data yang dipakai menaksir koefisien, dengan koefisien determinasi (R^{2}) beserta R^{2} disesuaikan (<i>Adjusted</i> R^{2}) dan <i>Root Mean Square Error</i> (RMSE) (Azmi dkk., 2020; Kotarumalos dkk., 2025). "
                   "Model dengan R^{2} lebih besar dan RMSE lebih kecil dianggap lebih baik menggambarkan pola curah hujan (Kotarumalos dkk., 2025). "
                   "R^{2} juga dipakai memilih model deret Fourier curah hujan Kota Mataram oleh Astuti dkk. (2018), dan RMSE dipakai sebagai kriteria pemilihan model oleh Permata dkk. (2024).")
         self.eq("R^{2} = 1 − SSE/SST = 1 − Σ(Y_{t} − Ŷ_{t})^{2} / Σ(Y_{t} − Ȳ)^{2}        RMSE = √[ Σ(Y_{t} − Ŷ_{t})^{2} / n ]")
         self.para("dengan Y_{t} curah hujan aktual, Ŷ_{t} nilai duga model, Ȳ rata-rata curah hujan, dan n banyaknya data.")
-        self.para("Kusdarwati (2023) juga menilai model dengan plot data curah hujan terhadap nilai duga model; pada data Kota Surabaya, model sudah menjangkau curah hujan rendah tetapi belum menjangkau curah hujan yang tinggi. "
+        self.para("Kusdarwati dkk. (2023) juga menilai model dengan plot data curah hujan terhadap nilai duga model; pada data Kota Surabaya, model sudah menjangkau curah hujan rendah tetapi belum menjangkau curah hujan yang tinggi. "
                   "Plot yang sama dipakai dalam penelitian ini. Kedua ukuran di atas menilai kecocokan pada data 2020–2025. Akurasi ramalan 2026 belum dapat diukur karena data aktual 2026 belum tersedia.")
         self.h2("2.6", "Penelitian Terdahulu")
         self.para("Tabel 2.1 merangkum 15 penelitian terdahulu di Indonesia yang terbit tahun 2016–2026. Sebelas di antaranya membahas deret Fourier, regresi harmonik, atau analisis spektral curah hujan; tiga lainnya berlokasi di Kota Mataram dan NTB dengan metode non-harmonik; satu menjadi acuan pembagian musim dan kriteria RMSE. Dengan Astuti dkk. (2018) yang masuk kelompok Fourier, empat penelitian berlokasi di Kota Mataram atau NTB. Isi tabel diringkas dari abstrak masing-masing artikel; beberapa angka rincian data diambil dari isi artikel.")
@@ -531,11 +531,11 @@ class Harmonik(Revisi):
         for row in t.rows[1:]:
             for c in row.cells:
                 for pp in c.paragraphs: pp.paragraph_format.keep_with_next = False
-        self.para("Periode dominan sekitar 12 bulan dilaporkan di Subang, Jayapura, Bandung, Serdang Bedagai, dan tiga kota di Jawa Timur (Susilokarti dkk., 2016; Tulak dkk., 2022; Habinuddin dkk., 2019; Zega & Mardiningsih, 2025; Kusdarwati, 2023), dan komponen harmonik atau Fourier sudah dipakai pada curah hujan Indonesia, termasuk Kota Mataram dan Kota Ambon (Astuti dkk., 2018; Kusdarwati, 2023; Kotarumalos dkk., 2025). Sebagian besar studi peramalan memakai SARIMA atau model pembelajaran mesin. Dari tabel ini, dua penelitian menjadi dasar: Kusdarwati (2023) untuk alur pemodelan harmonik dan penilaian kesesuaian model, dan Astuti dkk. (2018) sebagai penelitian curah hujan Kota Mataram yang dilanjutkan dengan data lebih baru. Penelitian ini berbeda dalam tiga hal: data bulanan resmi BPS Kota Mataram selama enam tahun, regresi harmonik k = 1 dengan tiga parameter yang ditafsirkan melalui amplitudo dan fase, serta ramalan 12 bulan tahun 2026 dari model yang disusun dengan seluruh data.")
+        self.para("Periode dominan sekitar 12 bulan dilaporkan di Subang, Jayapura, Bandung, Serdang Bedagai, dan tiga kota di Jawa Timur (Susilokarti dkk., 2016; Tulak dkk., 2022; Habinuddin dkk., 2019; Zega & Mardiningsih, 2025; Kusdarwati dkk., 2023), dan komponen harmonik atau Fourier sudah dipakai pada curah hujan Indonesia, termasuk Kota Mataram dan Kota Ambon (Astuti dkk., 2018; Kusdarwati dkk., 2023; Kotarumalos dkk., 2025). Sebagian besar studi peramalan memakai SARIMA atau model pembelajaran mesin. Dari tabel ini, dua penelitian menjadi dasar: Kusdarwati dkk. (2023) untuk alur pemodelan harmonik dan penilaian kesesuaian model, dan Astuti dkk. (2018) sebagai penelitian curah hujan Kota Mataram yang dilanjutkan dengan data lebih baru. Penelitian ini berbeda dalam tiga hal: data bulanan resmi BPS Kota Mataram selama enam tahun, regresi harmonik k = 1 dengan tiga parameter yang ditafsirkan melalui amplitudo dan fase, serta ramalan 12 bulan tahun 2026 dari model yang disusun dengan seluruh data.")
         self.h2("2.7", "Kerangka Pemikiran")
         self.para("Penelitian ini memakai satu variabel, yaitu curah hujan bulanan (univariat), yang dijelaskan oleh fungsi sinus dan kosinus dari waktu. Alurnya ditunjukkan pada Gambar 2.1: data 72 bulan dirangkum, variabel sinus dan kosinus dibentuk, koefisiennya ditaksir dengan OLS dari seluruh data dan diuji dengan uji F, kecocokan model dinilai dengan R^{2} dan RMSE, lalu model meramalkan 12 bulan tahun 2026.")
         self.figure("2.1", "Kerangka pemikiran penelitian (univariat)", None, w=14, path=KER,
-                    sumber="Sumber: diadaptasi dari alur Kusdarwati (2023) dan Astuti dkk. (2018)")
+                    sumber="Sumber: diadaptasi dari alur Kusdarwati dkk. (2023) dan Astuti dkk. (2018)")
 
         # ===== BAB III =====
         self.h1(None, multiline=("BAB III", "METODE PENELITIAN"))
@@ -561,13 +561,13 @@ class Harmonik(Revisi):
                   "Nilai 0,00 mm pada Juli 2021 dan Agustus 2023 tercetak bersama 6 hari hujan dan 1 hari hujan. Teks bahasa Inggris edisi 2024 menulis \"almost 0.00 mm\" untuk Agustus 2023, sehingga diduga hujan di bawah batas ukur tercatat 0; salah cetak belum bisa dikesampingkan. Angka tidak diubah.",
                   "Edisi 2026 mencatat rata-rata 2024 sebesar 166,82 mm (edisi 2025: 150,73 mm); data bulanan 2024 tetap dari edisi 2025 karena edisi 2026 tidak memuat rincian bulanannya.",
                   "Presisi angka berbeda antaredisi, dan angka tidak diverifikasi silang ke portal BMKG.",
-                  "Nilai 672,5 mm pada Desember 2024 adalah nilai terbesar dan berada di atas batas pencilan 590,0 mm (kuartil ketiga ditambah 1,5 kali jangkauan antarkuartil). Nilai ini tetap dipakai. Model harmonik orde pertama tidak memodelkan pencilan, dan Kusdarwati (2023) mencatat bahwa pencilan yang sangat besar dapat membuat parameter sinus dan kosinus tidak nyata."], numbered=False)
+                  "Nilai 672,5 mm pada Desember 2024 adalah nilai terbesar dan berada di atas batas pencilan 590,0 mm (kuartil ketiga ditambah 1,5 kali jangkauan antarkuartil). Nilai ini tetap dipakai. Model harmonik orde pertama tidak memodelkan pencilan, dan Kusdarwati dkk. (2023) mencatat bahwa pencilan yang sangat besar dapat membuat parameter sinus dan kosinus tidak nyata."], numbered=False)
         self.h2("3.6", "Teknik dan Alat Pengolahan Data")
         self.para("Berkas PDF diubah ke teks dengan <i>pdftotext</i>, lalu 12 nilai tiap edisi disalin ke satu berkas CSV (72 baris) dan dicek dengan rata-rata tahunan. "
                   "Statistik deskriptif dihitung di Microsoft Excel (Lampiran B); regresi harmonik dan uji F dihitung dengan Python 3 (pandas, SciPy, statsmodels, matplotlib).")
         self.h2("3.7", "Identifikasi dan Klasifikasi Variabel")
         self.para("Variabel terikat adalah curah hujan bulanan (Y_{t}), kuantitatif kontinu berskala rasio. Variabel bebasnya dibentuk dari waktu t, yaitu sin(2πt/12) dan cos(2πt/12).")
-        self.para("Pola musiman curah hujan Indonesia digerakkan oleh monsun, yang membagi tahun menjadi musim hujan November sampai April dan kemarau Mei sampai Oktober (Kusdarwati, 2023; Tulak dkk., 2022; Permata dkk., 2024). Variabilitas antartahun curah hujan monsun Indonesia dipengaruhi pula oleh fenomena global seperti <i>El Niño-Southern Oscillation</i> (ENSO) (Kusdarwati, 2023; Aulia Putri dkk., 2026). Faktor itu tidak dimasukkan ke model.")
+        self.para("Pola musiman curah hujan Indonesia digerakkan oleh monsun, yang membagi tahun menjadi musim hujan November sampai April dan kemarau Mei sampai Oktober (Kusdarwati dkk., 2023; Tulak dkk., 2022; Permata dkk., 2024). Variabilitas antartahun curah hujan monsun Indonesia dipengaruhi pula oleh fenomena global seperti <i>El Niño-Southern Oscillation</i> (ENSO) (Kusdarwati dkk., 2023; Aulia Putri dkk., 2026). Faktor itu tidak dimasukkan ke model.")
         self.h2("3.8", "Definisi Operasional Variabel")
         self.para("Curah hujan bulanan adalah jumlah curah hujan satu bulan kalender yang dicatat BMKG dan dimuat pada kolom \"Jumlah Curah Hujan\" Tabel 1.2.1 publikasi <i>Kota Mataram dalam Angka</i>, dalam milimeter (mm).")
         self.h2("3.9", "Teknik Analisis Data dan Uji Hipotesis")
@@ -576,7 +576,7 @@ class Harmonik(Revisi):
                   "Membentuk X_{1t} = sin(2πt/12) dan X_{2t} = cos(2πt/12) dengan t = 0 pada Januari 2020 sampai t = 71 pada Desember 2025, menaksir b_{0}, b_{1}, b_{2} dengan OLS dari seluruh 72 bulan data, lalu menguji pengaruh gelombang tahunan dengan uji F: H_{0}: b_{1} = b_{2} = 0 (tidak ada pola musiman) melawan H_{1}: paling sedikit satu dari b_{1}, b_{2} tidak nol (ada pola musiman), dengan α = 0,05 dan derajat bebas (2, 69).",
                   "Menilai kecocokan model dengan R^{2}, RMSE, dan plot data terhadap nilai duga, menghitung amplitudo dan fase, lalu meramal 12 bulan tahun 2026 (t = 72 sampai 83)."])
         self.para("Bentuk hipotesis pada langkah 3 mengikuti Darmawan dkk. (2017) dan Purnama (2021), dan uji F dari keluaran regresi mengikuti Azmi dkk. (2020). "
-                  "Urutan langkah 3 dan 4 mengikuti Kusdarwati (2023), dan R^{2} serta RMSE sebagai ukuran kecocokan mengikuti Kotarumalos dkk. (2025).")
+                  "Urutan langkah 3 dan 4 mengikuti Kusdarwati dkk. (2023), dan R^{2} serta RMSE sebagai ukuran kecocokan mengikuti Kotarumalos dkk. (2025).")
 
         # ===== DAFTAR PUSTAKA =====
         self.h1("DAFTAR PUSTAKA", "toc", brk=True)

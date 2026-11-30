@@ -26,6 +26,6 @@ Misalkan SST = 100 dan SSE = 40. Maka R² = 1 − 40/100 = 0,6. Artinya 60 perse
 ## Dipakai di laporan
 Sejak 25 Nov 2026, R² menjadi ukuran kecocokan di Bab II 2.5 dan Bab III 3.9 langkah 4, bersama RMSE ([[Keputusan Ramal 2026 dan Dasar Penelitian]]). Rumus dan kriterianya mengikuti Kotarumalos dkk. (2025): model dengan R² terbesar dan RMSE terkecil dianggap paling akurat. Astuti dkk. (2018) juga memakai R² untuk memilih model deret Fourier hujan Kota Mataram.
 
-Hasil penelitian ([[Bab IV Hasil dan Pembahasan]] 4.4): R² = 0,4696, artinya gelombang menjelaskan sekitar 47% naik-turun hujan 2020–2025.
+Hasil penelitian ([[Bab IV Hasil dan Pembahasan]] 4.4): R² = 0,4696 (R² disesuaikan = 0,4542 setelah memperhitungkan jumlah parameter, mengikuti Azmi dkk., 2020 dan Kotarumalos dkk., 2025), artinya gelombang menjelaskan sekitar 47% naik-turun hujan 2020–2025.
 
 Terkait: [[Konsep Varians Sampel]]. Kembali: [[00 Mulai Di Sini]].

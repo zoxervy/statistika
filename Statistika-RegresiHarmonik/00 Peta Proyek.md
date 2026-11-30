@@ -30,7 +30,7 @@ flowchart LR
 - **Aturan kerja:** [[Aturan Kerja]] (jangan build ulang jika tidak disuruh)
 - **Konsultasi Dosen:** [[Konsul 27 Okt 2026]] (14 catatan keputusan dosen, seluruhnya terintegrasi); arahan 25 Nov 2026: [[Keputusan Ramal 2026 dan Dasar Penelitian]]
 - **Naskah Laporan:** [[Status Laporan Revisi]], [[Abstrak dan Kata Pengantar]], [[Bab I Pendahuluan]], [[Bab II Kajian Pustaka]], [[Bab III Metode Penelitian]], [[Bab IV Hasil dan Pembahasan]], [[Daftar Pustaka]], [[Lampiran]]
-- **Kerangka Pemikiran:** [[Gambar 2.1 Kerangka Pemikiran]] (diadaptasi dari alur Kusdarwati 2023 dan Astuti 2018)
+- **Kerangka Pemikiran:** [[Gambar 2.1 Kerangka Pemikiran]] (diadaptasi dari alur Kusdarwati dkk. 2023 dan Astuti dkk. 2018)
 - **Artikel Terkait:** [[Tabel 2.1 Penelitian Terdahulu]] (15 artikel 2016–2026), [[Artikel Tidak Dipakai]]
 - **Buku Teori:** [[Sudaryono 2021]], [[Rujukan Lain]]; dilepas: Wilks 2019
 - **Data & Analisis:** [[Data BPS 72 Bulan]], [[Revisi BPS 2024]], [[Catatan Kualitas Data]]
@@ -46,4 +46,4 @@ flowchart LR
 - **Statistik Deskriptif:** Mean 174,80 mm, Median 173,70 mm, Modus 0,00 mm, Simpangan Baku Sampel 135,35 mm.
 - **Model:** Regresi Harmonik orde k=1 (periode T = 12 bulan), $Y_t = b_0 + b_1 \sin(2\pi t/12) + b_2 \cos(2\pi t/12) + \varepsilon_t$, estimasi OLS.
 - **Penilaian yang direncanakan:** R² dan RMSE pada 72 bulan data, plot data terhadap nilai duga, lalu ramalan Januari–Desember 2026.
-- **Dasar penelitian:** Kusdarwati (2023) untuk alur metode dan Astuti dkk. (2018) untuk Kota Mataram yang dilanjutkan.
+- **Dasar penelitian:** Kusdarwati dkk. (2023) untuk alur metode dan Astuti dkk. (2018) untuk Kota Mataram yang dilanjutkan.

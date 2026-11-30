@@ -5,8 +5,9 @@ tags: [statistika, regresi-harmonik, artikel]
 
 # Kusdarwati 2023
 
-**Rujukan (APA 7):** Kusdarwati, H. (2023). Model hibrid harmonik, ARMA dan outlier curah hujan di Surabaya, Malang dan Banyuwangi. *Jurnal Statistika dan Aplikasinya*, *7*(1), 14–25. https://doi.org/10.21009/jsa.07102
+**Rujukan (APA 7):** Kusdarwati, H., Efendi, A., & Amaliana, L. (2023). Model hibrid harmonik, ARMA dan outlier curah hujan di Surabaya, Malang dan Banyuwangi. *Jurnal Statistika dan Aplikasinya*, *7*(1), 14–25. https://doi.org/10.21009/jsa.07102
 **Berkas PDF:** [[Kusdarwati 2023.pdf]] (di `Berkas/Artikel/`)
+**Catatan penulis:** PDF resmi halaman 14 memuat tiga penulis (Heni Kusdarwati, Achmad Efendi, Luthfatul Amaliana); metadata Crossref hanya mencatat penulis pertama. Sitasi naskah memakai `Kusdarwati dkk. (2023)`.
 
 | Data | Metode | Hasil |
 |---|---|---|

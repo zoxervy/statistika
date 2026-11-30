@@ -14,7 +14,7 @@ Selamat datang di repositori digital proyek tugas Statistika: **Analisis Curah H
 🎨 **[[Peta_Visual_Proyek.canvas|Buka Peta Visual Kanvas (Papan Interaktif Whiteboard)]]**  
 📖 **[[Panduan/00 Mulai Di Sini|Buka Panduan Memahami Laporan (Penjelasan Bahasa Manusia & Konsep)]]**  
 
-> **Status Dokumen:** Naskah Bab I–IV berbasis Regresi Harmonik dengan 15 artikel penelitian terdahulu (2016–2026) dan 14 keputusan konsul dosen, ditambah arahan 25 Nov 2026 untuk langsung meramal 2026 dengan dasar Kusdarwati (2023) dan Astuti dkk. (2018). Laporan memuat Bab I–IV; hasil model dan ramalan 2026 ada di Bab IV.
+> **Status Dokumen:** Naskah Bab I–IV berbasis Regresi Harmonik dengan 15 artikel penelitian terdahulu (2016–2026) dan 14 keputusan konsul dosen, ditambah arahan 25 Nov 2026 untuk langsung meramal 2026 dengan dasar Kusdarwati dkk. (2023) dan Astuti dkk. (2018). Laporan memuat Bab I–IV; hasil model dan ramalan 2026 ada di Bab IV.
 
 ---
 

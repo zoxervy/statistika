@@ -16,7 +16,7 @@ Bayangkan jam dinding yang jarumnya berputar satu putaran penuh tiap 12 bulan. P
 ## Bahan
 - 72 angka: curah hujan bulanan Januari 2020 sampai Desember 2025, dari buku BPS *Kota Mataram dalam Angka* (data asal BMKG).
 - Ke-72 angka dipakai semua untuk membuat rumus. Tidak ada data uji ([[Konsep Data Latih dan Data Uji]] menjelaskan kenapa).
-- Penelitian dasar: Kusdarwati (2023) untuk cara kerja, dan Astuti dkk. (2018) yang dulu meneliti hujan Mataram dengan deret Fourier dan kini kami lanjutkan dengan data baru ([[Keputusan Ramal 2026 dan Dasar Penelitian]]).
+- Penelitian dasar: Kusdarwati dkk. (2023) untuk cara kerja, dan Astuti dkk. (2018) yang dulu meneliti hujan Mataram dengan deret Fourier dan kini kami lanjutkan dengan data baru ([[Keputusan Ramal 2026 dan Dasar Penelitian]]).
 
 ## Langkah kerja (Bab III, subbab 3.9)
 1. Susun 72 angka menjadi tabel 6 tahun × 12 bulan.

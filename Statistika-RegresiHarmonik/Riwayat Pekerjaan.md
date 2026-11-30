@@ -251,6 +251,14 @@ Docx kelompok (`Curah_Hujan_Regresi_Harmonik.docx`, 25 halaman) diedit langsung 
 ## Tahap 30: Laporan sampai Bab IV saja (30 Nov 2026)
 Keputusan kelompok: tanpa Bab V. `02 Laporan/Bab V Kesimpulan dan Saran.md` dihapus (isinya di commit 3da8fa2); catatan keputusan diganti nama menjadi [[Keputusan Lanjut ke Bab IV]]. Kata Pengantar kini menyebut empat bab. Kesimpulan tetap ada di Abstrak paragraf 4 dan Bab IV 4.7.1. Docx v4 dibuat tanpa Bab V.
 
+## Tahap 31: Audit langsung 15 PDF dan penyelarasan Bab I–IV (30 Nov 2026)
+Seluruh angka Bab I–IV dihitung ulang terhadap CSV 72 bulan dan `hasil_bab4.json` (0 selisih), lalu ke-15 PDF di `Berkas/Artikel/` diperiksa halaman demi halaman:
+1. **Kusdarwati dkk. (2023):** PDF hlm. 14 memuat tiga penulis (Heni Kusdarwati, Achmad Efendi, Luthfatul Amaliana; Crossref hanya mendaftarkan penulis pertama). Entri Daftar Pustaka dilengkapi dan seluruh sitasi di Bab I–IV, Gambar 2.1, Tabel 2.1, Panduan, catatan konsul, serta `build/buat_docx.py` diubah dari `Kusdarwati (2023)` menjadi `Kusdarwati dkk. (2023)`.
+2. **Azmi, Hadi, & Soraya (2020):** pada Tabel 2.1 No. 14 dan catatan artikelnya, prediksi 2011 diperbaiki dari `226 hari hujan` menjadi `246,539 hari hujan (dibulatkan 247 hari)` sesuai abstrak (hlm. 73), Tabel 5 (hlm. 79), dan simpulan (hlm. 80) PDF; judul pada Daftar Pustaka disamakan dengan PDF hlm. 73 (*"ARDL method: Forecasting data jumlah hari terjadinya hujan di NTB"*).
+3. **Tulak dkk. (2022) & Permata dkk. (2024):** ringkasan Tulak dkk. (2022) di Tabel 2.1 No. 7 diperbaiki sesuai PDF hlm. 47 dan 52 (`curah hujan ekstrem 1–5 kali per tahun pada awal dan akhir tahun`, bukan hampir setiap bulan) dan judul Daftar Pustaka disamakan dengan PDF hlm. 47; halaman Permata dkk. (2024) di Daftar Pustaka disesuaikan dengan PDF *Jurnal Varian* (`171–182`, sebelumnya `177–188` dari Crossref).
+4. **Perapian Bab II & Bab IV:** `R² disesuaikan` diberi rujukan (Azmi dkk., 2020; Kotarumalos dkk., 2025) di Bab II 2.5 dan satu frasa penjelas di bawah Tabel 4.5; beda puncak/lembah kurva kontinu (305,05 dan 44,55 mm) terhadap titik bulan bulat Januari dan Juli (304,86 dan 44,74 mm) diperjelas di Subbab 4.4; baris jumlah setahun pada kolom rata-rata Tabel 4.6 dilengkapi (`2.097,55`).
+5. **`build/buat_docx.py`:** teks Bab I–III dan kamus sitasi `CITE` disamakan (termasuk sisa LaTeX mentah `$b_1$, $b_2$` di Bab II 2.4), lolos `py_compile`, **tidak dijalankan** sesuai [[Aturan Kerja]].
+
 ## Keadaan saat ini (diperbarui 1 Nov 2026)
 - **Pembaruan 2 Nov 2026 (tahap 25):** docx siap kumpul ada di `Desktop/Claude/Statistika-RH/Build_RegresiHarmonik/`. Isinya sudah sama dengan vault, Lampiran B sudah diisi tangkapan xlsx terbaru, dan Daftar Lampiran sudah ada. Butir "Masih terbuka" 1 dan 2 di bawah selesai. Catatan di bawah ini keadaan 1 Nov.
 
