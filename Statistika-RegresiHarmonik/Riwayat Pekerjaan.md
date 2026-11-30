@@ -259,6 +259,9 @@ Seluruh angka Bab I–IV dihitung ulang terhadap CSV 72 bulan dan `hasil_bab4.js
 4. **Perapian Bab II & Bab IV:** `R² disesuaikan` diberi rujukan (Azmi dkk., 2020; Kotarumalos dkk., 2025) di Bab II 2.5 dan satu frasa penjelas di bawah Tabel 4.5; beda puncak/lembah kurva kontinu (305,05 dan 44,55 mm) terhadap titik bulan bulat Januari dan Juli (304,86 dan 44,74 mm) diperjelas di Subbab 4.4; baris jumlah setahun pada kolom rata-rata Tabel 4.6 dilengkapi (`2.097,55`).
 5. **`build/buat_docx.py`:** teks Bab I–III dan kamus sitasi `CITE` disamakan (termasuk sisa LaTeX mentah `$b_1$, $b_2$` di Bab II 2.4), lolos `py_compile`, **tidak dijalankan** sesuai [[Aturan Kerja]].
 
+## Tahap 32: Docx v5 (30 Nov 2026, Claude Code)
+Docx v4 disamakan dengan hasil audit Tahap 31: semua sitasi menjadi `Kusdarwati dkk. (2023)` (23 kemunculan), empat entri Daftar Pustaka (Kusdarwati tiga penulis, judul Azmi dan Tulak sesuai PDF, halaman Permata 171–182), Tabel 2.1 baris 7 (Tulak) dan 14 (Azmi), Bab II 2.5 (R² disesuaikan), Bab IV 4.4 (R² disesuaikan 0,4542; puncak kurva kontinu terhadap titik bulan bulat), jumlah kolom kanan Tabel 4.6. Teks yang tidak ditulis ulang diganti lintas run supaya format Word tetap. Hasil: `Curah_Hujan_Regresi_Harmonik_v5.docx`, 32 halaman, nomor halaman sama dengan v4. Tidak di-commit (memuat NIM).
+
 ## Keadaan saat ini (diperbarui 1 Nov 2026)
 - **Pembaruan 2 Nov 2026 (tahap 25):** docx siap kumpul ada di `Desktop/Claude/Statistika-RH/Build_RegresiHarmonik/`. Isinya sudah sama dengan vault, Lampiran B sudah diisi tangkapan xlsx terbaru, dan Daftar Lampiran sudah ada. Butir "Masih terbuka" 1 dan 2 di bawah selesai. Catatan di bawah ini keadaan 1 Nov.
 

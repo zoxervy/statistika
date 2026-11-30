@@ -102,4 +102,4 @@ Uji stasioneritas ADF, uji Ljung-Box, uji t, dan model SARIMA sebagai pembanding
 ## Belum beres
 - Lampiran B baru (tangkapan layar xlsx) dikerjakan pengguna; tangkapan lama B.3–B.7 berisi hasil regresi dan tidak dipakai.
 
-Kembali: [[00 Mulai Di Sini]]
+Berikutnya: [[05 Bedah 15 Artikel dan Rujukan]] · Kembali: [[00 Mulai Di Sini]]

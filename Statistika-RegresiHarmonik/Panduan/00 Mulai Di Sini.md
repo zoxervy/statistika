@@ -32,6 +32,7 @@ Laporan memuat **Bab I sampai Bab IV**. Bab I–III berisi latar belakang, teori
 2. [[02 Bab I Pendahuluan]]
 3. [[03 Bab II Kajian Pustaka]]
 4. [[04 Bab III Metode Penelitian]]
+5. [[05 Bedah 15 Artikel dan Rujukan]] *(isi tiap artikel, di mana dipakai, dan kenapa menunjang penelitian ini)*
 
 Tiap catatan Panduan memakai pola yang sama: **Isi** (apa yang tertulis), **Artinya** (bahasa biasa), **Alasan** (kenapa ditulis begitu), **Kalau ditanya dosen** (jawaban pendek). Bagian **Belum beres** menandai hal yang masih dicek; jangan dijawab seolah sudah pasti.
 
@@ -63,6 +64,7 @@ Menilai model:
 - [[Konsep Baseline Ramalan Rata-rata]] (tidak dipakai lagi)
 
 Pustaka:
+- [[05 Bedah 15 Artikel dan Rujukan]]
 - [[Konsep Penelitian Terdahulu Harmonik]]
 - [[Konsep Rujukan Teori dan Daftar Pustaka]]
 

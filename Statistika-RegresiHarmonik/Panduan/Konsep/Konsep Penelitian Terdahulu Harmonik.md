@@ -42,4 +42,4 @@ Data bulanan resmi BPS Kota Mataram enam tahun; regresi harmonik k = 1 dengan ti
 - Baris Zega dan Aulia Putri menyebut ADF atau stasioneritas. Itu isi artikel mereka, bukan metode kita.
 - Purnama dan Darmawan memakai uji periodogram. Jangan menulis mereka memakai uji F.
 
-Daftar lengkap: [[Tabel 2.1 Penelitian Terdahulu]]. Dipakai di: [[Bab II Kajian Pustaka]] (2.6). Kembali: [[00 Mulai Di Sini]].
+Daftar lengkap: [[Tabel 2.1 Penelitian Terdahulu]] · Bedah tiap artikel & alasan sitasi: [[05 Bedah 15 Artikel dan Rujukan]]. Dipakai di: [[Bab II Kajian Pustaka]] (2.6). Kembali: [[00 Mulai Di Sini]].

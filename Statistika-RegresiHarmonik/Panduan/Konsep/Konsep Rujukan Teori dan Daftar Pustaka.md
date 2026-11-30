@@ -25,4 +25,4 @@ Format APA, 22 entri, semuanya tersitasi di naskah (sudah dicek). Tiap entri yan
 - Sudaryono (2021): ISBN 978-623-01-16-42-1 terverifikasi (Google Books dan katalog Telkom University). Nomor bab dan halaman tidak dicari: rumus statistik deskriptif dihitung sendiri dari data.
 - Detail: [[Pertanyaan Terbuka]].
 
-Daftar lengkap: [[Daftar Pustaka]]. Dipakai di: [[Bab II Kajian Pustaka]]. Kembali: [[00 Mulai Di Sini]].
+Daftar lengkap: [[Daftar Pustaka]] · Bedah tiap rujukan: [[05 Bedah 15 Artikel dan Rujukan]]. Dipakai di: [[Bab II Kajian Pustaka]]. Kembali: [[00 Mulai Di Sini]].

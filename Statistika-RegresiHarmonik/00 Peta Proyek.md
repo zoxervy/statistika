@@ -37,7 +37,7 @@ flowchart LR
 - **Metode Analisis:** [[Alur Regresi Harmonik]] (4 langkah: matriks, statistik deskriptif, sin/cos + OLS + uji F, R²/RMSE dan ramalan 2026)
 - **Status & Panduan:** [[Daftar Tugas]], [[Log Verifikasi]], [[Pertanyaan Terbuka]]
 - **Tim:** [[Anggota Kelompok]]
-- **Panduan Pemahaman Mahasiswa (Bahasa Manusia):** [[00 Mulai Di Sini]] (folder `Panduan/`)
+- **Panduan Pemahaman Mahasiswa (Bahasa Manusia):** [[00 Mulai Di Sini]] dan [[05 Bedah 15 Artikel dan Rujukan]] (folder `Panduan/`)
 - **Berkas & Aset:** [[Berkas]]
 - **Revisi berikutnya (belum dikerjakan):** [[Revisi Berikutnya]]
 

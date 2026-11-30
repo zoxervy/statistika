@@ -68,7 +68,7 @@ Inti laporan. Dibaca pelan-pelan.
 - **Isi:** 15 artikel Indonesia tahun 2016–2026 dalam empat kelompok: 5 regresi Fourier/harmonik, 6 analisis spektral/periodogram, 3 Mataram/NTB dengan metode lain, 1 pembagian musim dan kriteria RMSE.
 - **Artinya:** Orang lain sudah menemukan periode sekitar 12 bulan di banyak kota, dan komponen Fourier sudah dipakai untuk hujan Indonesia. Penelitian kita berbeda pada data (bulanan BPS Mataram enam tahun), model (k = 1, tiga parameter), dan ramalan (12 bulan 2026 dari model yang memakai semua data). Dasarnya dua artikel: Kusdarwati dkk. (2023) untuk cara kerja dan Astuti dkk. (2018) untuk Kota Mataram.
 - **Alasan:** Dosen minta tabel minimal 15 artikel. Isi tabel diambil dari abstrak resmi (beberapa angka dari isi PDF) dan tidak boleh dikarang.
-- Konsep: [[Konsep Penelitian Terdahulu Harmonik]]. Daftar: [[Tabel 2.1 Penelitian Terdahulu]].
+- Konsep: [[Konsep Penelitian Terdahulu Harmonik]]. Bedah per artikel: [[05 Bedah 15 Artikel dan Rujukan]]. Daftar: [[Tabel 2.1 Penelitian Terdahulu]].
 
 ## 2.7 Kerangka pemikiran
 - **Isi:** Alur kerja: 72 data → rangkum → bentuk sinus-kosinus → OLS dan uji F → R², RMSE, dan grafik → ramal 12 bulan 2026.

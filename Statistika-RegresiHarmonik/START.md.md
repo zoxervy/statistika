@@ -29,7 +29,7 @@ Selamat datang di repositori digital proyek tugas Statistika: **Analisis Curah H
   - [[Bab III Metode Penelitian]] *(Univariat, Data BPS 72 Bulan, 4 Langkah, Ramalan 2026)*
   - [[Bab IV Hasil dan Pembahasan]] *(Uji F, R², RMSE, Ramalan 2026)*
   - [[Daftar Pustaka]] *(22 Entri Format APA)*
-- **Kajian Literatur (15 Artikel):** [[Tabel 2.1 Penelitian Terdahulu]]
+- **Kajian Literatur (15 Artikel):** [[Tabel 2.1 Penelitian Terdahulu]], [[Panduan/05 Bedah 15 Artikel dan Rujukan|Bedah 15 Artikel & Alasan Sitasi]]
 - **Data & Metode:** [[Data BPS 72 Bulan]], [[Alur Regresi Harmonik]]
 - **To-Do List & Verifikasi:** [[Daftar Tugas]], [[Log Verifikasi]], [[Pertanyaan Terbuka]]
 - **Tim:** [[Anggota Kelompok]]
