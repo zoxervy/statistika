@@ -171,7 +171,7 @@ Astuti dkk. (2018) memodelkan curah hujan Kota Mataram dengan regresi nonparamet
 ### 4.7.3 Keterbatasan hasil
 
 1. $R^2$ dan RMSE dihitung pada data yang dipakai menaksir model. Akurasi ramalan 2026 baru dapat dinilai setelah data 2026 terbit pada *Kota Mataram dalam Angka 2027*.
-2. Desember 2024 (672,5 mm) memberi galat terbesar (388,59 mm) dan menaikkan RMSE 2024. Nilai ini tetap dipakai sesuai Bab III 3.5.
+2. Desember 2024 (672,5 mm) memberi galat terbesar (388,59 mm) dan menaikkan RMSE 2024. Nilai ini tetap dipakai sesuai Bab III 3.5. Sebagai pemeriksaan, model ditaksir ulang tanpa Desember 2024 ($R^2$ 0,4928; RMSE 86,59 mm; F = 33,03) dan tanpa seluruh data 2024 ($R^2$ 0,5086; RMSE 84,43 mm; F = 29,50). Pola musiman tetap nyata dan puncak serta lembah tetap pada Januari dan Juli, sehingga kesimpulan tidak berubah.
 3. Uji F mengandaikan galat saling bebas. Autokorelasi sisaan tidak diuji, sehingga nilai-p uji F dapat terlalu kecil bila sisaan berautokorelasi.
 4. Gelombang orde pertama simetris, sehingga puncak Desember pada data bergeser ke awal Januari pada model.
 5. Model univariat; faktor seperti ENSO tidak dimasukkan.

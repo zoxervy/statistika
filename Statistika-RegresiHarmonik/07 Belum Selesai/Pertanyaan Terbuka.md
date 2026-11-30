@@ -31,4 +31,7 @@ Pertanyaan tentang data dan isi laporan. Hasil model ada di [[Bab IV Hasil dan P
 8. **(Persiapan jawaban lisan) Apakah penelitian ini memakai deret Fourier?**
    Iya. Regresi harmonik orde pertama adalah deret Fourier yang hanya memakai harmonik pertama (k = 1): satu pasang sinus dan kosinus berperiode 12 bulan, tiga parameter, ditaksir dengan OLS. Alasannya, curah hujan Mataram punya satu periode ulang tahunan, dan Kusdarwati dkk. (2023) menyatakan kondisi itu dapat dimodelkan dengan harmonik orde satu. Bedanya dengan Astuti dkk. (2018): mereka memakai regresi nonparametrik deret Fourier dengan K = 101–106. Rincian: [[Konsep Regresi Harmonik dan Gelombang Sinus Kosinus]].
 
+9. **(Persiapan jawaban lisan) Data 2024 aneh: 31 hari hujan di bulan yang hujannya 4,7 mm. Apakah datanya bisa dipercaya?**
+   Kami tidak memakai kolom hari hujan, tetapi ketidakcocokan itu dicatat di Bab III 3.5 karena tabelnya sama dengan Desember 2024 dan BPS merevisi rata-rata 2024. Model sudah dicoba tanpa Desember 2024 (R² 0,4928) dan tanpa seluruh 2024 (R² 0,5086): pola musiman tetap nyata, puncak Januari dan lembah Juli tidak berubah (Bab IV 4.7.3).
+
 Kembali: [[00 Peta Proyek]]

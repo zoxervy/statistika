@@ -35,6 +35,7 @@ Data sekunder, kuantitatif, berskala rasio, dari publikasi resmi BPS Kota Matara
 - Edisi 2026 mencatat rata-rata 2024 sebesar 166,82 mm (edisi 2025: 150,73 mm); data bulanan 2024 tetap dari edisi 2025 karena edisi 2026 tidak memuat rincian bulanannya.
 - Presisi angka berbeda antaredisi, dan angka tidak diverifikasi silang ke portal BMKG.
 - Nilai 672,5 mm pada Desember 2024 adalah nilai terbesar dan berada di atas batas pencilan 590,0 mm (kuartil ketiga ditambah 1,5 kali jangkauan antarkuartil). Nilai ini tetap dipakai. Model harmonik orde pertama tidak memodelkan pencilan, dan Kusdarwati dkk. (2023) mencatat bahwa pencilan yang sangat besar dapat membuat parameter sinus dan kosinus tidak nyata.
+- Pada edisi 2025, jumlah hari hujan Juli sampai Desember 2024 tercatat 26 sampai 31 hari, hampir sama dengan jumlah hari dalam bulan itu, padahal curah hujan Agustus sampai Oktober 2024 hanya 4,7 sampai 22,9 mm. Kolom hari hujan tidak dipakai dalam penelitian ini, tetapi ketidakcocokan itu berada pada tabel yang sama dengan nilai Desember 2024, dan rata-rata tahun itu direvisi pada edisi 2026. Karena itu data 2024 dibaca dengan hati-hati; angka curah hujan tidak diubah.
 
 ## 3.6 Teknik dan Alat Pengolahan Data
 Berkas PDF diubah ke teks dengan *pdftotext*, lalu 12 nilai tiap edisi disalin ke satu berkas CSV (72 baris) dan dicek dengan rata-rata tahunan. Statistik deskriptif dihitung di Microsoft Excel (Lampiran B); regresi harmonik dan uji F dihitung dengan Python 3 (pandas, SciPy, statsmodels, matplotlib).

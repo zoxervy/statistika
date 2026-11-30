@@ -37,6 +37,7 @@ Selisih 2024 sebesar 0,005 mm berasal dari pembulatan BPS (150,725 menjadi 150,7
 ## 3. Angka yang perlu diperhatikan
 - **0,0 mm** pada Juli 2021 dan Agustus 2023 (hanya dua nilai nol; tercetak bersama hari hujan, lihat [[Catatan Kualitas Data]]).
 - **672,5 mm** pada Desember 2024, nilai terbesar; di atas batas pencilan 590,0 mm (kuartil 3 + 1,5 × jangkauan antarkuartil).
+- **Hari hujan Juli–Desember 2024** (edisi 2025) 26–31 hari, hampir sama dengan jumlah hari kalender, padahal Agustus–Oktober 2024 hanya 4,7–22,9 mm. Lihat [[Catatan Kualitas Data]] butir 4.
 - Seluruh data apa adanya; tidak ada angka yang diubah.
 
 ## 4. Pemakaian data

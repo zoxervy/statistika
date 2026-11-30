@@ -262,6 +262,12 @@ Seluruh angka Bab I–IV dihitung ulang terhadap CSV 72 bulan dan `hasil_bab4.js
 ## Tahap 32: Docx v5 (30 Nov 2026, Claude Code)
 Docx v4 disamakan dengan hasil audit Tahap 31: semua sitasi menjadi `Kusdarwati dkk. (2023)` (23 kemunculan), empat entri Daftar Pustaka (Kusdarwati tiga penulis, judul Azmi dan Tulak sesuai PDF, halaman Permata 171–182), Tabel 2.1 baris 7 (Tulak) dan 14 (Azmi), Bab II 2.5 (R² disesuaikan), Bab IV 4.4 (R² disesuaikan 0,4542; puncak kurva kontinu terhadap titik bulan bulat), jumlah kolom kanan Tabel 4.6. Teks yang tidak ditulis ulang diganti lintas run supaya format Word tetap. Hasil: `Curah_Hujan_Regresi_Harmonik_v5.docx`, 32 halaman, nomor halaman sama dengan v4. Tidak di-commit (memuat NIM).
 
+## Tahap 33: Keanehan data 2024 dan docx v6 (30 Nov 2026, Claude Code)
+1. Kolom hari hujan keenam halaman BPS dibaca (Ghostscript). Edisi 2025: hari hujan Juli–Desember 2024 = 26, 31, 30, 31, 30, 31, padahal Agustus–Oktober 2024 hanya 4,7–22,9 mm. Dicatat di Bab III 3.5, [[Catatan Kualitas Data]] butir 4–5, [[Konsep Keanehan Data]] butir 5–6, [[Pertanyaan Terbuka]] No. 9, [[Data BPS 72 Bulan]] bagian 3.
+2. `build/hitung_bab4.py` ditambah uji kepekaan (`uji_kepekaan` di `hasil_bab4.json`); angka lama tidak berubah. Tanpa Desember 2024: R² 0,4928, RMSE 86,59 mm, F 33,03. Tanpa seluruh 2024: R² 0,5086, RMSE 84,43 mm, F 29,50. Puncak dan lembah tetap Januari dan Juli. Dicatat di Bab IV 4.7.3 butir 2.
+3. Klaim dari audit Gemini yang tidak bersumber (La Niña Juni 2021, lokasi stasiun, satuan penyinaran) tidak dimasukkan ke naskah; dicatat di Konsep Keanehan Data.
+4. Docx v6 = v5 + butir baru 3.5 dan kalimat uji kepekaan di 4.7.3.
+
 ## Keadaan saat ini (diperbarui 1 Nov 2026)
 - **Pembaruan 2 Nov 2026 (tahap 25):** docx siap kumpul ada di `Desktop/Claude/Statistika-RH/Build_RegresiHarmonik/`. Isinya sudah sama dengan vault, Lampiran B sudah diisi tangkapan xlsx terbaru, dan Daftar Lampiran sudah ada. Butir "Masih terbuka" 1 dan 2 di bawah selesai. Catatan di bawah ini keadaan 1 Nov.
 

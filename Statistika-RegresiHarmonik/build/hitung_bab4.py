@@ -75,6 +75,13 @@ hasil = {
                        "data": float(y[i_maks]), "duga": float(yhat[i_maks]), "galat": float(resid[i_maks])},
     "galat_tahunan_rmse": {int(th): float(math.sqrt(np.mean(resid[df.tahun.to_numpy() == th] ** 2))) for th in sorted(df.tahun.unique())},
 }
+# uji kepekaan: taksir ulang tanpa data yang dicurigai (tabel BPS 2024, lihat Bab III 3.5)
+def taksir(mask):
+    f2 = sm.OLS(y[mask], X[mask]).fit(); c0, c1, c2 = (float(v) for v in f2.params)
+    return {"n": int(mask.sum()), "b0": c0, "b1": c1, "b2": c2, "R2": float(f2.rsquared), "RMSE": float(math.sqrt(np.mean(f2.resid ** 2))),
+            "F": float(f2.fvalue), "p": float(f2.f_pvalue), "A": math.hypot(c1, c2), "t_puncak": (math.atan2(c1, c2) / w) % 12}
+th_, bl_ = df.tahun.to_numpy(), df.bulan.to_numpy()
+hasil["uji_kepekaan"] = {"tanpa_des_2024": taksir(~((th_ == 2024) & (bl_ == 12))), "tanpa_2024": taksir(th_ != 2024)}
 (OUT / "hasil_bab4.json").write_text(json.dumps(hasil, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 # ---- grafik ----
@@ -111,3 +118,4 @@ print("ramalan 2026:", [round(r["mm"], 2) for r in hasil["ramalan_2026"]])
 print("rata per bulan data:", [round(v, 2) for v in hasil["rata_bulan_data"]])
 print("galat terbesar:", hasil["galat_terbesar"]); print("RMSE per tahun:", {k: round(v, 2) for k, v in hasil["galat_tahunan_rmse"].items()})
 print("se:", [round(s, 3) for s in hasil["se"]], "SSR/SSE/SST:", round(ssr, 1), round(sse, 1), round(sst, 1))
+print("uji kepekaan:", {k: {m: round(v[m], 4) for m in ("n", "R2", "RMSE", "F", "A", "t_puncak")} for k, v in hasil["uji_kepekaan"].items()})
