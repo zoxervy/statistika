@@ -5,7 +5,7 @@ tags: [statistika, regresi-harmonik, panduan, literatur]
 
 # Panduan 05: Bedah 15 Artikel & Rujukan (Kenapa Dipakai dan Apa Isinya)
 
-Prasyarat: [[03 Bab II Kajian Pustaka]] · Tabel ringkas: [[Tabel 2.1 Penelitian Terdahulu]] · Daftar lengkap: [[Daftar Pustaka]].
+Prasyarat: [[03 Bab II Kajian Pustaka]] · Kamus istilah metode: [[Konsep Deret Fourier dan Metode Lain di Tabel 2.1]] · Tabel ringkas: [[Tabel 2.1 Penelitian Terdahulu]] · Daftar lengkap: [[Daftar Pustaka]].
 
 Catatan ini membedah **seluruh 22 entri Daftar Pustaka** (15 artikel jurnal di Tabel 2.1 + 1 buku teori + 6 buku BPS) dengan bahasa biasa. Tujuannya supaya setiap anggota kelompok paham:
 1. **Apa isi sebenarnya** dari tiap artikel (berdasarkan PDF aslinya, bukan karangan).

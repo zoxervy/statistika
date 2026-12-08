@@ -65,6 +65,7 @@ Menilai model:
 
 Pustaka:
 - [[05 Bedah 15 Artikel dan Rujukan]]
+- [[Konsep Deret Fourier dan Metode Lain di Tabel 2.1]]
 - [[Konsep Penelitian Terdahulu Harmonik]]
 - [[Konsep Rujukan Teori dan Daftar Pustaka]]
 

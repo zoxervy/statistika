@@ -8,7 +8,7 @@ tags: [statistika, regresi-harmonik, konsep]
 **Satu kalimat:** OLS adalah cara mencari b₀, b₁, b₂ yang membuat kurva paling dekat ke titik-titik data, dengan "dekat" diukur lewat jumlah kuadrat selisih.
 
 ## Bayangkan menarik tali melewati titik-titik
-Ada 60 titik hujan. Kita memasang satu kurva gelombang dan menggeser-gesernya (mengubah b₀, b₁, b₂). Untuk tiap titik, ukur selisihnya dengan kurva (galat). Kuadratkan, jumlahkan. Pilih b yang jumlahnya paling kecil.
+Ada 72 titik hujan. Kita memasang satu kurva gelombang dan menggeser-gesernya (mengubah b₀, b₁, b₂). Untuk tiap titik, ukur selisihnya dengan kurva (galat). Kuadratkan, jumlahkan. Pilih b yang jumlahnya paling kecil.
 
 ## Contoh kecil
 Tiga titik data: 10, 12, 20. Coba dua tebakan "garis tengah":

@@ -52,4 +52,4 @@ Penelitian ini hanya memakai suku k = 1, sehingga tinggal $Y_t = b_0 + b_1 \sin(
 ## Mengapa ini masih disebut "regresi linear"
 Rumusnya bukan garis lurus terhadap waktu, tetapi **linear terhadap b₀, b₁, b₂**. Sinus dan kosinus sudah dihitung dulu menjadi dua kolom angka biasa, lalu dipakai seperti variabel X biasa. Karena itu cara mencari angkanya bisa memakai OLS ([[Konsep Estimasi OLS]]).
 
-Rujukan: Kusdarwati dkk. (2023) dan Zega dan Mardiningsih (2025); keduanya menuliskan persamaan sinus-kosinus untuk curah hujan Indonesia. Dipakai di: [[Bab I Pendahuluan]] (par. 5), [[Bab II Kajian Pustaka]] (2.4). Kembali: [[00 Mulai Di Sini]].
+Rujukan: Kusdarwati dkk. (2023) dan Zega dan Mardiningsih (2025); keduanya menuliskan persamaan sinus-kosinus untuk curah hujan Indonesia. Penjelasan lebih luas tentang Deret Fourier, FFT, periodogram, dan metode lain di Tabel 2.1: [[Konsep Deret Fourier dan Metode Lain di Tabel 2.1]]. Dipakai di: [[Bab I Pendahuluan]] (par. 5), [[Bab II Kajian Pustaka]] (2.4). Kembali: [[00 Mulai Di Sini]].
