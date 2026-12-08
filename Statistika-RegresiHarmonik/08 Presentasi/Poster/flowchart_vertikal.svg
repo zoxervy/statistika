@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1800" viewBox="0 0 840 1800">
+<defs><marker id="ujung" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#37474F"/></marker></defs>
+<rect x="200.0" y="20.0" width="200" height="56" rx="28.0" fill="#0B4EA2"/><text x="300" y="55" text-anchor="middle" font-size="19" font-weight="bold" fill="#fff" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">Mulai</text>
+<path d="M300,76 L300,117" fill="none" stroke="#37474F" stroke-width="3" marker-end="url(#ujung)"/>
+<rect x="90.0" y="120" width="420" height="128" rx="12" fill="#EAF1FB" stroke="#0B4EA2" stroke-width="2.5"/>
+<path d="M90.0,132 a12,12 0 0 1 12,-12 h396 a12,12 0 0 1 12,12 v26 h-420 z" fill="#0B4EA2"/>
+<text x="300.0" y="146.0" text-anchor="middle" font-size="19" font-weight="bold" fill="#fff" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">1. Studi Literatur</text>
+<text x="300.0" y="197.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">15 penelitian terdahulu</text>
+<text x="300.0" y="219.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">regresi harmonik/Fourier</text>
+<path d="M300,248 L300,289" fill="none" stroke="#37474F" stroke-width="3" marker-end="url(#ujung)"/>
+<rect x="90.0" y="292" width="420" height="128" rx="12" fill="#EAF1FB" stroke="#0B4EA2" stroke-width="2.5"/>
+<path d="M90.0,304 a12,12 0 0 1 12,-12 h396 a12,12 0 0 1 12,12 v26 h-420 z" fill="#0B4EA2"/>
+<text x="300.0" y="318.0" text-anchor="middle" font-size="19" font-weight="bold" fill="#fff" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">2. Pengumpulan Data</text>
+<text x="300.0" y="358.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">72 data curah hujan bulanan</text>
+<text x="300.0" y="380.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">2020–2025, BPS Kota Mataram</text>
+<text x="300.0" y="402.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">(asal BMKG)</text>
+<path d="M300,420 L300,461" fill="none" stroke="#37474F" stroke-width="3" marker-end="url(#ujung)"/>
+<rect x="90.0" y="464" width="420" height="128" rx="12" fill="#EAF1FB" stroke="#0B4EA2" stroke-width="2.5"/>
+<path d="M90.0,476 a12,12 0 0 1 12,-12 h396 a12,12 0 0 1 12,12 v26 h-420 z" fill="#0B4EA2"/>
+<text x="300.0" y="490.0" text-anchor="middle" font-size="19" font-weight="bold" fill="#fff" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">3. Identifikasi Pola</text>
+<text x="300.0" y="530.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">Statistik deskriptif dan</text>
+<text x="300.0" y="552.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">plot deret waktu</text>
+<text x="300.0" y="574.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">(pola musiman 12 bulan)</text>
+<path d="M300,592 L300,633" fill="none" stroke="#37474F" stroke-width="3" marker-end="url(#ujung)"/>
+<rect x="90.0" y="636" width="420" height="128" rx="12" fill="#EAF1FB" stroke="#0B4EA2" stroke-width="2.5"/>
+<path d="M90.0,648 a12,12 0 0 1 12,-12 h396 a12,12 0 0 1 12,12 v26 h-420 z" fill="#0B4EA2"/>
+<text x="300.0" y="662.0" text-anchor="middle" font-size="19" font-weight="bold" fill="#fff" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">4. Penetapan Orde Harmonik</text>
+<text x="300.0" y="713.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">k = 1: satu periode ulang</text>
+<text x="300.0" y="735.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">sin(2πt/12), cos(2πt/12)</text>
+<path d="M300,764 L300,805" fill="none" stroke="#37474F" stroke-width="3" marker-end="url(#ujung)"/>
+<rect x="90.0" y="808" width="420" height="128" rx="12" fill="#EAF1FB" stroke="#0B4EA2" stroke-width="2.5"/>
+<path d="M90.0,820 a12,12 0 0 1 12,-12 h396 a12,12 0 0 1 12,12 v26 h-420 z" fill="#0B4EA2"/>
+<text x="300.0" y="834.0" text-anchor="middle" font-size="19" font-weight="bold" fill="#fff" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">5. Estimasi OLS</text>
+<text x="300.0" y="885.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">Menaksir koefisien</text>
+<text x="300.0" y="907.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">b₀, b₁, b₂</text>
+<path d="M300,936 L300,977" fill="none" stroke="#37474F" stroke-width="3" marker-end="url(#ujung)"/>
+<polygon points="300,980 465,1072 300,1164 135,1072" fill="#FCE4EC" stroke="#C2185B" stroke-width="2.5"/>
+<text x="300" y="1056" text-anchor="middle" font-size="20" font-weight="bold" fill="#C2185B" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">Uji F</text>
+<text x="300" y="1078" text-anchor="middle" font-size="15.5" font-weight="normal" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">Pola musiman nyata?</text>
+<text x="300" y="1100" text-anchor="middle" font-size="15" font-weight="normal" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">H₀: b₁ = b₂ = 0</text>
+<path d="M465,1072 L617,1072" fill="none" stroke="#37474F" stroke-width="3" marker-end="url(#ujung)"/><text x="542.5" y="1062" text-anchor="middle" font-size="17" font-weight="bold" fill="#C2185B" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">Tidak</text>
+<rect x="620" y="1034.0" width="190" height="76" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="7 5"/><text x="715.0" y="1069.0" text-anchor="middle" font-size="15.5" fill="#4B5563" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">Model musiman</text><text x="715.0" y="1090.0" text-anchor="middle" font-size="15.5" fill="#4B5563" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">tidak dipakai</text>
+<path d="M300,1164 L300,1205" fill="none" stroke="#37474F" stroke-width="3" marker-end="url(#ujung)"/><text x="322" y="1192" text-anchor="middle" font-size="17" font-weight="bold" fill="#C2185B" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">Ya</text>
+<rect x="90.0" y="1208" width="420" height="128" rx="12" fill="#EAF1FB" stroke="#0B4EA2" stroke-width="2.5"/>
+<path d="M90.0,1220 a12,12 0 0 1 12,-12 h396 a12,12 0 0 1 12,12 v26 h-420 z" fill="#0B4EA2"/>
+<text x="300.0" y="1234.0" text-anchor="middle" font-size="19" font-weight="bold" fill="#fff" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">6. Evaluasi Model</text>
+<text x="300.0" y="1285.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">R², RMSE, plot data</text>
+<text x="300.0" y="1307.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">terhadap nilai duga</text>
+<path d="M300,1336 L300,1377" fill="none" stroke="#37474F" stroke-width="3" marker-end="url(#ujung)"/>
+<rect x="90.0" y="1380" width="420" height="128" rx="12" fill="#EAF1FB" stroke="#0B4EA2" stroke-width="2.5"/>
+<path d="M90.0,1392 a12,12 0 0 1 12,-12 h396 a12,12 0 0 1 12,12 v26 h-420 z" fill="#0B4EA2"/>
+<text x="300.0" y="1406.0" text-anchor="middle" font-size="19" font-weight="bold" fill="#fff" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">7. Peramalan 2026</text>
+<text x="300.0" y="1457.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">12 ramalan curah hujan</text>
+<text x="300.0" y="1479.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">bulanan (t = 72 – 83)</text>
+<path d="M300,1508 L300,1549" fill="none" stroke="#37474F" stroke-width="3" marker-end="url(#ujung)"/>
+<rect x="90.0" y="1552" width="420" height="128" rx="12" fill="#EAF1FB" stroke="#0B4EA2" stroke-width="2.5"/>
+<path d="M90.0,1564 a12,12 0 0 1 12,-12 h396 a12,12 0 0 1 12,12 v26 h-420 z" fill="#0B4EA2"/>
+<text x="300.0" y="1578.0" text-anchor="middle" font-size="19" font-weight="bold" fill="#fff" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">8. Kesimpulan</text>
+<text x="300.0" y="1629.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">Amplitudo, fase,</text>
+<text x="300.0" y="1651.0" text-anchor="middle" font-size="16.5" fill="#1B2430" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">dan pola musim 2026</text>
+<path d="M300,1680 L300,1721" fill="none" stroke="#37474F" stroke-width="3" marker-end="url(#ujung)"/>
+<rect x="200.0" y="1724.0" width="200" height="56" rx="28.0" fill="#0B4EA2"/><text x="300" y="1759" text-anchor="middle" font-size="19" font-weight="bold" fill="#fff" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif">Selesai</text>
+</svg>

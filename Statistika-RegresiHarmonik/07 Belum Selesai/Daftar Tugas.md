@@ -53,5 +53,12 @@ Lingkup: laporan Bab I–IV, Daftar Pustaka, Lampiran A dan B (Bab IV sejak 30 N
 - [x] Docx v5 (30 Nov 2026): v4 + perbaikan audit Tahap 31. Sisa: Ctrl+A, F9, Save As PDF di Word.
 - [ ] Konfirmasi ke dosen bahwa laporan boleh sampai Bab IV.
 
+## 7. Presentasi dan poster (Des 2026, [[Bahan Presentasi dan Poster]])
+- [x] Ringkasan inti dan tanya-jawab Bab I (PDF).
+- [x] Teks poster, flowchart 8 tahap (dari alur penelitian terdahulu), panduan revisi draf Canva.
+- [ ] Teman merevisi poster sesuai `Panduan_Revisi_Poster.pdf`; cek ulang hasil ekspor PDF/PNG.
+- [ ] Ukuran poster (tautan Canva perlu login).
+- [ ] Opsional: ganti Gambar 2.1 laporan dengan flowchart 8 tahap (docx v7).
+
 Kembali: [[00 Peta Proyek]]
 - [x] OCR Susilokarti (1 Nov 2026): abstrak cocok dengan isi, kecuali angka MSE 14,92 yang hanya ada di abstrak; dibuang dari Tabel 2.1.

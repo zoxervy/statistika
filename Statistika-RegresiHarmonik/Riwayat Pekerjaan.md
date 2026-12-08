@@ -268,6 +268,12 @@ Docx v4 disamakan dengan hasil audit Tahap 31: semua sitasi menjadi `Kusdarwati 
 3. Klaim dari audit Gemini yang tidak bersumber (La Niña Juni 2021, lokasi stasiun, satuan penyinaran) tidak dimasukkan ke naskah; dicatat di Konsep Keanehan Data.
 4. Docx v6 = v5 + butir baru 3.5 dan kalimat uji kepekaan di 4.7.3.
 
+## Tahap 34: Konsolidasi hasil kerja Des 2026 (8 Des 2026, Claude Code)
+1. Perubahan Panduan dari audit Gemini di serverarm di-commit (`ccb0512`): Konsep baru "Deret Fourier dan Metode Lain di Tabel 2.1", contoh OLS 72 titik. Belum diverifikasi ke PDF: kepanjangan AMBP dan daftar artikel yang memakai AIC.
+2. Laporan v6 (sampai Bab IV) masuk vault dalam versi tanpa NIM: `02 Laporan/Berkas Laporan/` (docx dan PDF LibreOffice). Versi bernomor induk (kelompok dan nama Ahmad saja) hanya di tangan pengguna.
+3. Bahan presentasi dan poster masuk `08 Presentasi/` ([[Bahan Presentasi dan Poster]]): ringkasan inti, tanya-jawab Bab I (judul di dokumen teman dibetulkan), teks poster, panduan revisi draf Canva teman, flowchart 8 tahap dari alur Astuti dkk. (2018), Kusdarwati dkk. (2023), Kotarumalos dkk. (2025), dan Anandari dkk. (2022, bentuk kotak keputusan), beserta lembar sumbernya. Skrip `build/buat_flowchart.py`.
+4. Paket untuk teman (zip vault dan versi semua-PDF) dibuat dari commit `e37786b`, tanpa NIM dan tanpa PDF artikel/BPS; 15 PDF artikel diambil pengguna langsung dari serverarm.
+
 ## Keadaan saat ini (diperbarui 1 Nov 2026)
 - **Pembaruan 2 Nov 2026 (tahap 25):** docx siap kumpul ada di `Desktop/Claude/Statistika-RH/Build_RegresiHarmonik/`. Isinya sudah sama dengan vault, Lampiran B sudah diisi tangkapan xlsx terbaru, dan Daftar Lampiran sudah ada. Butir "Masih terbuka" 1 dan 2 di bawah selesai. Catatan di bawah ini keadaan 1 Nov.
 

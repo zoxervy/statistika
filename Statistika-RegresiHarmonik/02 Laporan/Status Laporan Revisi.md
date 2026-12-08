@@ -29,6 +29,8 @@ Kembali: [[00 Peta Proyek]]
 
 **1 Nov 2026:** PDF/docx dibangun atas perintah ([[Riwayat Pekerjaan]] tahap 21–22, 24 halaman). Sesudah itu vault diperbaiki lagi (tahap 23: sitasi Bab I par. 6 dan Bab II 2.3/2.5, Bab III 3.6, tanggal Kata Pengantar), jadi PDF/docx tertinggal dari vault. Build ulang menunggu perintah dan tangkapan Lampiran B ([[Aturan Kerja]]).
 
+**8 Des 2026:** docx v6 (sampai Bab IV) disimpan di `02 Laporan/Berkas Laporan/` dalam versi tanpa NIM (docx dan PDF hasil LibreOffice). Versi bernomor induk tidak di-commit karena repo publik.
+
 **30 Nov 2026:** laporan dilanjutkan ke Bab IV (Bab V dihapus pada hari yang sama atas keputusan kelompok) ([[Keputusan Lanjut ke Bab IV]]). Abstrak paragraf 4 dan Kata Pengantar disesuaikan. Docx belum.
 
 **25 Nov 2026:** arahan dosen, langsung meramal 2026 tanpa data uji, dengan dasar Kusdarwati dkk. (2023) dan Astuti dkk. (2018) ([[Keputusan Ramal 2026 dan Dasar Penelitian]]). Vault (Abstrak, Bab I–III, Gambar 2.1) sudah diubah; **docx belum** dan menunggu perintah. Daftar Pustaka tetap 22 entri, Tabel 2.1 tetap 15 artikel.

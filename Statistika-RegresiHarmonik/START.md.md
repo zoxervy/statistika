@@ -33,6 +33,8 @@ Selamat datang di repositori digital proyek tugas Statistika: **Analisis Curah H
 - **Data & Metode:** [[Data BPS 72 Bulan]], [[Alur Regresi Harmonik]]
 - **To-Do List & Verifikasi:** [[Daftar Tugas]], [[Log Verifikasi]], [[Pertanyaan Terbuka]]
 - **Tim:** [[Anggota Kelompok]]
+- **Presentasi dan poster:** [[Bahan Presentasi dan Poster]]
+- **Berkas laporan terbaru (v6, tanpa NIM):** `02 Laporan/Berkas Laporan/`
 - **Aset & Berkas Pendukung:** [[Berkas]]
 
 Riwayat pekerjaan: [[Riwayat Pekerjaan]]
