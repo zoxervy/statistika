@@ -14,7 +14,7 @@ Selamat datang di repositori digital proyek tugas Statistika: **Analisis Curah H
 🎨 **[[Peta_Visual_Proyek.canvas|Buka Peta Visual Kanvas (Papan Interaktif Whiteboard)]]**  
 📖 **[[Panduan/00 Mulai Di Sini|Buka Panduan Memahami Laporan (Penjelasan Bahasa Manusia & Konsep)]]**  
 
-> **Status Dokumen:** Naskah Bab I–IV berbasis Regresi Harmonik dengan 15 artikel penelitian terdahulu (2016–2026) dan 14 keputusan konsul dosen, ditambah arahan 25 Nov 2026 untuk langsung meramal 2026 dengan dasar Kusdarwati dkk. (2023) dan Astuti dkk. (2018). Laporan memuat Bab I–IV; hasil model dan ramalan 2026 ada di Bab IV.
+> **Status Dokumen:** Naskah di vault memuat Bab I–V. Hasil model dan ramalan 2026 ada di Bab IV, diikuti kesimpulan dan saran di Bab V. Salinan DOCX/PDF v6 memuat Bab I–IV.
 
 ---
 
@@ -28,9 +28,10 @@ Selamat datang di repositori digital proyek tugas Statistika: **Analisis Curah H
   - [[Bab II Kajian Pustaka]] *(Teori OLS & Fourier, Tabel 2.1, Gambar 2.1 Kerangka Pemikiran)*
   - [[Bab III Metode Penelitian]] *(Univariat, Data BPS 72 Bulan, 4 Langkah, Ramalan 2026)*
   - [[Bab IV Hasil dan Pembahasan]] *(Uji F, R², RMSE, Ramalan 2026)*
+  - [[Bab V Kesimpulan dan Saran]]
   - [[Daftar Pustaka]] *(22 Entri Format APA)*
 - **Kajian Literatur (15 Artikel):** [[Tabel 2.1 Penelitian Terdahulu]], [[Panduan/05 Bedah 15 Artikel dan Rujukan|Bedah 15 Artikel & Alasan Sitasi]]
-- **Data & Metode:** [[Data BPS 72 Bulan]], [[Alur Regresi Harmonik]]
+- **Data & Metode:** [[Data BPS 72 Bulan]], [[Alur Regresi Harmonik]], [[Flowchart Penelitian]]
 - **To-Do List & Verifikasi:** [[Daftar Tugas]], [[Log Verifikasi]], [[Pertanyaan Terbuka]]
 - **Tim:** [[Anggota Kelompok]]
 - **Presentasi dan poster:** [[Bahan Presentasi dan Poster]]

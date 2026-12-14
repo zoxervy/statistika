@@ -24,4 +24,4 @@ flowchart TD
 5. **Kecocokan Model:** $R^2 = 1 - SSE/SST$ dan RMSE pada 72 bulan (Kotarumalos dkk., 2025), serta plot data terhadap nilai duga (Kusdarwati dkk., 2023).
 6. **Amplitudo, Fase, dan Ramalan:** amplitudo $A$ dan fase $\phi$ dari $b_1$, $b_2$; ramalan Januari sampai Desember 2026 dengan $t = 72$ sampai $83$. Akurasi ramalan belum bisa diukur karena data aktual 2026 belum terbit.
 
-Dipakai di: [[Bab III Metode Penelitian]] (3.9), [[Gambar 2.1 Kerangka Pemikiran]].
+Dipakai di: [[Bab III Metode Penelitian]] (3.9), [[Gambar 2.1 Kerangka Pemikiran]]. Versi lengkap 8 tahap: [[Flowchart Penelitian]].

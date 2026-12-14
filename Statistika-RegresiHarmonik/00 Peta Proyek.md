@@ -5,14 +5,14 @@ tags: [statistika, regresi-harmonik, peta]
 
 # Peta Proyek: Curah Hujan Kota Mataram dengan Regresi Harmonik
 
-Tugas Statistika Kelompok 3 Program Studi S1 Ilmu Komputer, Universitas Bumigora. Laporan memuat Bab I sampai Bab IV (Bab IV ditambahkan 30 Nov 2026, [[Keputusan Lanjut ke Bab IV]]).
+Tugas Statistika Kelompok 3 Program Studi S1 Ilmu Komputer, Universitas Bumigora. Naskah di vault memuat Bab I sampai Bab V.
 
 ## Alur Proyek
 ```mermaid
 flowchart LR
   KONSUL["Konsul 27 Okt 2026"] --> KEP["Keputusan K01-K11"]
   KEP --> HARMONIK["Keputusan Regresi Harmonik"]
-  HARMONIK --> LAP["Laporan Bab I-IV"]
+  HARMONIK --> LAP["Naskah Bab I-V"]
   ART["15 Artikel (2016-2026)"] --> T21["Tabel 2.1"]
   ART --> B1["Bab I Pendahuluan"]
   TEORI["Buku Teori (Sudaryono)"] --> B2["Bab II Kajian Pustaka"]
@@ -21,6 +21,8 @@ flowchart LR
   B1 --> LAP
   B2 --> LAP
   B3 --> LAP
+  B4["Bab IV Hasil dan Pembahasan"] --> B5["Bab V Kesimpulan dan Saran"]
+  B5 --> LAP
 ```
 
 ## Peta Navigasi Vault
@@ -29,11 +31,12 @@ flowchart LR
 - **Skrip build:** folder `build/` ([[README]]): `buat_xlsx.py` dan `buat_docx.py`
 - **Aturan kerja:** [[Aturan Kerja]] (jangan build ulang jika tidak disuruh)
 - **Konsultasi Dosen:** [[Konsul 27 Okt 2026]] (14 catatan keputusan dosen, seluruhnya terintegrasi); arahan 25 Nov 2026: [[Keputusan Ramal 2026 dan Dasar Penelitian]]
-- **Naskah Laporan:** [[Status Laporan Revisi]], [[Abstrak dan Kata Pengantar]], [[Bab I Pendahuluan]], [[Bab II Kajian Pustaka]], [[Bab III Metode Penelitian]], [[Bab IV Hasil dan Pembahasan]], [[Daftar Pustaka]], [[Lampiran]]
+- **Naskah Laporan:** [[Status Laporan Revisi]], [[Abstrak dan Kata Pengantar]], [[Bab I Pendahuluan]], [[Bab II Kajian Pustaka]], [[Bab III Metode Penelitian]], [[Bab IV Hasil dan Pembahasan]], [[Bab V Kesimpulan dan Saran]], [[Daftar Pustaka]], [[Lampiran]]
 - **Kerangka Pemikiran:** [[Gambar 2.1 Kerangka Pemikiran]] (diadaptasi dari alur Kusdarwati dkk. 2023 dan Astuti dkk. 2018)
 - **Artikel Terkait:** [[Tabel 2.1 Penelitian Terdahulu]] (15 artikel 2016–2026), [[Artikel Tidak Dipakai]]
 - **Buku Teori:** [[Sudaryono 2021]], [[Rujukan Lain]]; dilepas: Wilks 2019
 - **Data & Analisis:** [[Data BPS 72 Bulan]], [[Revisi BPS 2024]], [[Catatan Kualitas Data]]
+- **Flowchart penelitian (awal sampai akhir):** [[Flowchart Penelitian]]
 - **Metode Analisis:** [[Alur Regresi Harmonik]] (4 langkah: matriks, statistik deskriptif, sin/cos + OLS + uji F, R²/RMSE dan ramalan 2026)
 - **Status & Panduan:** [[Daftar Tugas]], [[Log Verifikasi]], [[Pertanyaan Terbuka]]
 - **Tim:** [[Anggota Kelompok]]

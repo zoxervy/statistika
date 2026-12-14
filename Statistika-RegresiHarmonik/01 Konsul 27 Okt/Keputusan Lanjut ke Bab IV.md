@@ -6,6 +6,8 @@ tags: [statistika, regresi-harmonik, konsul]
 
 # Keputusan Lanjut ke Bab IV
 
+Catatan ini merekam keputusan kelompok pada 30 November 2026. Naskah vault kemudian dilengkapi dengan [[Bab V Kesimpulan dan Saran]] atas permintaan pengguna. Lihat [[Status Laporan Revisi]] untuk lingkup terbaru.
+
 **Catatan / Pertimbangan:** permintaan kelompok (30 Nov 2026) untuk melanjutkan laporan ke Bab IV, mengikuti bentuk laporan kelompok lain yang memuat Bab IV Hasil dan Pembahasan.
 
 **Keputusan:** Laporan kini memuat Bab I sampai Bab IV. Keputusan lama [[Keputusan Batas Sampai Bab III]] tidak berlaku lagi.

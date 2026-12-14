@@ -20,7 +20,7 @@ tags: [statistika, regresi-harmonik, konsul]
 **Akibat yang harus diakui:**
 - R² dan RMSE mengukur kecocokan pada data 2020–2025, bukan akurasi ramalan 2026. Data aktual 2026 belum terbit.
 - Desember 2024 (672,5 mm) di atas batas pencilan 590,0 mm. Nilai tetap dipakai dan dicatat sebagai keterbatasan di Bab III 3.5. Kusdarwati dkk. (2023) mencatat pencilan yang sangat besar dapat membuat parameter sinus dan kosinus tidak nyata (kasus Banyuwangi).
-- Model hibrid harmonik, ARMA, dan pencilan seperti pada Kusdarwati dkk. (2023) tidak dipakai; laporan memuat Bab I–IV (lihat [[Keputusan Lanjut ke Bab IV]]).
+- Model yang dipakai adalah regresi harmonik orde pertama. Hasil model dan ramalan 2026 disajikan di [[Bab IV Hasil dan Pembahasan]], dengan kesimpulan dan saran di [[Bab V Kesimpulan dan Saran]].
 
 **Status:** Final. Vault sudah diubah (Abstrak, Bab I–III, Gambar 2.1, Alur, Data, Tabel 2.1, Panduan). Docx belum diubah dan menunggu perintah ([[Aturan Kerja]]).
 

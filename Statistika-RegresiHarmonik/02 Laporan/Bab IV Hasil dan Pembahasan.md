@@ -176,4 +176,4 @@ Astuti dkk. (2018) memodelkan curah hujan Kota Mataram dengan regresi nonparamet
 4. Gelombang orde pertama simetris, sehingga puncak Desember pada data bergeser ke awal Januari pada model.
 5. Model univariat; faktor seperti ENSO tidak dimasukkan.
 
-Berikutnya: [[Daftar Pustaka]]
+Berikutnya: [[Bab V Kesimpulan dan Saran]]

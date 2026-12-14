@@ -18,6 +18,7 @@
 		{"type":"file","id":"n3_1","file":"Berkas/deret_waktu.png","x":1940,"y":710,"width":480,"height":171},
 		{"type":"text","id":"step_4","text":"## 4. Alur Kerja OLS Harmonik\n1. Transformasi sin & cos periode 12 bulan.\n2. Estimasi OLS b0, b1, b2.\n3. Uji F: H0 b1 = b2 = 0.\n4. R² dan RMSE; ramal 2026.","x":2580,"y":40,"width":480,"height":230,"color":"4"},
 		{"type":"file","id":"n4_0","file":"06 Metode/Alur Regresi Harmonik.md","x":2580,"y":310,"width":480,"height":360},
+		{"type":"file","id":"n4_1","file":"06 Metode/Flowchart Penelitian.md","x":2580,"y":710,"width":480,"height":700},
 		{"type":"text","id":"title","text":"# 🌧️ Peta Proyek: Curah Hujan Kota Mataram dengan Regresi Harmonik\n**Statistika, Universitas Bumigora 2026/2027.** Kelompok 3 (Ahmad Yusuf, Gracia Yusti, Raudhatul Athfal).\nIntinya: 72 bulan data BPS, regresi harmonik k=1 dari seluruh 72 bulan, lalu ramalan 12 bulan 2026. Laporan Bab I–IV; ramalan 2026 di Bab IV.","x":0,"y":-260,"width":4360,"height":200,"color":"6"},
 		{"type":"file","id":"n1_0","file":"01 Konsul 27 Okt/Konsul 27 Okt 2026.md","x":660,"y":310,"width":480,"height":420}
 	],
@@ -31,6 +32,7 @@
 		{"id":"spine_3","fromNode":"step_2","fromSide":"right","toNode":"step_3","toSide":"left","color":"3","label":"data"},
 		{"id":"e3_0","fromNode":"step_3","fromSide":"bottom","toNode":"n3_0","toSide":"top","color":"3"},
 		{"id":"spine_4","fromNode":"step_3","fromSide":"right","toNode":"step_4","toSide":"left","color":"4","label":"model"},
-		{"id":"e4_0","fromNode":"step_4","fromSide":"bottom","toNode":"n4_0","toSide":"top","color":"4"}
+		{"id":"e4_0","fromNode":"step_4","fromSide":"bottom","toNode":"n4_0","toSide":"top","color":"4"},
+		{"id":"e4_1","fromNode":"n4_0","fromSide":"bottom","toNode":"n4_1","toSide":"top","color":"4"}
 	]
 }

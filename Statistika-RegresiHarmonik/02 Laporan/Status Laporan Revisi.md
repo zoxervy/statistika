@@ -7,6 +7,8 @@ tags: [statistika, regresi-harmonik, laporan]
 
 Rekapitulasi keselarasan seluruh bagian naskah laporan terhadap 14 keputusan konsultasi dosen 27 Oktober 2026:
 
+**Status naskah di vault:** Bab I–V. Berkas DOCX dan PDF v6 di folder `Berkas Laporan/` memuat Bab I–IV. Penambahan Bab V pada naskah mengikuti permintaan pengguna dan belum tercatat sebagai arahan dosen.
+
 | Bagian Dokumen | Standar Keputusan Dosen | Status Pemenuhan |
 |---|---|---|
 | **Sampul Laporan** | Format resmi UBG, nama dosen Siti Soraya, M.Si, 3 nama mahasiswa | **Selesai 100%** |
@@ -17,7 +19,8 @@ Rekapitulasi keselarasan seluruh bagian naskah laporan terhadap 14 keputusan kon
 | **Bab II Kajian Pustaka** | Seluruh konsep bersitasi buku/jurnal, Tabel 2.1 (15 artikel 2016–2026) | **Selesai 100%** |
 | **Gambar 2.1 Kerangka Pemikiran** | Diagram alur univariat dengan sitasi sumber adaptasi | **Selesai 100%** |
 | **Bab III Metode Penelitian** | 4 langkah (3.9): matriks data, statistik deskriptif, sin/cos + OLS dari 72 bulan + uji F, R²/RMSE dan ramalan 2026 | **Selesai 100%** |
-| **Bab IV Hasil dan Pembahasan** | Hasil 4 langkah Bab III 3.9, Tabel 4.1–4.7, Gambar 4.1–4.3, pembahasan dan keterbatasan (tanpa Bab V) | **Selesai 100%** |
+| **Bab IV Hasil dan Pembahasan** | Hasil 4 langkah Bab III 3.9, Tabel 4.1–4.7, Gambar 4.1–4.3, pembahasan dan keterbatasan | **Selesai 100%** |
+| **[[Bab V Kesimpulan dan Saran]]** | Jawaban atas rumusan masalah dan saran berdasarkan hasil Bab IV | **Selesai di vault** |
 | **Daftar Pustaka** | 22 entri format APA edisi 7, tautan bisa diklik (build 1 Nov, tahap 22); Wei (2019) dilepas | **Selesai** |
 | **Lampiran A** | Tangkapan tabel BPS (6 gambar) | **Selesai** |
 | **Revisi 30 Okt** | Lampiran B, 3 rujukan < 2016 diganti, rumusan 1, daftar isi bisa diklik: [[Revisi Berikutnya]] | **Selesai** |

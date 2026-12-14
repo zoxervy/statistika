@@ -113,9 +113,56 @@ lab84 = lab + [f"Jan\n2026"] + [""] * 11
 sumbu_waktu(ax, 84, lab84); ax.legend(frameon=False, loc="upper left")
 f.tight_layout(); f.savefig(OUT / "gambar_4_3_ramalan_2026.png", dpi=200); plt.close(f)
 
-print(json.dumps({k: hasil[k] for k in ["b0", "b1", "b2", "F", "p", "F_kritis_0_05", "R2", "R2_adj", "RMSE", "A", "t_puncak", "t_lembah"]}, indent=1))
-print("ramalan 2026:", [round(r["mm"], 2) for r in hasil["ramalan_2026"]])
-print("rata per bulan data:", [round(v, 2) for v in hasil["rata_bulan_data"]])
-print("galat terbesar:", hasil["galat_terbesar"]); print("RMSE per tahun:", {k: round(v, 2) for k, v in hasil["galat_tahunan_rmse"].items()})
-print("se:", [round(s, 3) for s in hasil["se"]], "SSR/SSE/SST:", round(ssr, 1), round(sse, 1), round(sst, 1))
-print("uji kepekaan:", {k: {m: round(v[m], 4) for m in ("n", "R2", "RMSE", "F", "A", "t_puncak")} for k, v in hasil["uji_kepekaan"].items()})
+# ---- ringkasan di layar (format angka Indonesia: 1.234,56) ----
+def fm(x, d=2):
+    return f"{x:,.{d}f}".replace(",", "_").replace(".", ",").replace("_", ".")
+
+
+def judul(s):
+    print(f"\n{s}\n{'-' * len(s)}")
+
+
+print("=" * 64)
+print(" BAB IV  Regresi harmonik k = 1, curah hujan Kota Mataram")
+print(f" Data: {n} bulan (Jan 2020 - Des 2025), periode 12 bulan, OLS")
+print("=" * 64)
+
+judul("Tabel 4.3  Koefisien regresi harmonik")
+print(f"{'Koefisien':<10}{'Taksiran':>12}{'Galat baku':>14}")
+for nama, b, s in zip(["b0", "b1 (sin)", "b2 (cos)"], (b0, b1, b2), fit.bse):
+    print(f"{nama:<10}{fm(b, 4):>12}{fm(s, 4):>14}")
+print(f"Model: Y = {fm(b0)} + {fm(b1)} sin(2πt/12) + {fm(b2)} cos(2πt/12)")
+
+judul("Tabel 4.4  Analisis varians uji F")
+print(f"{'Sumber':<10}{'db':>4}{'JK':>16}{'KT':>14}{'F':>9}")
+print(f"{'Regresi':<10}{df1:>4}{fm(ssr):>16}{fm(ssr / df1):>14}{fm(F):>9}")
+print(f"{'Galat':<10}{df2:>4}{fm(sse):>16}{fm(sse / df2):>14}")
+print(f"{'Total':<10}{n - 1:>4}{fm(sst):>16}")
+print(f"F hitung {fm(F)} {'>' if F > fcrit else '<='} F tabel {fm(fcrit, 4)} (α = 0,05; db {df1}, {df2}), p = {p:.2e}")
+print("Keputusan:", "H0 ditolak, pola musiman 12 bulan nyata." if p < 0.05 else "H0 diterima, pola musiman tidak nyata.")
+
+judul("Tabel 4.5  Ukuran kecocokan model pada 72 bulan")
+print(f"R² = {fm(r2, 4)}   R² disesuaikan = {fm(hasil['R2_adj'], 4)}   RMSE = {fm(rmse)} mm")
+print(f"Amplitudo A = {fm(A)} mm, fase φ = {fm(phi, 4)} rad")
+print(f"Puncak t = {fm(t_puncak)} (≈ {BULAN[round(t_puncak) % 12]}), {fm(b0 + A)} mm;"
+      f" lembah t = {fm(t_lembah)} (≈ {BULAN[round(t_lembah) % 12]}), {fm(b0 - A)} mm")
+
+judul("Tabel 4.6  Ramalan curah hujan bulanan Kota Mataram tahun 2026")
+print(f"{'Bulan':<11}{'t':>4}{'Ramalan 2026':>14}{'Rata 2020-2025':>16}")
+for r, m in zip(hasil["ramalan_2026"], hasil["rata_bulan_data"]):
+    print(f"{r['bulan']:<11}{r['t']:>4}{fm(r['mm']):>14}{fm(m):>16}")
+print(f"{'Jumlah':<15}{fm(float(ramal.sum())):>14}{fm(sum(hasil['rata_bulan_data'])):>16}")
+
+judul("Galat")
+g = hasil["galat_terbesar"]
+print(f"Terbesar: {g['bulan']} {g['tahun']}, data {fm(g['data'])} mm, duga {fm(g['duga'])} mm, galat {fm(g['galat'])} mm")
+print("RMSE per tahun:", "; ".join(f"{th} {fm(v)}" for th, v in hasil["galat_tahunan_rmse"].items()))
+
+judul("Uji kepekaan (data BPS 2024 yang dicurigai dikeluarkan)")
+print(f"{'Skenario':<16}{'n':>4}{'R²':>9}{'RMSE':>9}{'F':>8}{'A':>9}{'t puncak':>10}")
+for nama, v in [("Semua data", {"n": n, "R2": r2, "RMSE": rmse, "F": F, "A": A, "t_puncak": t_puncak}),
+                ("Tanpa Des 2024", hasil["uji_kepekaan"]["tanpa_des_2024"]),
+                ("Tanpa 2024", hasil["uji_kepekaan"]["tanpa_2024"])]:
+    print(f"{nama:<16}{v['n']:>4}{fm(v['R2'], 4):>9}{fm(v['RMSE']):>9}{fm(v['F']):>8}{fm(v['A']):>9}{fm(v['t_puncak']):>10}")
+
+print(f"\nTersimpan di {OUT}: hasil_bab4.json, gambar_4_1..4_3 (.png)")
