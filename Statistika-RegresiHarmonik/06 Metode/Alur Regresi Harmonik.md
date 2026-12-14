@@ -5,23 +5,35 @@ tags: [statistika, regresi-harmonik, metode]
 
 # Alur Regresi Harmonik
 
+## Versi pemula
+
+Video pengantar membagi proses menjadi enam bagian. Dalam laporan, pembentukan gelombang dan estimasi OLS dibahas bersama pada tahap 3, lalu uji F masuk tahap 4.
+
+![[06 Metode/Video/alur-hujan.mp4|320]]
+
+Kalau kita pakai rata-rata **174,80 mm** untuk semua bulan, Januari dan Juli dapat angka yang sama. Padahal selama 2020–2025, rata-rata Januari **215,83 mm** dan Juli **43,20 mm**. Gelombang membantu kita menggambarkan kapan hujan biasanya naik dan turun.
+
+> [!tip]- Cara membaca animasi
+> **Titik** menunjukkan hujan yang benar-benar tercatat. **Garis datar** memakai satu rata-rata sepanjang tahun. **Gelombang** memberi dugaan yang berubah mengikuti bulan.
+>
+> **OLS** memilih gelombang dengan jumlah kuadrat selisih terkecil.
+>
+> **Uji F** memberi bukti bahwa gelombang membantu menjelaskan data, dengan asumsi uji terpenuhi. **R²** menunjukkan model menjelaskan sekitar 47% variasi data lama. **Adjusted R²** sebesar 0,4542 memperhitungkan jumlah bulan dan dua prediktor. **RMSE** merangkum besar galat pada data itu, sekitar 98 mm.
+>
+> Ramalan Januari **304,86 mm** dan Juli **44,74 mm** berasal dari gelombang yang disesuaikan dengan seluruh 72 pengamatan. Untuk menilai akurasinya, bandingkan ramalan dengan hujan aktual 2026.
+
+## Alur penelitian
+
 Tahapan pemodelan regresi harmonik deret Fourier pada curah hujan bulanan Kota Mataram, diadaptasi dari alur Kusdarwati dkk. (2023) dan Astuti dkk. (2018). Seluruh 72 bulan dipakai menyusun model ([[Keputusan Ramal 2026 dan Dasar Penelitian]]).
 
-```mermaid
-flowchart TD
-    A[1. Pengumpulan Data: 72 Bulan BPS 2020-2025] --> B[2. Statistik Deskriptif]
-    B --> C[3. Fitur Harmonik: Sin & Cos periode 12 bulan]
-    C --> D[4. Estimasi OLS dari 72 bulan & Uji F]
-    D --> E[5. Kecocokan: R2, RMSE, plot nilai duga]
-    E --> F[6. Amplitudo, Fase, dan Ramalan 2026]
-```
+![[Flowchart Penelitian]]
 
-## Rincian Tahapan
-1. **Pengumpulan & Verifikasi Data:** 72 data bulanan dari 6 buku BPS *Kota Mataram dalam Angka*, cek silang rata-rata tahunan.
-2. **Statistik Deskriptif:** mean, median, modus, simpangan baku sampel ($n-1$).
-3. **Fitur Fourier:** $t = 0, 1, \dots, 71$ (Januari 2020 sampai Desember 2025); $X_{1t} = \sin(2\pi t/12)$ dan $X_{2t} = \cos(2\pi t/12)$.
-4. **Estimasi OLS & Uji F:** menaksir $b_0$, $b_1$, $b_2$ dari seluruh 72 bulan; uji F dengan $H_0: b_1 = b_2 = 0$, $\alpha = 0{,}05$, derajat bebas (2, 69).
-5. **Kecocokan Model:** $R^2 = 1 - SSE/SST$ dan RMSE pada 72 bulan (Kotarumalos dkk., 2025), serta plot data terhadap nilai duga (Kusdarwati dkk., 2023).
-6. **Amplitudo, Fase, dan Ramalan:** amplitudo $A$ dan fase $\phi$ dari $b_1$, $b_2$; ramalan Januari sampai Desember 2026 dengan $t = 72$ sampai $83$. Akurasi ramalan belum bisa diukur karena data aktual 2026 belum terbit.
+## Cara menjelaskan tiap tahap
 
-Dipakai di: [[Bab III Metode Penelitian]] (3.9), [[Gambar 2.1 Kerangka Pemikiran]]. Versi lengkap 8 tahap: [[Flowchart Penelitian]].
+1. **Kumpulkan.** Satu baris mewakili total hujan selama satu bulan. Enam tahun menghasilkan 72 baris.
+2. **Ringkas.** Bandingkan rata-rata, median, modus dan simpangan baku. Lihat grafik untuk mengetahui kapan hujan berkurang.
+3. **Buat model.** Satu bulan maju 30° pada lingkaran. Sinus dan kosinus mengulang pola tiap 12 bulan. OLS memilih tiga koefisien dengan jumlah kuadrat galat terkecil.
+4. **Periksa.** Uji F membandingkan garis datar dan gelombang. R², Adjusted R², RMSE dan grafik menunjukkan seberapa cocok model dengan data lama.
+5. **Ramalkan.** Lanjutkan nomor bulan dari 72 hingga 83. Hasilnya satu ramalan untuk setiap bulan pada 2026.
+
+Latihan lisan ada di [[Presentasi Lima Tahap]]. Untuk hitungan, buka [[Bab IV Hasil dan Pembahasan]].

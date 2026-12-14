@@ -41,27 +41,20 @@ Inti laporan. Dibaca pelan-pelan.
 
 **Mengapa sinus dan kosinus berdua.** Sinus saja selalu mulai dari nol, kosinus saja selalu mulai dari puncak. Digabung dengan pengali b₁ dan b₂, puncak bisa digeser ke bulan mana pun. Itu sebabnya dua-duanya selalu dipertahankan, walau salah satu koefisien kecil.
 
-**Cara membaca gelombang (amplitudo dan fase).**
-- A = √(b₁² + b₂²): setengah jarak puncak ke lembah. Puncak = b₀ + A, lembah = b₀ − A.
-- φ = atan2(b₁, b₂), puncak pada t = φ/ω dengan ω = 2π/12: bulan berapa puncaknya.
-- Konsep: [[Konsep Amplitudo dan Fase]].
-
 **Cara mencari b₀, b₁, b₂.** Dengan OLS: cari tiga angka yang membuat jumlah kuadrat selisih antara data dan kurva sekecil mungkin. Sumber: Astuti dkk. (2018) dan Kotarumalos dkk. (2025). Konsep: [[Konsep Estimasi OLS]].
 
-**Uji F.** Pertanyaannya: gelombang ini nyata, atau kebetulan saja?
+**Uji F.** Pertanyaannya: apakah penambahan sinus dan kosinus memperbaiki kecocokan secara signifikan?
 - H₀: b₁ = b₂ = 0 (tidak ada pola musiman).
 - H₁: paling sedikit satu dari b₁, b₂ tidak nol (ada pola musiman).
 - Taraf α = 0,05 (kesalahan 5 persen yang kita relakan).
 - Konsep: [[Konsep Hipotesis dan Uji F]].
 - Bentuk hipotesis ini mengikuti Darmawan dkk. (2017) dan Purnama (2021); uji F dibaca dari keluaran regresi Excel oleh Azmi dkk. (2020).
 
-**Tidak ada Ljung-Box, ADF, atau uji t.** Sudah dibuang agar laporan sederhana dan karena tidak bisa dihitung di Excel. Jangan menyebutnya lagi.
-
 ## 2.5 Ukuran kecocokan model
-- **Isi:** Kecocokan dinilai pada data yang dipakai membuat model (72 bulan) dengan R² dan RMSE. R² lebih besar dan RMSE lebih kecil berarti kurva lebih dekat ke data. Rumus: R² = 1 − SSE/SST dan RMSE = √( Σ(Y_t − Ŷ_t)² / n ). Selain angka, data dan kurva digambar berdampingan.
-- **Artinya:** R² menjawab "berapa bagian naik-turun hujan yang tertangkap gelombang". RMSE menjawab "rata-rata kurva meleset berapa mm dari data". Grafik memperlihatkan bulan mana yang paling jauh, biasanya bulan puncak hujan.
+- **Isi:** Kecocokan dinilai pada data yang dipakai membuat model (72 bulan) dengan R², Adjusted R² dan RMSE. R² lebih besar dan RMSE lebih kecil berarti kurva lebih dekat ke data. Rumus: R² = 1 − SSE/SST dan RMSE = √( Σ(Y_t − Ŷ_t)² / n ). Selain angka, data dan kurva digambar berdampingan.
+- **Artinya:** R² menjawab "berapa bagian naik-turun hujan yang tertangkap gelombang". RMSE menjawab "berapa ukuran galat dalam mm setelah kuadrat galat dirata-ratakan dan diakarkan". Grafik memperlihatkan bulan mana yang paling jauh, biasanya bulan puncak hujan.
 - **Alasan:** Dosen meminta langsung meramal 2026, jadi tidak ada data yang disimpan untuk ujian. Sumber: Kotarumalos dkk. (2025) untuk rumus R² dan kriteria R² besar dan RMSE kecil; Astuti dkk. (2018) untuk R² pada deret Fourier hujan Mataram; Permata dkk. (2024) untuk RMSE; Kusdarwati dkk. (2023) untuk plot data dan nilai duga.
-- **Hati-hati:** R² dan RMSE menilai kecocokan pada 2020–2025. Angka itu tidak membuktikan ramalan 2026 akurat, karena hujan 2026 belum diketahui.
+- **Hati-hati:** R², Adjusted R² dan RMSE menilai kecocokan pada 2020–2025. Angka itu tidak membuktikan ramalan 2026 akurat, karena ramalan belum dibandingkan dengan data aktual 2026.
 - Konsep: [[Konsep R-Squared dan Goodness of Fit]], [[Konsep RMSE dan MAE]], [[Konsep Data Latih dan Data Uji]].
 
 ## 2.6 Penelitian terdahulu (Tabel 2.1)
@@ -71,19 +64,14 @@ Inti laporan. Dibaca pelan-pelan.
 - Konsep: [[Konsep Penelitian Terdahulu Harmonik]]. Bedah per artikel: [[05 Bedah 15 Artikel dan Rujukan]]. Daftar: [[Tabel 2.1 Penelitian Terdahulu]].
 
 ## 2.7 Kerangka pemikiran
-- **Isi:** Alur kerja: 72 data → rangkum → bentuk sinus-kosinus → OLS dan uji F → R², RMSE, dan grafik → ramal 12 bulan 2026.
+- **Isi:** Alur kerja: 72 data → rangkum → sinus-kosinus dan OLS → uji F, R², Adjusted R², RMSE dan grafik → ramal 12 bulan 2026.
 - **Alasan:** Bagian ini wajib bersumber (diadaptasi dari alur Kusdarwati dkk., 2023 dan Astuti dkk., 2018). Gambarnya: [[Gambar 2.1 Kerangka Pemikiran]]. Karena hanya satu variabel, X dan Y terpisah tidak wajib ([[K11 Variabel x dan y tidak wajib]]).
 
 ## Kalau ditanya dosen
 - *Apa itu regresi harmonik?* Regresi biasa yang variabel bebasnya sinus dan kosinus dari waktu.
 - *Kenapa 12?* Karena siklus musim berulang tiap 12 bulan.
-- *Apa itu amplitudo?* Seberapa jauh hujan naik dari rata-rata saat puncak.
-- *Untuk apa uji F?* Memeriksa gelombang itu nyata atau kebetulan.
-- *R² dan RMSE dihitung dari data yang dipakai membuat model, apa itu adil?* Angka itu mengukur kecocokan, bukan akurasi ramalan. Akurasi 2026 baru bisa dicek setelah BPS menerbitkan data 2026.
-
-## Belum beres
-- Rumus amplitudo A dan fase φ diturunkan dari identitas trigonometri; belum ada artikel Indonesia yang sudah dibaca yang memuat rumusnya.
-- Sudaryono (2021): ISBN terverifikasi; nomor bab dan halaman tidak diperlukan (rumus dihitung sendiri dari data).
-- Lihat [[Pertanyaan Terbuka]].
+- *Berapa Adjusted R²?* 0,4542 setelah memperhitungkan 72 bulan dan dua prediktor.
+- *Untuk apa uji F?* Menguji dua koefisien musiman secara bersama-sama.
+- *R², Adjusted R² dan RMSE dihitung dari data yang dipakai membuat model, apa itu adil?* Angka itu mengukur kecocokan, bukan akurasi ramalan. Akurasi 2026 baru bisa dicek setelah BPS menerbitkan data 2026.
 
 Berikutnya: [[04 Bab III Metode Penelitian]]

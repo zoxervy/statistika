@@ -38,7 +38,7 @@ Bab I menjawab satu pertanyaan: **kenapa penelitian ini perlu dilakukan?** Dosen
 - **Alasan:** Memperkuat bahwa metode ini wajar dipakai, bukan ide asal-asalan. Lihat [[Konsep Regresi Harmonik dan Gelombang Sinus Kosinus]].
 
 ### Paragraf 6: kenapa tidak SARIMA
-- **Isi:** SARIMA banyak dipakai untuk meramal hujan, antara lain oleh Purnama (2021) dan Aulia Putri dkk. (2026). Kusdarwati dkk. (2023) memodelkan pola musiman dulu dengan fungsi harmonik, baru memeriksa sisanya. Dibandingkan model SARIMA, regresi harmonik orde pertama hanya butuh tiga parameter, bisa ditafsirkan lewat amplitudo dan fase, dan kurvanya tetap mengikuti siklus tahunan (Kusdarwati dkk., 2023; Zega & Mardiningsih, 2025).
+- **Isi:** SARIMA banyak dipakai untuk meramal hujan, antara lain oleh Purnama (2021) dan Aulia Putri dkk. (2026). Kusdarwati dkk. (2023) memodelkan pola musiman dulu dengan fungsi harmonik, baru memeriksa sisanya. Dibandingkan model SARIMA, regresi harmonik orde pertama hanya butuh tiga parameter, dan kurvanya tetap mengikuti siklus tahunan (Kusdarwati dkk., 2023; Zega & Mardiningsih, 2025).
 - **Artinya:** SARIMA adalah model peramalan yang menebak bulan ini dari bulan-bulan sebelumnya, dengan banyak angka pengatur. Model rumit tidak otomatis lebih baik. Untuk data musiman, tiga angka sudah cukup untuk menggambar siklus.
 - **Alasan:** Menjelaskan pilihan metode. Kata "banyak dipakai" dan nama Purnama (2021), Aulia Putri dkk. (2026) dipakai agar tidak mengklaim "paling sering". Kusdarwati dan Zega menjadi sumber bahwa model harmonik memang dipakai dengan cara ini.
 - **Hati-hati:** jangan bilang SARIMA "lebih buruk". Yang tertulis hanya bahwa model kita lebih sederhana (tiga parameter). Klaim "ramalan SARIMA cenderung konstan" dibuang karena sumbernya (Aulia dkk., 2019) dilepas.
@@ -59,7 +59,7 @@ Lima batas: (1) hanya Kota Mataram; (2) Januari 2020–Desember 2025, 72 bulan; 
 Satu kalimat, sama dengan rumusan, diubah ke bentuk pernyataan: mengetahui hasil peramalan curah hujan bulanan Kota Mataram tahun 2026 dengan model regresi harmonik.
 
 ## 1.5 Manfaat
-Dua manfaat: contoh penerapan regresi harmonik dari data mentah sampai ramalan 2026 (lengkap dengan sumber dan keterbatasan), dan gambaran pola musiman (kapan puncak dan lembah, seberapa besar ayunan) untuk perencanaan pertanian dan kesiapsiagaan bencana.
+Penelitian ini memberi contoh penggunaan regresi harmonik untuk menggambarkan musim dan meramalkan hujan Mataram.
 
 ## Kalau ditanya dosen
 - *Kenapa regresi harmonik?* Hujan berpola 12 bulan; sinus-kosinus adalah alat paling sederhana untuk pola berulang; hanya tiga parameter.

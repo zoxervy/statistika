@@ -1,6 +1,28 @@
-# Mulai belajar dari data hujan Mataram
+# Belajar statistika dari data hujan Mataram
 
-Tugas ini memakai **72 data curah hujan bulanan Mataram dari 2020–2025** untuk memodelkan pola tahunan dan meramal 12 bulan pada 2026.
+**Versi lima tahap** · [[Laporan Ringkas]] · [[Alur Regresi Harmonik]] · [[Presentasi Lima Tahap]]
+
+PDF dan video lama merupakan bahan pendamping versi sebelumnya.
+
+Mulai dari [[Belajar Statistika/Roadmap/01 Memahami penelitian|tahap 1]]. Buka **Reading view** di Obsidian, putar videonya, lalu coba jawab pertanyaan sebelum membuka kunci. Setiap catatan punya tombol lanjut dan kembali.
+
+## Tujuh tahap
+
+- [ ] 1. [[Belajar Statistika/Roadmap/01 Memahami penelitian|Memahami penelitian]] · Apa yang mau kita ramal?
+- [ ] 2. [[Belajar Statistika/Roadmap/02 Statistik deskriptif|Statistik deskriptif]] · Apa bedanya rata-rata, median, dan simpangan baku?
+- [ ] 3. [[Belajar Statistika/Roadmap/03 Regresi harmonik|Regresi harmonik]] · Kenapa satu putaran sama dengan satu tahun?
+- [ ] 4. [[Belajar Statistika/Roadmap/04 OLS dan residual|OLS dan residual]] · Dari mana tiga angka dalam persamaan itu?
+- [ ] 5. [[Belajar Statistika/Roadmap/05 Uji F musiman|Uji F musiman]] · Apakah gelombang membantu menjelaskan hujan?
+- [ ] 6. [[Belajar Statistika/Roadmap/06 R² dan RMSE|R² dan RMSE]] · Seberapa dekat model dengan data lama?
+- [ ] 7. [[Belajar Statistika/Roadmap/07 Peramalan 2026|Peramalan 2026]] · Bagaimana menghitung ramalan sendiri?
+
+## Angka yang perlu dibedakan
+
+- **182,20 mm** adalah hujan yang tercatat pada Januari 2020.
+- **304,86 mm** adalah dugaan model untuk Januari 2020, sekaligus ramalan Januari 2026 karena siklusnya berulang.
+- **−122,66 mm** adalah residual Januari 2020. Untuk menghitung galat ramalan Januari 2026, kita perlu pengamatan Januari 2026.
+
+## Catatan ringkas sebelumnya
 
 | Urutan | Yang dipelajari | Lanjut kalau sudah bisa… |
 |---|---|---|

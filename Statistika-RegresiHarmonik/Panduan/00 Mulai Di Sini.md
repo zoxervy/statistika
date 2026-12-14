@@ -5,13 +5,17 @@ tags: [statistika, regresi-harmonik, panduan]
 
 # Mulai Di Sini
 
+**Versi lima tahap** · [[Laporan Ringkas]] · [[Alur Regresi Harmonik]] · [[Presentasi Lima Tahap]]
+
+PDF dan video lama merupakan bahan pendamping versi sebelumnya.
+
 Catatan ini untuk anggota kelompok yang belum paham statistika sama sekali. Semua istilah dijelaskan dari nol, dengan contoh angka kecil. Baca berurutan; tiap istilah punya catatan sendiri di folder `Konsep/`.
 
 ## Penelitian ini tentang apa, dalam satu paragraf
 Hujan di Kota Mataram tidak turun merata sepanjang tahun. Rata-rata Desember (2020–2025) 350,9 mm, rata-rata Juli hanya 43,2 mm. Pola ini berulang tiap tahun. Kami ingin tahu: kalau pola berulang itu ditulis sebagai satu rumus gelombang, seberapa cocok rumus itu dengan hujan 2020–2025, dan berapa tebakannya untuk tiap bulan tahun 2026? Rumus dibuat dari seluruh 72 bulan, karena dosen meminta langsung meramal 2026.
 
 ## Analogi pegangan
-Bayangkan jam dinding yang jarumnya berputar satu putaran penuh tiap 12 bulan. Posisi jarum menentukan "hujan sedang banyak atau sedikit". Rumus kami hanya mencari tiga angka: tinggi rata-rata, seberapa jauh ayunan naik-turun, dan bulan berapa puncaknya. Tiga angka itu cukup untuk menggambar satu gelombang tahunan.
+Bayangkan jam dinding yang jarumnya berputar satu putaran penuh tiap 12 bulan. Posisi jarum menentukan "hujan sedang banyak atau sedikit". Rumus kami hanya mencari tiga angka: rata-rata, pengali sinus dan pengali kosinus. Tiga angka itu cukup untuk menggambar satu gelombang tahunan.
 
 ## Bahan
 - 72 angka: curah hujan bulanan Januari 2020 sampai Desember 2025, dari buku BPS *Kota Mataram dalam Angka* (data asal BMKG).
@@ -19,10 +23,11 @@ Bayangkan jam dinding yang jarumnya berputar satu putaran penuh tiap 12 bulan. P
 - Penelitian dasar: Kusdarwati dkk. (2023) untuk cara kerja, dan Astuti dkk. (2018) yang dulu meneliti hujan Mataram dengan deret Fourier dan kini kami lanjutkan dengan data baru ([[Keputusan Ramal 2026 dan Dasar Penelitian]]).
 
 ## Langkah kerja (Bab III, subbab 3.9)
-1. Susun 72 angka menjadi tabel 6 tahun × 12 bulan.
-2. Hitung mean, median, modus, simpangan baku.
-3. Buat dua kolom bantu (sinus dan kosinus dari waktu), cari tiga angka rumus dengan OLS dari 72 bulan, lalu uji dengan uji F apakah gelombang itu nyata atau kebetulan.
-4. Ukur seberapa cocok kurva dengan 72 data (R² dan RMSE), lihat grafik data di samping kurva, lalu tebak 12 bulan tahun 2026.
+1. Periksa dan susun 72 pengamatan menurut bulan.
+2. Hitung mean, median, modus, simpangan baku sampel, minimum dan maksimum. Lihat pola pada grafik.
+3. Buat prediktor sinus dan kosinus untuk satu siklus 12 bulan. Cari tiga koefisien dengan OLS.
+4. Bandingkan gelombang dengan garis rata-rata menggunakan uji F. Periksa R², Adjusted R², RMSE dan grafik aktual terhadap dugaan.
+5. Masukkan nomor bulan 72 sampai 83 untuk meramalkan Januari sampai Desember 2026.
 
 ## Batas laporan
 Naskah di vault memuat **Bab I sampai Bab V**. Bab I–III berisi latar belakang, teori, dan cara kerja. Angka hasil model dan ramalan 2026 ada di [[Bab IV Hasil dan Pembahasan]]. Jawaban ringkas atas rumusan masalah dan saran ada di [[Bab V Kesimpulan dan Saran]].
@@ -55,7 +60,6 @@ Inti metode:
 - [[Konsep Regresi Harmonik dan Gelombang Sinus Kosinus]]
 - [[Konsep Estimasi OLS]]
 - [[Konsep Hipotesis dan Uji F]]
-- [[Konsep Amplitudo dan Fase]]
 - [[Konsep R-Squared dan Goodness of Fit]]
 
 Menilai model:

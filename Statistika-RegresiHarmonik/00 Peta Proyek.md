@@ -5,6 +5,10 @@ tags: [statistika, regresi-harmonik, peta]
 
 # Peta Proyek: Curah Hujan Kota Mataram dengan Regresi Harmonik
 
+**Versi lima tahap** · [[Laporan Ringkas]] · [[Alur Regresi Harmonik]] · [[Presentasi Lima Tahap]]
+
+PDF dan video lama merupakan bahan pendamping versi sebelumnya.
+
 Tugas Statistika Kelompok 3 Program Studi S1 Ilmu Komputer, Universitas Bumigora. Naskah di vault memuat Bab I sampai Bab V.
 
 ## Alur Proyek

@@ -3,6 +3,8 @@
 ## Seberapa dekat model dengan data?
 
 - **$R^2 = 0{,}4696$**. Gelombang menjelaskan sekitar **47% keragaman** curah hujan bulanan. Hitungannya $1 - 689\,889{,}03/1\,300\,637{,}97$.
+**Adjusted R² = 0,4542.** Dua prediktor dan 72 pengamatan memberi faktor koreksi 71/69. Hitung 1 − (1 − R²) × 71/69 dengan R² sebelum pembulatan.
+
 - **RMSE = 97,89 mm**. Kuadratkan sisaan, ambil rata-ratanya, lalu akarkan. Hitungannya $\sqrt{689\,889{,}03/72}$. Satuan kembali ke mm dan selisih besar lebih terasa pengaruhnya.
 
 ![[Berkas/bab4/gambar_4_2_data_dan_nilai_duga.png]]

@@ -29,19 +29,19 @@ Abstrak adalah ringkasan satu halaman supaya pembaca tahu isi laporan tanpa memb
 - **Alasan:** Dosen minta rumusan dan tujuan masing-masing satu ([[K04 Rumusan dan tujuan satu]]). Kalimat tujuan sengaja sama dengan rumusan masalah di Bab I.
 
 ### Paragraf 3: metode
-- **Isi:** 72 data, semuanya dipakai menyusun model; statistik deskriptif; variabel sinus dan kosinus periode 12 bulan; OLS dengan uji F; R² dan RMSE; ramalan 12 bulan 2026.
+- **Isi:** 72 data, semuanya dipakai menyusun model; statistik deskriptif; variabel sinus dan kosinus periode 12 bulan; OLS dengan uji F; R², Adjusted R² dan RMSE; ramalan 12 bulan 2026.
 - **Artinya:** Urutan kerja dalam satu kalimat panjang. Detail tiap langkah ada di Bab III.
 - **Alasan:** Tidak menyebut uji lain (ADF, Ljung-Box, uji t) karena sudah dibuang demi sederhana ([[Konsep Estimasi OLS]], [[Konsep Hipotesis dan Uji F]]).
 
 ### Paragraf 4: hasil dan kesimpulan
-- **Isi:** Uji F nyata (F = 30,54), R² 0,4696, RMSE 97,89 mm, puncak awal Januari dan lembah awal Juli, ramalan 2026 dari 44,74 mm (Juli) sampai 304,86 mm (Januari), dan catatan bahwa puncak hujan tinggi belum terjangkau.
-- **Artinya:** Gelombang tahunan memang ada dan menjelaskan hampir separuh naik-turun hujan. Sisanya perbedaan antartahun yang tidak ditangkap satu gelombang.
+- **Isi:** Ramalan terendah 44,74 mm pada Juli dan tertinggi 304,86 mm pada Januari. Jumlah setahun 2.097,55 mm. F = 30,54, R² = 0,4696, Adjusted R² = 0,4542 dan RMSE = 97,89 mm.
+- **Artinya:** Dengan asumsi uji terpenuhi, komponen tahunan signifikan. Model menjelaskan hampir separuh variasi hujan pada 2020–2025. Akurasi ramalan 2026 belum diuji.
 - **Alasan:** Dosen minta abstrak memuat hasil dan kesimpulan ([[K02 Abstrak empat paragraf]]). Semua angka sama dengan Bab IV; jangan diketik ulang dengan pembulatan lain.
 
 **Kata kunci:** curah hujan, Kota Mataram, deret waktu, regresi harmonik, deret Fourier, RMSE. Fungsinya untuk pencarian dokumen.
 
 ## Kata Pengantar
-- **Isi:** Syukur, nama laporan, kampus; isi empat bab; seluruh data dari BMKG lewat BPS dan tidak ada angka yang diisi atau diperkirakan sendiri; keanehan data dicatat di Bab III; terima kasih ke dosen.
+- **Isi:** Syukur, nama laporan, kampus; isi lima bab; seluruh data dari BMKG lewat BPS dan tidak ada angka yang diisi atau diperkirakan sendiri; keanehan data dicatat di Bab III; terima kasih ke dosen.
 - **Alasan:** Kalimat "tidak ada angka diisi sendiri" adalah janji yang harus benar. Sudah dicek: 72 nilai dicocokkan satu per satu dengan halaman PDF BPS.
 
 ## Kalau ditanya dosen

@@ -7,14 +7,13 @@ tags: [statistika, regresi-harmonik, laporan]
 
 ## 5.1 Kesimpulan
 
-Berdasarkan 72 pengamatan bulanan Januari 2020 sampai Desember 2025, model regresi harmonik orde pertama dengan periode 12 bulan menghasilkan ramalan curah hujan Kota Mataram tahun 2026 antara 44,74 mm pada Juli dan 304,86 mm pada Januari. Jumlah curah hujan yang diramalkan selama tahun 2026 adalah 2.097,55 mm. Ramalan cenderung lebih tinggi pada November sampai April dan lebih rendah pada Mei sampai Oktober.
+Regresi harmonik orde pertama pada 72 pengamatan bulanan Mataram meramalkan total curah hujan 2026 sebesar 2.097,55 mm. Ramalan bulanan berkisar dari 44,74 mm pada Juli sampai 304,86 mm pada Januari.
 
-Hasil uji F ($F = 30{,}54$ dan nilai-p $3{,}16 \times 10^{-10}$) menunjukkan bahwa komponen musiman tahunan signifikan pada taraf 5% berdasarkan asumsi uji. Model menjelaskan 46,96% keragaman curah hujan pada data 2020–2025 ($R^2 = 0{,}4696$) dengan RMSE sebesar 97,89 mm. Kurva model menggambarkan pola musiman secara umum dan masih meleset pada curah hujan yang sangat tinggi, seperti pada Desember 2024. Nilai $R^2$ dan RMSE tersebut mengukur kecocokan pada data yang dipakai menaksir model. Akurasi ramalan 2026 masih perlu dinilai dengan data aktual.
+Dengan asumsi uji F terpenuhi, komponen tahunan signifikan (F = 30,54). Pada data 2020–2025, R² sebesar 0,4696, Adjusted R² sebesar 0,4542 dan RMSE sebesar 97,89 mm. Model menggambarkan musim secara umum tetapi dapat meleset jauh saat hujan ekstrem.
 
 ## 5.2 Saran
 
-1. Setelah data aktual bulanan tahun 2026 dari sumber yang sebanding tersedia, bandingkan setiap ramalan pada Tabel 4.6 dengan nilai aktual bulan yang sama. Hitung RMSE ramalan 2026 dan periksa bulan-bulan dengan galat terbesar.
-2. Pada penelitian lanjutan, periksa autokorelasi sisaan sebelum menafsirkan signifikansi komponen musiman. Jika sisaan masih berkorelasi antarbulan, pertimbangkan model yang memperhitungkan hubungan tersebut.
-3. Jika catatan BMKG dapat diakses, cocokkan kembali 12 nilai bulanan tahun 2024, terutama nilai ekstrem pada Desember. Periksa apakah angka bulanan yang telah diverifikasi konsisten dengan rata-rata tahunan yang direvisi.
+1. Bandingkan ramalan dengan data aktual setiap bulan pada 2026 dan hitung RMSE ramalan.
+2. Periksa autokorelasi sisaan dan cocokkan kembali data bulanan 2024 dengan catatan BMKG, terutama Desember.
 
 Sebelumnya: [[Bab IV Hasil dan Pembahasan]]. Berikutnya: [[Daftar Pustaka]].

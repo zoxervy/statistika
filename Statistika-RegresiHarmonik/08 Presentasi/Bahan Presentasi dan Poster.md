@@ -5,6 +5,10 @@ tags: [statistika, regresi-harmonik, presentasi]
 
 # Bahan Presentasi dan Poster
 
+**Versi lima tahap** · [[Laporan Ringkas]] · [[Alur Regresi Harmonik]] · [[Presentasi Lima Tahap]]
+
+PDF dan video lama merupakan bahan pendamping versi sebelumnya.
+
 Berkas pendukung presentasi dan poster (dibuat 3–8 Des 2026). Semua angka sama dengan laporan v6 dan `Berkas/bab4/hasil_bab4.json`.
 
 ## Pegangan presentasi (folder ini)

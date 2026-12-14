@@ -5,6 +5,10 @@ tags: [statistika, regresi-harmonik, dashboard]
 
 # 📚 Dashboard Vault Statistika: Regresi Harmonik
 
+**Versi lima tahap** · [[Laporan Ringkas]] · [[Alur Regresi Harmonik]] · [[Presentasi Lima Tahap]]
+
+PDF dan video lama merupakan bahan pendamping versi sebelumnya.
+
 Selamat datang di repositori digital proyek tugas Statistika: **Analisis Curah Hujan Bulanan Kota Mataram (2020–2025) Menggunakan Regresi Harmonik**.
 
 ---
@@ -14,7 +18,7 @@ Selamat datang di repositori digital proyek tugas Statistika: **Analisis Curah H
 🎨 **[[Peta_Visual_Proyek.canvas|Buka Peta Visual Kanvas (Papan Interaktif Whiteboard)]]**  
 📖 **[[Panduan/00 Mulai Di Sini|Buka Panduan Memahami Laporan (Penjelasan Bahasa Manusia & Konsep)]]**  
 
-> **Status Dokumen:** Naskah di vault memuat Bab I–V. Hasil model dan ramalan 2026 ada di Bab IV, diikuti kesimpulan dan saran di Bab V. Salinan DOCX/PDF v6 memuat Bab I–IV.
+> **Status Dokumen:** Naskah di vault memuat Bab I–V. Hasil model dan ramalan 2026 ada di Bab IV, diikuti kesimpulan dan saran di Bab V. Word v6 dan PDF v7 belum diperbarui.
 
 ---
 
