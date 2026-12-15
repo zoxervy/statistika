@@ -274,7 +274,21 @@ Docx v4 disamakan dengan hasil audit Tahap 31: semua sitasi menjadi `Kusdarwati 
 3. Bahan presentasi dan poster masuk `08 Presentasi/` ([[Bahan Presentasi dan Poster]]): ringkasan inti, tanya-jawab Bab I (judul di dokumen teman dibetulkan), teks poster, panduan revisi draf Canva teman, flowchart 8 tahap dari alur Astuti dkk. (2018), Kusdarwati dkk. (2023), Kotarumalos dkk. (2025), dan Anandari dkk. (2022, bentuk kotak keputusan), beserta lembar sumbernya. Skrip `build/buat_flowchart.py`.
 4. Paket untuk teman (zip vault dan versi semua-PDF) dibuat dari commit `e37786b`, tanpa NIM dan tanpa PDF artikel/BPS; 15 PDF artikel diambil pengguna langsung dari serverarm.
 
+## Tahap 35: Penyederhanaan lima tahap dan build pangkas (14 Des 2026)
+1. Commit `a41382b`: naskah vault disederhanakan menjadi lima tahap, Adjusted R² dipertahankan; [[Laporan Ringkas]], [[Presentasi Lima Tahap]], video alur, dan Roadmap belajar ditambahkan.
+2. Commit `9aee419`: `build/buat_docx_pangkas.py` membuat `Laporan_Curah_Hujan_Regresi_Harmonik-pangkas.docx` dan `.pdf` (Bab I–V) dari Markdown `02 Laporan/`.
+3. Commit `d4e9455`: draf Word `Laporan-Statistika-Pangkas-Humanizer-Layout-v7-Revisi-Halaman.docx`.
+
+## Tahap 36: Word v6 pangkas menjadi posisi kini; vault disamakan (15 Des 2026, Claude Code)
+1. Setelah beberapa draf Word lokal (Humanizer, Layout-v7, Selaras-Poster-v2, v3–v5; tidak di-commit), naskah berhenti di [[Laporan-Statistika-Pangkas-v6.docx]]. Tidak ada v7. Word ini masuk repo; tidak memuat NIM.
+2. Isi v6: Bab I–V; abstrak 4 paragraf; 8 pembuka tebal (4 abstrak, 2 kesimpulan, 2 saran); 1 rumusan dan 1 tujuan (ramalan 2026); pondasi Kusdarwati dkk. (2023) dan Astuti dkk. (2018); 15 penelitian di Tabel 2.1; lima tahap; seluruh 72 bulan 2020–2025 langsung meramal 2026; OLS harmonik orde 1; uji F bersyarat asumsi galat; R², Adjusted R², RMSE pada data historis; uji Breusch-Godfrey tidak dimuat; saran ARMA dan Lampiran C tetap ada.
+3. Teks catatan vault disamakan dengan v6: Abstrak dan Kata Pengantar, Bab I–V, Gambar 2.1 (label kotak), Lampiran (pengantar A/B, keterangan A.1–A.6, Lampiran C). Tabel, angka, Daftar Pustaka, dan Tabel 2.1 sudah sama sebelumnya. Teks lama tersimpan di riwayat git.
+4. Penunjuk ke v6 dan pembeda arsip: [[Status Laporan Revisi]] (tabel arsip; "v6 lama" `Laporan_Curah_Hujan_Regresi_Harmonik_v6` = Bab I–IV), START, [[00 Peta Proyek]], [[Daftar Tugas]], [[K02 Abstrak empat paragraf]], [[Bahan Presentasi dan Poster]], [[Presentasi Lima Tahap]].
+5. Sinkronisasi poster dengan v6 ditunda. Word v6 dan poster tidak diubah.
+
 ## Keadaan saat ini (diperbarui 1 Nov 2026)
+> Bagian ini dan "Masih terbuka" di bawah adalah keadaan 1–2 Nov 2026, disimpan sebagai sejarah. Posisi kini: Tahap 36.
+
 - **Pembaruan 2 Nov 2026 (tahap 25):** docx siap kumpul ada di `Desktop/Claude/Statistika-RH/Build_RegresiHarmonik/`. Isinya sudah sama dengan vault, Lampiran B sudah diisi tangkapan xlsx terbaru, dan Daftar Lampiran sudah ada. Butir "Masih terbuka" 1 dan 2 di bawah selesai. Catatan di bawah ini keadaan 1 Nov.
 
 - Naskah Bab I–III, Daftar Pustaka (22 entri), dan Panduan sudah mengikuti keputusan terbaru: uji F saja, rujukan hanya penelitian Indonesia, tanpa ADF, Ljung-Box, uji t, Wei, dan Wilks.

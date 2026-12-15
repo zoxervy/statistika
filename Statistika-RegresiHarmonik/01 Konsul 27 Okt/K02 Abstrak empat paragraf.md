@@ -14,6 +14,9 @@ tags: [statistika, regresi-harmonik, konsul]
 
 **Keterangan:** Sejak 30 Nov 2026 paragraf 4 memuat hasil dan kesimpulan dari Bab IV ([[Keputusan Lanjut ke Bab IV]]). Sebelumnya paragraf ini berupa rencana hasil karena laporan berhenti di Bab III.
 
+
+**Posisi kini (Word v6 pangkas, 15 Des 2026):** tetap 4 paragraf, urutannya tujuan (dengan alasan musim sebagai latar), metode, hasil, kesimpulan. Tiap paragraf dibuka frasa tebal: "Tujuan penelitian ini adalah", "Metode yang digunakan dalam penelitian ini adalah", "Hasil penelitian ini menunjukkan bahwa", "Kesimpulannya". Sumber: [[Laporan-Statistika-Pangkas-v6.docx]].
+
 **Terkait:** [[Abstrak dan Kata Pengantar]]
 
 Induk: [[Konsul 27 Okt 2026]]

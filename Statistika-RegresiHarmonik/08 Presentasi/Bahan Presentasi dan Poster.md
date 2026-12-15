@@ -9,7 +9,10 @@ tags: [statistika, regresi-harmonik, presentasi]
 
 PDF dan video lama merupakan bahan pendamping versi sebelumnya.
 
-Berkas pendukung presentasi dan poster (dibuat 3–8 Des 2026). Semua angka sama dengan laporan v6 dan `Berkas/bab4/hasil_bab4.json`.
+Berkas pendukung presentasi dan poster (dibuat 3–8 Des 2026). Semua angka sama dengan laporan v6 lama (`Laporan_Curah_Hujan_Regresi_Harmonik_v6`, Bab I–IV) dan `Berkas/bab4/hasil_bab4.json`.
+
+> [!warning] Posisi kini (15 Des 2026)
+> Laporan akhir sekarang [[Laporan-Statistika-Pangkas-v6.docx]] (Bab I–V, lima tahap). Angka model sama, tetapi berkas di halaman ini belum disamakan dengan v6 pangkas: flowchart poster 8 tahap, sedangkan Gambar 2.1 laporan 5 tahap; isi Bab V dan Adjusted R² belum dicek di teks poster. Sinkronisasi poster ditunda. Untuk latihan lisan versi kini, pakai [[Presentasi Lima Tahap]].
 
 ## Pegangan presentasi (folder ini)
 | Berkas | Isi |

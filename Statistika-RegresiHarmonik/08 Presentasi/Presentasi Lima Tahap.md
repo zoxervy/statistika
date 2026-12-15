@@ -1,5 +1,7 @@
 # Presentasi lima tahap
 
+Sejalan dengan laporan akhir [[Laporan-Statistika-Pangkas-v6.docx]] (Bab I–V). Uji Breusch-Godfrey tidak dimuat di v6, jadi jawab soal autokorelasi sebagai keterbatasan.
+
 **Pertanyaan pembuka**
 
 Kalau rata-rata hujan Mataram 174,80 mm per bulan, mengapa ramalan Januari dan Juli berbeda jauh?

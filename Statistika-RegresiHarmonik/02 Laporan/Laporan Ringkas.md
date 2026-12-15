@@ -14,7 +14,7 @@ Angka kecocokan di atas berlaku untuk 2020–2025. Akurasi ramalan 2026 belum di
 
 ## Naskah lengkap
 
-Buka dalam mode baca Obsidian. Setiap bagian di bawah menampilkan catatan sumbernya. Untuk latihan lisan, buka [[Presentasi Lima Tahap]].
+Teks di bawah sudah sama dengan laporan akhir [[Laporan-Statistika-Pangkas-v6.docx]] (disamakan 15 Des 2026). Buka dalam mode baca Obsidian. Setiap bagian di bawah menampilkan catatan sumbernya. Untuk latihan lisan, buka [[Presentasi Lima Tahap]].
 
 ![[Abstrak dan Kata Pengantar]]
 

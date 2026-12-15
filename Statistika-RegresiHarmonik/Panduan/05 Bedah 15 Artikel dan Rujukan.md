@@ -9,7 +9,7 @@ Prasyarat: [[03 Bab II Kajian Pustaka]] · Kamus istilah metode: [[Konsep Deret 
 
 Catatan ini membedah **seluruh 22 entri Daftar Pustaka** (15 artikel jurnal di Tabel 2.1 + 1 buku teori + 6 buku BPS) dengan bahasa biasa. Tujuannya supaya setiap anggota kelompok paham:
 1. **Apa isi sebenarnya** dari tiap artikel (berdasarkan PDF aslinya, bukan karangan).
-2. **Di bagian mana** artikel itu disitasi pada laporan kita (Bab I–IV).
+2. **Di bagian mana** artikel itu disitasi pada laporan kita (Bab I–V).
 3. **Kenapa artikel itu menunjang penelitian kita** dan **apa bedanya** dengan yang kita kerjakan (supaya tidak salah jawab kalau ditanya dosen).
 
 ---

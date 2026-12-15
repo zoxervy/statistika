@@ -5,7 +5,7 @@ tags: [statistika, regresi-harmonik, tugas]
 
 # Daftar Tugas dan Status Proyek
 
-Lingkup naskah di vault mencakup Bab I–V, Daftar Pustaka, serta Lampiran A dan B. Berkas Word dan PDF v6 memuat Bab I–IV.
+**Posisi kini (15 Des 2026):** laporan akhir [[Laporan-Statistika-Pangkas-v6.docx]] memuat Bab I–V, Daftar Pustaka, dan Lampiran A–C; catatan bab di vault sudah sama dengan v6 (bagian 8). Kalimat lama di baris ini ("Berkas Word dan PDF v6 memuat Bab I–IV") merujuk ke v6 lama `Laporan_Curah_Hujan_Regresi_Harmonik_v6`.
 
 ## 1. Data
 - [x] Ekstraksi 72 data observasi bulanan BPS Kota Mataram (2020–2025) tanpa data kosong.
@@ -59,7 +59,14 @@ Lingkup naskah di vault mencakup Bab I–V, Daftar Pustaka, serta Lampiran A dan
 - [x] Teks poster, flowchart 8 tahap (dari alur penelitian terdahulu), panduan revisi draf Canva.
 - [ ] Teman merevisi poster sesuai `Panduan_Revisi_Poster.pdf`; cek ulang hasil ekspor PDF/PNG.
 - [ ] Ukuran poster (tautan Canva perlu login).
-- [ ] Opsional: ganti Gambar 2.1 laporan dengan flowchart 8 tahap (docx v7).
+- [ ] ~~Opsional: ganti Gambar 2.1 laporan dengan flowchart 8 tahap (docx v7).~~ Tidak dikerjakan: naskah berhenti di v6 pangkas dengan Gambar 2.1 lima tahap (15 Des 2026).
+
+## 8. Word v6 pangkas (15 Des 2026, [[Status Laporan Revisi]])
+- [x] Naskah berhenti di [[Laporan-Statistika-Pangkas-v6.docx]], Bab I–V. Tidak membuat v7.
+- [x] Catatan bab vault disamakan dengan teks v6 (Abstrak, Bab I–V, Gambar 2.1, Lampiran).
+- [x] Word v6 masuk repo bersama catatan vault.
+- [ ] Sinkronisasi poster dengan v6 (ditunda).
+- [ ] Konfirmasi ke dosen mengenai format akhir laporan Bab I–V (dari bagian 6, masih terbuka).
 
 Kembali: [[00 Peta Proyek]]
 - [x] OCR Susilokarti (1 Nov 2026): abstrak cocok dengan isi, kecuali angka MSE 14,92 yang hanya ada di abstrak; dibuang dari Tabel 2.1.
